@@ -655,366 +655,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Anteater Parts:SN74LVC1G32DBVR"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 25.4 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "OR Gate 0.7 - 5V Input"
-				(at 25.4 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "Anteater - Logic IC:SN74LVC1G32DBVR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/sn74lvc1g32"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" "OR Gate 0.7 - 5V Input"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PartID" "SN74LVC1G32DBVR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "SN74LVC1G32DBVR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Texas Instrument"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SearchPath" "Anteater Parts/components/Logic IC/SN74LVC1G32DBVR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" "SOT-23-5"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage_VDC" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Current_A" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage_V" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Power_W" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SN74LVC1G32DBVR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Anteater{space}-{space}Logic{space}IC:SN74LVC1G32DBVR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SN74LVC1G32DBVR_0_1"
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 -10.16)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -10.16) (xy 43.18 -10.16)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 43.18 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 43.18 -10.16) (xy 43.18 5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at 0 0 0)
-					(length 7.62)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -2.54 0)
-					(length 7.62)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 50.8 -5.08 180)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 50.8 -2.54 180)
-					(length 7.62)
-					(name "Y"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 50.8 0 180)
-					(length 7.62)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Anteater Parts:TLC555ID"
 			(pin_names
 				(offset 0.254)
@@ -2142,16 +1782,6 @@
 		)
 		(uuid "bc1d5bf7-2709-49b4-a6d3-447aef05671c")
 	)
-	(text "OR GATE "
-		(exclude_from_sim no)
-		(at 104.648 230.378 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "02410ed0-846b-43eb-9bfd-18ad1721289a")
-	)
 	(text "oscillates at 0.793 Hz \nduty cycle 50%\n\n"
 		(exclude_from_sim no)
 		(at 92.202 120.142 0)
@@ -2203,16 +1833,6 @@
 			(justify left)
 		)
 		(uuid "7d59c447-318b-4ed7-947d-88edc45ffa7e")
-	)
-	(text "OR GATE "
-		(exclude_from_sim no)
-		(at 37.084 228.6 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "82559d50-cb61-40d1-b893-8bde497b17bd")
 	)
 	(text "LED"
 		(exclude_from_sim no)
@@ -2301,16 +1921,6 @@
 			)
 		)
 		(uuid "c149b4e2-1781-4259-9b3f-2b3b453cb5f0")
-	)
-	(text "switch or gates in schem's footprint to foorprint of these or gates"
-		(exclude_from_sim no)
-		(at 73.914 241.808 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "cf290839-3fa2-40cc-b22f-898833c606be")
 	)
 	(text "LOGIC"
 		(exclude_from_sim no)
@@ -2414,18 +2024,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76db41b0-8c76-4792-bdb7-f8dd66f31324")
-	)
-	(junction
-		(at 246.38 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "854cba58-1c12-4a30-b30e-6519a5a2a884")
-	)
-	(junction
-		(at 246.38 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "91a3603e-401f-462c-bcd3-beae1499f432")
 	)
 	(junction
 		(at 201.93 60.96)
@@ -3094,16 +2692,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 168.91) (xy 137.16 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "660ae546-2915-4793-ab63-1e2ba74975e5")
-	)
-	(wire
-		(pts
 			(xy 201.93 60.96) (xy 201.93 63.5)
 		)
 		(stroke
@@ -3517,16 +3105,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 27.94) (xy 246.38 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a970a9f1-bfce-474c-ae68-085d0e5ea98d")
-	)
-	(wire
-		(pts
 			(xy 228.6 60.96) (xy 240.03 60.96)
 		)
 		(stroke
@@ -3557,16 +3135,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 33.02) (xy 246.38 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac45030f-8733-4ea6-a2d0-a4d3ca053567")
-	)
-	(wire
-		(pts
 			(xy 203.2 118.11) (xy 208.28 118.11)
 		)
 		(stroke
@@ -3574,16 +3142,6 @@
 			(type default)
 		)
 		(uuid "ad5eaabe-8628-4a3e-a94d-d8c0499edf2d")
-	)
-	(wire
-		(pts
-			(xy 246.38 27.94) (xy 246.38 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b25ea654-4c2b-47d8-857b-2a53aad34300")
 	)
 	(wire
 		(pts
@@ -3778,6 +3336,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 168.91) (xy 129.54 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d59a603e-015a-4aae-affd-3afc7b72c287")
+	)
+	(wire
+		(pts
 			(xy 212.09 140.97) (xy 208.28 140.97)
 		)
 		(stroke
@@ -3796,16 +3364,6 @@
 			(color 0 132 0 1)
 		)
 		(uuid "dba0cd2d-519f-4bea-8e12-5261c9c3abaf")
-	)
-	(wire
-		(pts
-			(xy 246.38 33.02) (xy 246.38 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd6f16eb-1143-4b7f-9157-7d50da8969d6")
 	)
 	(wire
 		(pts
@@ -3849,7 +3407,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 25.4) (xy 246.38 27.94)
+			(xy 237.49 26.67) (xy 247.65 26.67)
 		)
 		(stroke
 			(width 0)
@@ -4010,8 +3568,18 @@
 		)
 		(uuid "ad6f024f-a590-4126-8495-bf8da73a9050")
 	)
+	(label "RTML_TSSI+"
+		(at 124.46 168.91 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc207bd6-d9bd-466f-a493-e885f95f7014")
+	)
 	(label "TSSI RED+"
-		(at 241.3 27.94 180)
+		(at 240.03 26.67 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4041,7 +3609,7 @@
 		(uuid "e8edd42e-6142-4272-a084-8f051f6add57")
 	)
 	(label "TSSI GREEN+"
-		(at 241.3 33.02 180)
+		(at 245.11 26.67 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4072,9 +3640,9 @@
 		)
 		(uuid "109ccf5e-1674-48d9-b530-35f50f0d3941")
 	)
-	(hierarchical_label "LIGHT TREE"
+	(hierarchical_label "LIGHT_TREE"
 		(shape input)
-		(at 246.38 36.83 0)
+		(at 247.65 26.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4082,29 +3650,6 @@
 			(justify left)
 		)
 		(uuid "22ea14cf-6947-44b6-8623-f9f4da3c26f3")
-	)
-	(hierarchical_label "RTML_AMBER+"
-		(shape output)
-		(at 137.16 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify right)
-		)
-		(uuid "2de9736d-2638-4af5-8c8b-5a2bd0edc7b0")
-	)
-	(hierarchical_label "LIGHT TREE"
-		(shape input)
-		(at 137.16 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2ff1f37a-9049-4fe3-b22a-f93a938489e2")
 	)
 	(hierarchical_label "BSPD_FAULT_LED+"
 		(shape output)
@@ -4183,6 +3728,17 @@
 			(justify right)
 		)
 		(uuid "78e7d8be-20af-451c-bd7d-40e086ae0bca")
+	)
+	(hierarchical_label "LIGHT_TREE"
+		(shape input)
+		(at 129.54 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "894a70c3-2297-4688-84f1-6a2c22f7aea0")
 	)
 	(hierarchical_label "TSSI_GREEN-"
 		(shape output)
@@ -5242,218 +4798,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Anteater Parts:SN74LVC1G32DBVR")
-		(at 12.7 226.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2b7f98f9-ae98-4604-8d99-f890de4c5f62")
-		(property "Reference" "U11"
-			(at 38.1 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "OR Gate 0.7 - 5V Input"
-			(at 38.1 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Anteater - Logic IC:SN74LVC1G32DBVR"
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74lvc1g32"
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "OR Gate 0.7 - 5V Input"
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartID" "SN74LVC1G32DBVR"
-			(at 38.1 220.218 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SN74LVC1G32DBVR"
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instrument"
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SearchPath" "Anteater Parts/components/Logic IC/SN74LVC1G32DBVR"
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "SOT-23-5"
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage_VDC" ""
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Current_A" ""
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage_V" ""
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power_W" ""
-			(at 12.7 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "b0dd0728-74bb-4f15-9d4a-31749864101a")
-		)
-		(pin "4"
-			(uuid "34eece05-c046-4b27-bd79-1904c050b27d")
-		)
-		(pin "2"
-			(uuid "1475dfab-7c0e-41f5-87ed-18b6f7bb46ac")
-		)
-		(pin "1"
-			(uuid "8c9c8b29-cef5-4524-b180-fafc57ae387a")
-		)
-		(pin "3"
-			(uuid "8d869bbc-a8a3-4b26-b5c0-4dbd20407647")
-		)
-		(instances
-			(project "ROC_V1"
-				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d"
-					(reference "U11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 203.2 111.76 0)
 		(unit 1)
@@ -5694,218 +5038,6 @@
 			(project "ROC_V1"
 				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d"
 					(reference "R26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Anteater Parts:SN74LVC1G32DBVR")
-		(at 78.74 227.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3244010b-9d43-45c7-9511-0035b4ce3d98")
-		(property "Reference" "U8"
-			(at 104.14 219.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "OR Gate 0.7 - 5V Input"
-			(at 104.14 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Anteater - Logic IC:SN74LVC1G32DBVR"
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74lvc1g32"
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "OR Gate 0.7 - 5V Input"
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartID" "SN74LVC1G32DBVR"
-			(at 104.14 221.488 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SN74LVC1G32DBVR"
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instrument"
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SearchPath" "Anteater Parts/components/Logic IC/SN74LVC1G32DBVR"
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "SOT-23-5"
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" ""
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage_VDC" ""
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Current_A" ""
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage_V" ""
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power_W" ""
-			(at 78.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "d3463a89-5b1d-4af3-a9de-783ae55cbed5")
-		)
-		(pin "4"
-			(uuid "def808b6-c7b7-4596-b317-2a35df665eea")
-		)
-		(pin "2"
-			(uuid "741b6366-3d86-4d73-8b56-f06bc7266dec")
-		)
-		(pin "1"
-			(uuid "a0261129-a29d-4744-b123-662a16ac6e2d")
-		)
-		(pin "3"
-			(uuid "0292a05a-b41d-497e-b379-8dd29c11338a")
-		)
-		(instances
-			(project "ROC_V1"
-				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d"
-					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -6479,7 +5611,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "520d6b3e-3847-4612-8c25-83ff0bbbdd8c")
 		(property "Reference" "#PWR041"
 			(at 265.43 52.07 0)
@@ -7466,7 +6597,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 137.16 168.91 0)
+		(at 120.65 168.91 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7477,7 +6608,7 @@
 		(fields_autoplaced yes)
 		(uuid "82ebbe78-82f0-4a0f-a051-fe2375611ac9")
 		(property "Reference" "#PWR074"
-			(at 137.16 172.72 0)
+			(at 124.46 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7488,7 +6619,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 137.16 163.83 0)
+			(at 119.38 166.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7498,7 +6629,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 168.91 0)
+			(at 120.65 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7509,7 +6640,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 168.91 0)
+			(at 120.65 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7520,7 +6651,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 137.16 168.91 0)
+			(at 120.65 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8175,7 +7306,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Anteater - Logic IC:SN74LVC1G32DBVR"
 			(at 48.26 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -8597,7 +7728,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 246.38 25.4 0)
+		(at 237.49 26.67 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8608,7 +7739,7 @@
 		(fields_autoplaced yes)
 		(uuid "a3afaf8a-39ad-4a6f-b2b2-97e0c0c03fd9")
 		(property "Reference" "#PWR073"
-			(at 246.38 29.21 0)
+			(at 241.3 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8619,7 +7750,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 246.38 20.32 0)
+			(at 232.41 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8629,7 +7760,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 246.38 25.4 0)
+			(at 237.49 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8640,7 +7771,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 25.4 0)
+			(at 237.49 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8651,7 +7782,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 246.38 25.4 0)
+			(at 237.49 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9431,7 +8562,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Anteater - Logic IC:SN74LVC1G32DBVR"
 			(at 201.93 49.53 0)
 			(hide yes)
 			(show_name no)
