@@ -10556,12 +10556,6 @@
 		(uuid "2aa6b947-fe59-452b-aacc-13ab44293345")
 	)
 	(junction
-		(at 340.36 282.956)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2d97cd48-4c2a-4bea-9048-2ed0bacd5805")
-	)
-	(junction
 		(at 458.47 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10926,6 +10920,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9a53b8b-752d-4bc5-8c18-d358c1e5c548")
+	)
+	(junction
+		(at 340.36 281.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9ad96d2-08df-406b-ab9e-e0bd95d3f15a")
 	)
 	(junction
 		(at 389.89 109.22)
@@ -11945,7 +11945,7 @@
 	)
 	(wire
 		(pts
-			(xy 348.488 282.956) (xy 340.36 282.956)
+			(xy 349.25 281.94) (xy 340.36 281.94)
 		)
 		(stroke
 			(width 0)
@@ -12495,7 +12495,7 @@
 	)
 	(polyline
 		(pts
-			(xy 237.49 83.82) (xy 236.22 203.2)
+			(xy 237.49 63.5) (xy 236.22 203.2)
 		)
 		(stroke
 			(width 0)
@@ -13385,7 +13385,7 @@
 	)
 	(wire
 		(pts
-			(xy 348.488 275.336) (xy 348.488 274.066)
+			(xy 349.25 274.32) (xy 349.25 274.066)
 		)
 		(stroke
 			(width 0)
@@ -13895,7 +13895,7 @@
 	)
 	(wire
 		(pts
-			(xy 348.488 274.066) (xy 340.36 274.066)
+			(xy 349.25 274.066) (xy 340.36 274.066)
 		)
 		(stroke
 			(width 0)
@@ -13952,16 +13952,6 @@
 			(type default)
 		)
 		(uuid "af5d51f9-4f94-469e-a063-5a80fbf2ae0d")
-	)
-	(wire
-		(pts
-			(xy 340.36 282.956) (xy 340.36 283.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afec9ef9-5439-4643-8cff-08d24b405045")
 	)
 	(wire
 		(pts
@@ -14685,7 +14675,7 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 281.94) (xy 340.36 282.956)
+			(xy 340.36 281.94) (xy 340.36 283.21)
 		)
 		(stroke
 			(width 0)
@@ -15591,7 +15581,7 @@
 			)
 		)
 	)
-	(global_label "Freq_Accumulator"
+	(global_label "Freq_Battery"
 		(shape input)
 		(at 214.63 121.92 0)
 		(fields_autoplaced yes)
@@ -15603,7 +15593,7 @@
 		)
 		(uuid "24352dd0-74ca-4a92-bd55-fd104793d84e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.4274 121.92 0)
+			(at 229.408 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15735,7 +15725,7 @@
 			)
 		)
 	)
-	(global_label "Freq_Accumulator"
+	(global_label "Freq_Battery"
 		(shape input)
 		(at 46.99 63.5 0)
 		(fields_autoplaced yes)
@@ -15747,7 +15737,7 @@
 		)
 		(uuid "2bf4ed0e-c605-4129-ab5f-b67cf17c5b35")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.7874 63.5 0)
+			(at 61.768 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25597,7 +25587,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 348.488 279.146 0)
+		(at 349.25 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25607,7 +25597,7 @@
 		(dnp no)
 		(uuid "4054aa1e-a6f0-4c98-ba21-fb06cca89744")
 		(property "Reference" "C20"
-			(at 349.504 276.86 0)
+			(at 350.266 275.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25618,7 +25608,7 @@
 			)
 		)
 		(property "Value" "47u"
-			(at 349.25 281.432 0)
+			(at 350.012 280.416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25629,7 +25619,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 349.4532 282.956 0)
+			(at 350.2152 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25640,7 +25630,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KBFNNNE/3886687"
-			(at 348.488 279.146 0)
+			(at 349.25 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25651,7 +25641,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 348.488 279.146 0)
+			(at 349.25 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25662,7 +25652,7 @@
 			)
 		)
 		(property "MPN" "GRM21BR61A476ME15K "
-			(at 348.488 279.146 0)
+			(at 349.25 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25673,7 +25663,7 @@
 			)
 		)
 		(property "MFG" "Murata Electronics"
-			(at 348.488 279.146 0)
+			(at 349.25 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
