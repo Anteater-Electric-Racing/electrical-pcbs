@@ -7173,7 +7173,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 49.53) (xy 67.31 49.53)
+			(xy 60.96 49.53) (xy 81.28 49.53)
 		)
 		(stroke
 			(width 0)
@@ -7690,16 +7690,6 @@
 			(type default)
 		)
 		(uuid "e40d031a-985b-4e0f-8353-88f04c6002fb")
-	)
-	(wire
-		(pts
-			(xy 74.93 49.53) (xy 81.28 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e42716f2-3472-4a59-a60b-f870f86d1a33")
 	)
 	(wire
 		(pts
@@ -11960,97 +11950,6 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 71.12 49.53 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4ac85e9a-4fe7-4871-9b60-005d488ed80e")
-		(property "Reference" "R16"
-			(at 71.12 43.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 71.12 45.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.374 48.514 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 71.12 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 71.12 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "25517b5b-fc72-43d0-9bba-047cb8f26c58")
-		)
-		(pin "2"
-			(uuid "05460ee9-fcb1-4a9f-a3d1-cbc954e8bb26")
-		)
-		(instances
-			(project "FOCB"
-				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83/c3171342-6ccc-4b3a-a5b0-79cfa02a1c34"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
 		(at 261.62 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -14893,84 +14792,6 @@
 			(project "FOCB"
 				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83/c3171342-6ccc-4b3a-a5b0-79cfa02a1c34"
 					(reference "#PWR081")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 81.28 57.15 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "853e6fd7-7070-4525-8371-27346cb14d0c")
-		(property "Reference" "#PWR016"
-			(at 81.28 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 84.836 57.912 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 81.28 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 81.28 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "08cf1032-3878-4bf3-9efd-cf6e71507438")
-		)
-		(instances
-			(project "FOCB"
-				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83/c3171342-6ccc-4b3a-a5b0-79cfa02a1c34"
-					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -20760,120 +20581,6 @@
 			(project "FOCB"
 				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83/c3171342-6ccc-4b3a-a5b0-79cfa02a1c34"
 					(reference "R49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 81.28 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "febdb3d6-8388-4f9b-badd-e1aa1241f3f6")
-		(property "Reference" "C10"
-			(at 85.344 51.562 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 84.328 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 82.2452 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM188R72E102KW07D?qs=0EDxBdtd5TTqBbAL3ZuZjw%3D%3D&mgh=1&srsltid=AfmBOoqZFKPtAGDCicKqq3UWFv2oYBSuTrU_SQFeFEW2rHFLIa4YLBNaFZ8"
-			(at 81.28 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 81.28 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Murata Electronics "
-			(at 81.28 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "GRM188R72E102KW07D"
-			(at 81.28 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 81.28 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9445ef74-4fc4-488e-966e-90516aee50ed")
-		)
-		(pin "2"
-			(uuid "c5ee9a80-633a-4dd7-8917-4f603ca111c8")
-		)
-		(instances
-			(project "FOCB"
-				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83/c3171342-6ccc-4b3a-a5b0-79cfa02a1c34"
-					(reference "C10")
 					(unit 1)
 				)
 			)

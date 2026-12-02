@@ -707,6 +707,594 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Anteater Parts:SMAJ15A"
+			(body_styles demorgan)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "CR"
+				(at 5.08 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "SMAJ15A"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "Anteater - Diode:SMAJ15A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smaj-datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PartID" "SMAJ15A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SMAJ15A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Littelfuse Inc."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SearchPath" "Anteater Parts/components/Diode/SMAJ15A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage_VDC" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current_A" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage_V" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power_W" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SMAJ15A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Anteater{space}-{space}Diode:SMAJ15A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMAJ15A_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 3.4798 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 1.905) (xy 3.81 -1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -1.905) (xy 6.35 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 0) (xy 3.81 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 -1.905) (xy 6.35 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SMAJ15A_1_2"
+				(polyline
+					(pts
+						(xy -1.905 3.81) (xy 1.905 3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 6.35) (xy -1.905 3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 6.35) (xy 0 7.62)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.175) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 3.4798)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 6.35) (xy -1.905 6.35)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 3.81) (xy 0 6.35)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:D"
 			(pin_numbers
 				(hide yes)
@@ -1566,7 +2154,7 @@
 		)
 		(uuid "a1450057-40a7-4706-a270-b7a8c017a959")
 	)
-	(text "ALL LATCH SIGNAL NORMALLY HIGH, LOW WHEN FAULT \n\nOUTPUT SIGNAL DEPENDENT ON LATCH STATE, OFF RELAY --> LOW OUTPUT --> FAULT DETECTED\nOUTPUT SIGNAL VOLTAGE DIVIDER 12 --> ~3.24 V FOR GPIO PIN\n"
+	(text "ALL LATCH SIGNAL NORMALLY HIGH, LOW WHEN FAULT \n\nOUTPUT SIGNAL DEPENDENT ON LATCH STATE, OFF RELAY --> LOW OUTPUT --> FAULT DETECTED\nOUTPUT SIGNAL VOLTAGE DIVIDER sized for 14V --> ~3.294 V FOR GPIO PIN\n"
 		(exclude_from_sim no)
 		(at 207.01 168.148 0)
 		(effects
@@ -1629,16 +2217,40 @@
 		(uuid "dacc7d47-5652-4255-a18a-c073a15dc0dc")
 	)
 	(junction
-		(at 273.05 102.87)
+		(at 292.1 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1bb8ea72-4bd4-41a6-a6dd-fa65a7006bc1")
+		(uuid "01567396-c930-4a25-9c98-09d02aab2557")
+	)
+	(junction
+		(at 231.14 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ca64c3e-026a-4329-bc9c-0f497a379a04")
 	)
 	(junction
 		(at 231.14 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a024f1c-c5ac-4605-808d-720e30a4c5d0")
+	)
+	(junction
+		(at 274.32 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31cb69e9-80a4-498d-9335-90ef859c99d8")
+	)
+	(junction
+		(at 293.37 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "326c1c0f-3788-4e4b-8cbc-cd05f794909b")
+	)
+	(junction
+		(at 161.29 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35efbb74-4e93-4ac1-a4e7-65a7daf4e1f6")
 	)
 	(junction
 		(at 190.5 116.84)
@@ -1659,6 +2271,12 @@
 		(uuid "57f7380f-35f9-48f6-a921-0ebfbb575380")
 	)
 	(junction
+		(at 116.84 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6357c9b8-49ab-403c-9ed2-15495f3e67be")
+	)
+	(junction
 		(at 186.69 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1671,10 +2289,10 @@
 		(uuid "6d068121-7b4c-4660-9f51-d99928efb4bc")
 	)
 	(junction
-		(at 292.1 118.11)
+		(at 351.79 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "747c8c0f-61b4-4df6-98bd-963db3d038cd")
+		(uuid "7630d69c-5763-4033-b291-f7fe568f47cc")
 	)
 	(junction
 		(at 190.5 127)
@@ -1683,13 +2301,7 @@
 		(uuid "78eef2a2-2de8-4e14-ac88-e2cf6724de12")
 	)
 	(junction
-		(at 336.55 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7e1dc652-18af-4310-9406-6c78e861df95")
-	)
-	(junction
-		(at 336.55 127)
+		(at 336.55 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "809c3ee6-67e7-4eb7-9164-0a00674e1008")
@@ -1701,16 +2313,16 @@
 		(uuid "858b03f9-2476-4003-8601-c0b18b395451")
 	)
 	(junction
+		(at 274.32 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86886179-b700-4706-bf98-437fee0da032")
+	)
+	(junction
 		(at 69.85 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90b8e390-fa11-4a6d-a595-a80c3c324837")
-	)
-	(junction
-		(at 292.1 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "970a8dbf-1f6a-4ef4-b946-258296f225d4")
 	)
 	(junction
 		(at 69.85 137.16)
@@ -1719,16 +2331,16 @@
 		(uuid "9872fab1-efcf-454c-834e-af17e92d48c4")
 	)
 	(junction
-		(at 292.1 110.49)
+		(at 293.37 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a3f99e97-192e-48c7-9bdc-cf833dfb3cc7")
+		(uuid "a20ea641-7c63-4771-a46e-037b68fdfd52")
 	)
 	(junction
-		(at 231.14 137.16)
+		(at 336.55 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "be0e1862-fcc7-40b4-bb6a-fbaec30ecae0")
+		(uuid "b75a3fba-0eb2-43eb-ba95-8572be416e11")
 	)
 	(junction
 		(at 186.69 137.16)
@@ -1737,10 +2349,28 @@
 		(uuid "cee6d15b-8f9e-403e-abc1-c0e621e8f8d4")
 	)
 	(junction
-		(at 161.29 104.14)
+		(at 293.37 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e799726b-3eeb-4c84-a14c-37fdb7260ea2")
+		(uuid "cf490908-9ddc-42fc-87fc-0004225f4f31")
+	)
+	(junction
+		(at 49.53 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3684ad8-cda8-44b8-a06e-89c1146db35e")
+	)
+	(junction
+		(at 161.29 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb0386e8-96b1-463c-8c5d-9185a19348e3")
+	)
+	(junction
+		(at 118.11 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4d2a6ff-5eae-4b84-889c-d800c8c66c95")
 	)
 	(junction
 		(at 116.84 127)
@@ -1770,7 +2400,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 97.79) (xy 273.05 102.87)
+			(xy 274.32 93.98) (xy 274.32 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1820,7 +2450,17 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 137.16) (xy 336.55 137.16)
+			(xy 190.5 107.95) (xy 190.5 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11a199cd-5306-4127-aad5-ce88caffcb1a")
+	)
+	(wire
+		(pts
+			(xy 320.04 133.35) (xy 336.55 133.35)
 		)
 		(stroke
 			(width 0)
@@ -1850,7 +2490,17 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 102.87) (xy 273.05 102.87)
+			(xy 293.37 114.3) (xy 289.56 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c8e180f-83a7-4efb-8aab-e3375b6dda9e")
+	)
+	(wire
+		(pts
+			(xy 271.78 99.06) (xy 278.13 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1860,7 +2510,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 102.87) (xy 295.91 107.95)
+			(xy 295.91 99.06) (xy 295.91 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1890,13 +2540,23 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 96.52) (xy 161.29 104.14)
+			(xy 161.29 96.52) (xy 161.29 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2408c05d-885d-44c1-99aa-8bfb061cc57d")
+	)
+	(wire
+		(pts
+			(xy 118.11 88.9) (xy 118.11 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25b88ae2-7c1e-41d1-aeab-390926551d7f")
 	)
 	(wire
 		(pts
@@ -1910,7 +2570,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 85.09) (xy 118.11 92.71)
+			(xy 118.11 85.09) (xy 118.11 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1920,13 +2580,33 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 115.57) (xy 295.91 118.11)
+			(xy 295.91 111.76) (xy 295.91 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "29b63ab2-510c-45ba-be6c-62ff95b46a2e")
+	)
+	(wire
+		(pts
+			(xy 49.53 102.87) (xy 49.53 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f4b3ab0-6f46-4e1d-80af-639fecde9164")
+	)
+	(wire
+		(pts
+			(xy 295.91 114.3) (xy 293.37 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "302a09cc-fbe3-4fe7-a236-766ebbe4eba6")
 	)
 	(wire
 		(pts
@@ -1940,7 +2620,7 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 133.35) (xy 275.59 137.16)
+			(xy 276.86 129.54) (xy 276.86 133.35)
 		)
 		(stroke
 			(width 0)
@@ -1960,17 +2640,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 138.43) (xy 231.14 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b11b64c-6bed-4806-8d4e-29adf02f02bf")
-	)
-	(wire
-		(pts
-			(xy 292.1 127) (xy 292.1 140.97)
+			(xy 293.37 133.35) (xy 293.37 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1980,7 +2650,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 107.95) (xy 342.9 107.95)
+			(xy 336.55 104.14) (xy 342.9 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2000,7 +2670,17 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 127) (xy 336.55 115.57)
+			(xy 274.32 97.79) (xy 274.32 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43a0bb7d-bd49-47d8-b8b1-b0932cf12f48")
+	)
+	(wire
+		(pts
+			(xy 336.55 123.19) (xy 336.55 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2020,16 +2700,6 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 118.11) (xy 295.91 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46f291d5-151a-431a-90c1-bbd559edd265")
-	)
-	(wire
-		(pts
 			(xy 69.85 127) (xy 92.71 127)
 		)
 		(stroke
@@ -2040,17 +2710,7 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 127) (xy 312.42 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "498b0f7b-ba8c-4f56-af17-b4e8288bb1f0")
-	)
-	(wire
-		(pts
-			(xy 48.26 105.41) (xy 49.53 105.41)
+			(xy 48.26 102.87) (xy 49.53 102.87)
 		)
 		(stroke
 			(width 0)
@@ -2080,7 +2740,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 102.87) (xy 292.1 102.87)
+			(xy 285.75 99.06) (xy 292.1 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2110,7 +2770,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 137.16) (xy 336.55 127)
+			(xy 336.55 133.35) (xy 336.55 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2130,6 +2790,16 @@
 	)
 	(wire
 		(pts
+			(xy 293.37 133.35) (xy 312.42 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66c3fe4d-5e27-4334-bb71-76f7195ecc35")
+	)
+	(wire
+		(pts
 			(xy 157.48 104.14) (xy 157.48 118.11)
 		)
 		(stroke
@@ -2140,23 +2810,33 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 102.87) (xy 276.86 102.87)
+			(xy 161.29 100.33) (xy 161.29 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d58699a-0e22-4213-9d6e-34553610175f")
+		(uuid "689250c2-9d7a-4885-84fe-9d8cd1f5d2df")
 	)
 	(wire
 		(pts
-			(xy 320.04 127) (xy 336.55 127)
+			(xy 320.04 123.19) (xy 336.55 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "701e45b8-de71-450c-800b-a0d8eccf1263")
+	)
+	(wire
+		(pts
+			(xy 293.37 123.19) (xy 312.42 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "703fb39a-3399-40a6-a1ec-ea64fda1e8fc")
 	)
 	(wire
 		(pts
@@ -2167,6 +2847,16 @@
 			(type default)
 		)
 		(uuid "739b282f-c5ea-4e9c-b7a3-db8471aa0545")
+	)
+	(wire
+		(pts
+			(xy 116.84 137.16) (xy 116.84 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74c9a8df-4d8d-457d-a3c1-9e697ebab484")
 	)
 	(wire
 		(pts
@@ -2190,6 +2880,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 96.52) (xy 190.5 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d1c3a52-6636-40fa-aa19-1941141284ee")
+	)
+	(wire
+		(pts
 			(xy 43.18 111.76) (xy 52.07 111.76)
 		)
 		(stroke
@@ -2200,33 +2900,13 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 124.46) (xy 270.51 134.62)
+			(xy 271.78 120.65) (xy 271.78 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "805c88f3-2989-4620-88ff-4fbaf1d05a85")
-	)
-	(wire
-		(pts
-			(xy 190.5 97.79) (xy 190.5 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84440a29-f0a5-411a-bd3b-6e3dbc10c8c2")
-	)
-	(wire
-		(pts
-			(xy 161.29 104.14) (xy 168.91 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "859b2db5-ebf9-486b-b8c2-9b5ad404b0dd")
 	)
 	(wire
 		(pts
@@ -2240,7 +2920,7 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 137.16) (xy 312.42 137.16)
+			(xy 293.37 133.35) (xy 290.83 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2290,16 +2970,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 105.41) (xy 49.53 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8170e53-bb87-43d5-b773-1a08a3d8b040")
-	)
-	(wire
-		(pts
 			(xy 231.14 91.44) (xy 231.14 109.22)
 		)
 		(stroke
@@ -2320,13 +2990,23 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 104.14) (xy 161.29 104.14)
+			(xy 157.48 104.14) (xy 168.91 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a8e4cce9-ca65-4cf2-8f87-c9ea11bcb5e8")
+	)
+	(wire
+		(pts
+			(xy 289.56 106.68) (xy 292.1 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac15b867-4bf4-48b1-ae62-54ccaec46dbb")
 	)
 	(wire
 		(pts
@@ -2340,13 +3020,23 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 110.49) (xy 336.55 110.49)
+			(xy 354.33 106.68) (xy 351.79 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "adc5de8c-28ef-4d17-b7a1-3a1c3a056d40")
+	)
+	(wire
+		(pts
+			(xy 116.84 148.59) (xy 116.84 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aeebc4fa-068a-4932-b917-48894482c83e")
 	)
 	(wire
 		(pts
@@ -2400,7 +3090,7 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 102.87) (xy 292.1 110.49)
+			(xy 292.1 99.06) (xy 292.1 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2420,7 +3110,7 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 85.09) (xy 354.33 110.49)
+			(xy 354.33 85.09) (xy 354.33 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2430,13 +3120,13 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 110.49) (xy 295.91 110.49)
+			(xy 346.71 133.35) (xy 347.98 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d11d3caf-1675-4e28-9d31-96af0d2f413e")
+		(uuid "d2277914-c241-41a0-93e5-499ec0e81091")
 	)
 	(wire
 		(pts
@@ -2450,7 +3140,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 116.84) (xy 270.51 102.87)
+			(xy 271.78 113.03) (xy 271.78 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2490,23 +3180,23 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 137.16) (xy 342.9 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de92240b-5aa8-428d-a775-42d46a156801")
-	)
-	(wire
-		(pts
-			(xy 342.9 91.44) (xy 342.9 107.95)
+			(xy 342.9 91.44) (xy 342.9 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e26b6d7b-d3df-4e49-83f2-43879879f862")
+	)
+	(wire
+		(pts
+			(xy 292.1 106.68) (xy 295.91 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e57650a2-4c0a-425d-b25f-57e8a8eba5ec")
 	)
 	(wire
 		(pts
@@ -2520,7 +3210,7 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 144.78) (xy 292.1 147.32)
+			(xy 293.37 140.97) (xy 293.37 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2540,7 +3230,7 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 137.16) (xy 279.4 137.16)
+			(xy 276.86 133.35) (xy 280.67 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2557,6 +3247,16 @@
 			(type default)
 		)
 		(uuid "eddd62cc-b209-42cb-9b4f-17a4340d6f3a")
+	)
+	(wire
+		(pts
+			(xy 293.37 133.35) (xy 293.37 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0f9030a-d6dd-45d3-be19-0b5589d8a80b")
 	)
 	(wire
 		(pts
@@ -2600,7 +3300,7 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 118.11) (xy 292.1 127)
+			(xy 293.37 114.3) (xy 293.37 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2608,9 +3308,19 @@
 		)
 		(uuid "fa92e643-3c1d-44b8-98e8-e8af02b7c858")
 	)
+	(wire
+		(pts
+			(xy 351.79 106.68) (xy 336.55 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdfe2367-8f80-4f25-9dea-e35d8435a544")
+	)
 	(hierarchical_label "BSPD_LATCH_SIGNAL"
 		(shape output)
-		(at 48.26 105.41 180)
+		(at 48.26 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2643,7 +3353,7 @@
 	)
 	(hierarchical_label "BMS_RESET+"
 		(shape output)
-		(at 292.1 144.78 0)
+		(at 293.37 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2665,7 +3375,7 @@
 	)
 	(hierarchical_label "BSPD_FAULT"
 		(shape input)
-		(at 116.84 137.16 0)
+		(at 116.84 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2687,7 +3397,7 @@
 	)
 	(hierarchical_label "BMS_RESET-"
 		(shape output)
-		(at 292.1 140.97 0)
+		(at 293.37 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2709,7 +3419,7 @@
 	)
 	(hierarchical_label "BMS_LATCH_SIGNAL"
 		(shape output)
-		(at 273.05 97.79 180)
+		(at 274.32 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2742,7 +3452,7 @@
 	)
 	(hierarchical_label "IMD_FAULT"
 		(shape input)
-		(at 190.5 97.79 180)
+		(at 190.5 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2764,7 +3474,7 @@
 	)
 	(hierarchical_label "BMS_FAULT"
 		(shape input)
-		(at 342.9 137.16 0)
+		(at 347.98 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2797,7 +3507,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 270.51 120.65 180)
+		(at 271.78 116.84 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2807,7 +3517,7 @@
 		(dnp no)
 		(uuid "00fd5d3a-7486-463f-af08-fc42556dbc3d")
 		(property "Reference" "R41"
-			(at 264.922 119.634 0)
+			(at 266.192 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2817,8 +3527,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10K"
-			(at 264.922 122.174 0)
+		(property "Value" "12K"
+			(at 266.192 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2829,7 +3539,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 272.288 120.65 90)
+			(at 273.558 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2840,7 +3550,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 120.65 0)
+			(at 271.78 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2851,7 +3561,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 270.51 120.65 0)
+			(at 271.78 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2878,7 +3588,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 231.14 138.43 0)
+		(at 231.14 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2889,7 +3599,7 @@
 		(fields_autoplaced yes)
 		(uuid "02cad1b6-b2c0-46f0-aaf4-6cfbc451b005")
 		(property "Reference" "#PWR067"
-			(at 231.14 144.78 0)
+			(at 231.14 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2900,7 +3610,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 231.14 143.51 0)
+			(at 231.14 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2910,7 +3620,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 138.43 0)
+			(at 231.14 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2921,7 +3631,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 138.43 0)
+			(at 231.14 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2932,7 +3642,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 231.14 138.43 0)
+			(at 231.14 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3111,6 +3821,388 @@
 		)
 	)
 	(symbol
+		(lib_id "Anteater Parts:SMAJ15A")
+		(at 346.71 133.35 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "141e126f-1457-4be4-b602-5215938a1eac")
+		(property "Reference" "CR1"
+			(at 341.63 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "SMAJ15A"
+			(at 341.63 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Anteater - Diode:SMAJ15A"
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smaj-datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d"
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartID" "SMAJ15A"
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMAJ15A"
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse Inc."
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SearchPath" "Anteater Parts/components/Diode/SMAJ15A"
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_VDC" ""
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current_A" ""
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_V" ""
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_W" ""
+			(at 346.71 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "23f61f27-b1af-4e00-a5b0-a4db2744f92d")
+		)
+		(pin "2"
+			(uuid "f4cba2bc-782c-4ceb-9b2f-eeb697178747")
+		)
+		(instances
+			(project "ROC_V1"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
+					(reference "CR1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 118.11 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "170cd74e-2702-43a3-b56c-27bc32bd2d82")
+		(property "Reference" "TP2"
+			(at 112.522 90.424 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 112.268 88.3919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 118.11 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 118.11 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c37e1f91-2c0c-4a7e-989f-5373484946cc")
+		)
+		(instances
+			(project "ROC_V1"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 274.32 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18f17519-1be3-41c3-946a-ed1173608320")
+		(property "Reference" "TP5"
+			(at 268.732 99.314 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 268.478 97.2819 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 274.32 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 274.32 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 274.32 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82443f05-d974-4e2d-a8d9-0fe82701a186")
+		)
+		(instances
+			(project "ROC_V1"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 43.18 132.08 0)
 		(unit 1)
@@ -3132,7 +4224,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 36.83 133.096 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3192,8 +4284,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 270.51 134.62 0)
+		(lib_id "Connector:TestPoint")
+		(at 161.29 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3201,31 +4293,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2c11479f-3461-4a87-886e-35647bfd7b6e")
-		(property "Reference" "#PWR065"
-			(at 270.51 140.97 0)
-			(hide yes)
+		(uuid "1f988e72-58e2-49d9-8a3e-46a181b820bd")
+		(property "Reference" "TP4"
+			(at 155.702 101.854 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 270.51 139.7 0)
+		(property "Value" "TestPoint"
+			(at 155.448 99.8219 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 270.51 134.62 0)
+			(at 161.29 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3236,7 +4328,96 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 134.62 0)
+			(at 161.29 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 161.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 161.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91f5ad26-6c75-43a3-ac87-c4afc05444f4")
+		)
+		(instances
+			(project "ROC_V1"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 271.78 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c11479f-3461-4a87-886e-35647bfd7b6e")
+		(property "Reference" "#PWR065"
+			(at 271.78 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 271.78 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3247,7 +4428,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 270.51 134.62 0)
+			(at 271.78 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3264,6 +4445,211 @@
 			(project "ROC_V1"
 				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
 					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Anteater Parts:SMAJ15A")
+		(at 190.5 97.79 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3151aafb-ff06-4003-9f1a-714341c5c7cd")
+		(property "Reference" "CR2"
+			(at 194.31 102.8699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ15A"
+			(at 186.69 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Anteater - Diode:SMAJ15A"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smaj-datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartID" "SMAJ15A"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMAJ15A"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse Inc."
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SearchPath" "Anteater Parts/components/Diode/SMAJ15A"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_VDC" ""
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current_A" ""
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_V" ""
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_W" ""
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec9527bc-ecdb-4a17-adc1-2c4f95687ab1")
+		)
+		(pin "2"
+			(uuid "f3468b7a-d0bb-44fc-b31e-46c310766a3f")
+		)
+		(instances
+			(project "ROC_V1"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
+					(reference "CR2")
 					(unit 1)
 				)
 			)
@@ -3371,7 +4757,7 @@
 				)
 			)
 		)
-		(property "Value" "27k"
+		(property "Value" "39k"
 			(at 172.72 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3553,7 +4939,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 151.892 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3692,7 +5078,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 275.59 133.35 0)
+		(at 276.86 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3703,7 +5089,7 @@
 		(fields_autoplaced yes)
 		(uuid "52394c5f-216f-4983-a5d6-2a1719192254")
 		(property "Reference" "#PWR064"
-			(at 275.59 137.16 0)
+			(at 276.86 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3714,7 +5100,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 275.59 128.27 0)
+			(at 276.86 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3724,7 +5110,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 275.59 133.35 0)
+			(at 276.86 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3735,7 +5121,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 275.59 133.35 0)
+			(at 276.86 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3746,7 +5132,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 275.59 133.35 0)
+			(at 276.86 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3769,8 +5155,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Anteater Parts:G6B-2214P-US_DC12")
-		(at 336.55 115.57 180)
+		(lib_id "Connector:TestPoint")
+		(at 49.53 107.95 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3778,10 +5164,98 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
+		(uuid "662a1c75-615c-4000-b0da-ca2b37ff9bc8")
+		(property "Reference" "TP3"
+			(at 43.942 109.474 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 43.688 107.4419 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 49.53 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 49.53 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92fa280c-98b5-428e-9825-9ca990c04359")
+		)
+		(instances
+			(project "ROC_V1"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Anteater Parts:G6B-2214P-US_DC12")
+		(at 336.55 111.76 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
 		(uuid "67c66df6-db5a-45f1-842e-69252a2fe0f6")
 		(property "Reference" "K1"
-			(at 316.23 100.33 0)
+			(at 316.23 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3791,8 +5265,7 @@
 			)
 		)
 		(property "Value" "G6B-2214P-US_DC12"
-			(at 316.23 120.65 0)
-			(hide yes)
+			(at 316.23 98.044 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3802,7 +5275,7 @@
 			)
 		)
 		(property "Footprint" "Anteater - Relay:G6B-2214P-US_DC12"
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3814,7 +5287,7 @@
 			)
 		)
 		(property "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6b.pdf"
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3826,7 +5299,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3837,7 +5310,7 @@
 			)
 		)
 		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3848,7 +5321,7 @@
 			)
 		)
 		(property "PartID" "G6B-2214P-US_DC12"
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3859,7 +5332,7 @@
 			)
 		)
 		(property "MPN" "G6B-2214P-US_DC12"
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3870,7 +5343,7 @@
 			)
 		)
 		(property "Manufacturer" "Aratas"
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3881,7 +5354,7 @@
 			)
 		)
 		(property "SearchPath" "Anteater Parts/components/Relay/G6B-2214P-US_DC12"
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3892,7 +5365,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3903,7 +5376,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3914,7 +5387,7 @@
 			)
 		)
 		(property "Voltage_VDC" ""
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3925,7 +5398,7 @@
 			)
 		)
 		(property "Current_A" ""
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3936,7 +5409,7 @@
 			)
 		)
 		(property "Voltage_V" ""
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3947,7 +5420,7 @@
 			)
 		)
 		(property "Power_W" ""
-			(at 336.55 115.57 0)
+			(at 336.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4064,7 +5537,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 292.1 114.3 90)
+		(at 289.56 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4074,7 +5547,7 @@
 		(dnp no)
 		(uuid "7c033105-7132-4351-8294-68738523479d")
 		(property "Reference" "D2"
-			(at 286.258 113.03 90)
+			(at 283.718 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4085,7 +5558,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 286.258 115.57 90)
+			(at 283.718 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4096,7 +5569,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 292.1 114.3 0)
+			(at 289.56 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4107,7 +5580,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 292.1 114.3 0)
+			(at 289.56 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4118,7 +5591,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 292.1 114.3 0)
+			(at 289.56 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4129,7 +5602,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 292.1 114.3 0)
+			(at 289.56 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4140,7 +5613,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 292.1 114.3 0)
+			(at 289.56 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4403,7 +5876,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 280.67 102.87 90)
+		(at 281.94 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4414,7 +5887,7 @@
 		(fields_autoplaced yes)
 		(uuid "9b162566-28b6-40a5-9fab-405cd6aecd12")
 		(property "Reference" "R38"
-			(at 280.67 96.52 90)
+			(at 281.94 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4423,8 +5896,8 @@
 				)
 			)
 		)
-		(property "Value" "27k"
-			(at 280.67 99.06 90)
+		(property "Value" "39K"
+			(at 281.94 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4434,7 +5907,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 280.67 104.648 90)
+			(at 281.94 100.838 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4445,7 +5918,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 280.67 102.87 0)
+			(at 281.94 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4456,7 +5929,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 280.67 102.87 0)
+			(at 281.94 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4476,6 +5949,95 @@
 			(project "ROC_V1"
 				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
 					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 351.79 106.68 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d0058af-280e-426e-a3b0-a0a99c71cb81")
+		(property "Reference" "TP1"
+			(at 349.25 111.2521 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 348.996 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 346.71 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 351.79 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 351.79 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80c34055-2af9-4248-8b9d-820a9d50d4c5")
+		)
+		(instances
+			(project "ROC_V1"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -4606,7 +6168,7 @@
 				)
 			)
 		)
-		(property "Value" "27k"
+		(property "Value" "39K"
 			(at 55.88 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4666,7 +6228,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 284.48 137.16 0)
+		(at 285.75 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4677,7 +6239,7 @@
 		(fields_autoplaced yes)
 		(uuid "b0cdbf2d-b895-4960-ad01-fe4a62c6b4b6")
 		(property "Reference" "SW1"
-			(at 284.48 129.54 0)
+			(at 285.75 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4687,7 +6249,7 @@
 			)
 		)
 		(property "Value" "BMS_RESET"
-			(at 284.48 132.08 0)
+			(at 285.75 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4697,7 +6259,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
-			(at 284.48 132.08 0)
+			(at 285.75 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4708,7 +6270,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 284.48 132.08 0)
+			(at 285.75 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4719,7 +6281,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 284.48 137.16 0)
+			(at 285.75 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4754,10 +6316,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b7ea0e2a-6a4c-497f-af75-104e351864ce")
 		(property "Reference" "K3"
-			(at 210.82 101.6 0)
+			(at 210.82 100.584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4767,8 +6328,7 @@
 			)
 		)
 		(property "Value" "G6B-2214P-US_DC12"
-			(at 210.82 121.92 0)
-			(hide yes)
+			(at 210.312 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4961,8 +6521,213 @@
 		)
 	)
 	(symbol
+		(lib_id "Anteater Parts:SMAJ15A")
+		(at 116.84 148.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd3bd5f0-db88-4577-aa91-26f6d66fb0dd")
+		(property "Reference" "CR3"
+			(at 120.65 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SMAJ15A"
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Anteater - Diode:SMAJ15A"
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smaj-datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d"
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartID" "SMAJ15A"
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMAJ15A"
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse Inc."
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SearchPath" "Anteater Parts/components/Diode/SMAJ15A"
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_VDC" ""
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current_A" ""
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_V" ""
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_W" ""
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d4356e2-42e6-48c9-a3be-b3fc5d453526")
+		)
+		(pin "2"
+			(uuid "a5889e1e-3275-42a2-a30d-fd1e05328aa0")
+		)
+		(instances
+			(project "ROC_V1"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/1aefbb2c-500e-477f-a207-e2390cd85fb7"
+					(reference "CR3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
-		(at 292.1 147.32 180)
+		(at 293.37 143.51 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4973,7 +6738,7 @@
 		(fields_autoplaced yes)
 		(uuid "c2311fb8-b413-4b2c-a09d-07a55b80d885")
 		(property "Reference" "#PWR069"
-			(at 292.1 143.51 0)
+			(at 293.37 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4984,7 +6749,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 292.1 152.4 0)
+			(at 293.37 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4994,7 +6759,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 292.1 147.32 0)
+			(at 293.37 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5005,7 +6770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 292.1 147.32 0)
+			(at 293.37 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5016,7 +6781,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 292.1 147.32 0)
+			(at 293.37 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5048,10 +6813,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c700f68d-9dfa-49e7-8fb5-1f07130a679d")
 		(property "Reference" "K2"
-			(at 96.52 101.6 0)
+			(at 96.266 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5061,8 +6825,7 @@
 			)
 		)
 		(property "Value" "G6B-2214P-US_DC12"
-			(at 96.52 121.92 0)
-			(hide yes)
+			(at 96.774 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5256,7 +7019,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 295.91 102.87 0)
+		(at 295.91 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5267,7 +7030,7 @@
 		(fields_autoplaced yes)
 		(uuid "d2a46d0f-b692-4225-aded-b3274b67529a")
 		(property "Reference" "#PWR061"
-			(at 295.91 106.68 0)
+			(at 295.91 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5278,7 +7041,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 295.91 97.79 0)
+			(at 295.91 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5288,7 +7051,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 295.91 102.87 0)
+			(at 295.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5299,7 +7062,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 295.91 102.87 0)
+			(at 295.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5310,7 +7073,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 295.91 102.87 0)
+			(at 295.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5414,7 +7177,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 316.23 137.16 90)
+		(at 316.23 133.35 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5425,7 +7188,7 @@
 		(fields_autoplaced yes)
 		(uuid "e039e4c5-ea16-4567-a4c3-2adfdd746128")
 		(property "Reference" "R44"
-			(at 316.23 130.81 90)
+			(at 316.23 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5435,7 +7198,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 316.23 133.35 90)
+			(at 316.23 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5445,7 +7208,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 316.23 138.938 90)
+			(at 316.23 135.128 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5456,7 +7219,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 316.23 137.16 0)
+			(at 316.23 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5467,7 +7230,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 316.23 137.16 0)
+			(at 316.23 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5676,7 +7439,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 316.23 127 0)
+		(at 316.23 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5687,7 +7450,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1addedd-cc75-4cc3-a2c5-b0c0be570170")
 		(property "Reference" "D4"
-			(at 316.23 120.65 0)
+			(at 316.23 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5697,7 +7460,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 316.23 123.19 0)
+			(at 316.23 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5707,7 +7470,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 316.23 127 0)
+			(at 316.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5718,7 +7481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 316.23 127 0)
+			(at 316.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5729,7 +7492,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 316.23 127 0)
+			(at 316.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5740,7 +7503,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 316.23 127 0)
+			(at 316.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5751,7 +7514,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 316.23 127 0)
+			(at 316.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

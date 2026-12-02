@@ -7766,6 +7766,12 @@
 		(uuid "06b5a90c-68e6-4ae0-8ea1-b903c4c25de2")
 	)
 	(junction
+		(at 323.85 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06e59481-e274-4789-a1ad-694d9751f1c4")
+	)
+	(junction
 		(at 214.63 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7794,12 +7800,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "321657f6-4dc1-4f5f-8a41-e28332131a3d")
-	)
-	(junction
-		(at 323.85 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3a01cca9-42a7-462b-aa28-4c62548196d0")
 	)
 	(junction
 		(at 151.13 196.85)
@@ -8042,7 +8042,7 @@
 		(uuid "146584fa-af81-4d17-a307-423ecae5fb36")
 	)
 	(no_connect
-		(at 113.03 177.8)
+		(at 114.3 177.8)
 		(uuid "150c4556-95ea-48be-b761-9e30ab8b164c")
 	)
 	(no_connect
@@ -8058,11 +8058,11 @@
 		(uuid "2a351981-acf0-452e-bfb6-06bc29f9e255")
 	)
 	(no_connect
-		(at 113.03 175.26)
+		(at 114.3 175.26)
 		(uuid "2f9aa832-bab2-4dcc-878e-9f81cd977542")
 	)
 	(no_connect
-		(at 113.03 147.32)
+		(at 114.3 147.32)
 		(uuid "36feb990-5afd-446a-9c5f-7ced3c270d92")
 	)
 	(no_connect
@@ -8070,7 +8070,7 @@
 		(uuid "3a579d1c-9795-4fad-b694-77fbf60127b4")
 	)
 	(no_connect
-		(at 113.03 185.42)
+		(at 114.3 185.42)
 		(uuid "3d77de35-6bd1-4c4c-b861-7cc7f3ce46bb")
 	)
 	(no_connect
@@ -8082,7 +8082,7 @@
 		(uuid "50a930e1-ac7a-4f1b-bedb-52885d6f291c")
 	)
 	(no_connect
-		(at 113.03 182.88)
+		(at 114.3 182.88)
 		(uuid "51e6afc2-3b06-46dc-9d4a-f458481ade75")
 	)
 	(no_connect
@@ -8102,11 +8102,11 @@
 		(uuid "6ce8ddd0-293d-408b-b4ec-6d2a7f100cf9")
 	)
 	(no_connect
-		(at 113.03 187.96)
+		(at 114.3 187.96)
 		(uuid "745d340c-6fa7-4e03-b885-4be0f5e0c10d")
 	)
 	(no_connect
-		(at 113.03 190.5)
+		(at 114.3 190.5)
 		(uuid "783f4c1c-7a19-4a15-b63e-038f8db9fd73")
 	)
 	(no_connect
@@ -8130,7 +8130,7 @@
 		(uuid "9af8d903-0313-4e68-861c-6887437083ba")
 	)
 	(no_connect
-		(at 113.03 180.34)
+		(at 114.3 180.34)
 		(uuid "9ff7c573-1774-4ac6-8ae7-9dae8e7cf2aa")
 	)
 	(no_connect
@@ -8150,7 +8150,7 @@
 		(uuid "c72e1685-0523-4a7d-9ab1-2dd201061ace")
 	)
 	(no_connect
-		(at 113.03 167.64)
+		(at 114.3 167.64)
 		(uuid "cbce1d67-c24b-435f-a446-c782d295790e")
 	)
 	(no_connect
@@ -8174,7 +8174,7 @@
 		(uuid "e3817085-0299-49cd-9e55-03801653ba72")
 	)
 	(no_connect
-		(at 113.03 154.94)
+		(at 114.3 154.94)
 		(uuid "ee43c1e0-865c-4f28-9e8b-420ab9696283")
 	)
 	(no_connect
@@ -8186,7 +8186,7 @@
 		(uuid "fa7d145a-9804-45d9-bc09-8f193c366b00")
 	)
 	(no_connect
-		(at 113.03 193.04)
+		(at 114.3 193.04)
 		(uuid "fe902b8c-9bbf-4862-b1b2-d477220d2226")
 	)
 	(wire
@@ -10040,7 +10040,7 @@
 		(uuid "0fde9e65-cec1-423e-923a-b438b67516b4")
 	)
 	(label "LP2_SIGNAL"
-		(at 113.03 152.4 0)
+		(at 114.3 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10048,6 +10048,16 @@
 			(justify left bottom)
 		)
 		(uuid "103b5782-60b0-4ebb-9081-ee92c24e6b78")
+	)
+	(label "BRK_LIGHT_SIGNAL"
+		(at 82.55 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "115cb745-a1a9-4fc5-9e51-1e287bc0a38c")
 	)
 	(label "BSPD_RESET+"
 		(at 36.83 143.51 180)
@@ -10270,7 +10280,7 @@
 		(uuid "37f72d87-5d7e-4cc3-8162-b3bcb0ff1748")
 	)
 	(label "LP1+"
-		(at 113.03 137.16 0)
+		(at 114.3 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10320,7 +10330,7 @@
 		(uuid "4690141c-a426-4aa9-9040-ed7b3de8b4b7")
 	)
 	(label "TH2+"
-		(at 113.03 162.56 0)
+		(at 114.3 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10350,7 +10360,7 @@
 		(uuid "4f231c61-095d-4ce3-b6ec-a7537f1a6e7f")
 	)
 	(label "TH1-"
-		(at 113.03 160.02 0)
+		(at 114.3 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10369,16 +10379,6 @@
 		)
 		(uuid "554f9cb5-681c-4ca9-b0c3-ae1d667286b3")
 	)
-	(label "BRAKE_SIGNAL"
-		(at 82.55 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "55e04f31-d279-4e0e-b071-426c9a8bbd08")
-	)
 	(label "BRAKE_LIGHT-"
 		(at 82.55 167.64 0)
 		(effects
@@ -10390,7 +10390,7 @@
 		(uuid "5861c76c-f440-4279-a682-64338514e689")
 	)
 	(label "CAN_L"
-		(at 113.03 172.72 0)
+		(at 114.3 172.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10410,7 +10410,7 @@
 		(uuid "6213f627-184c-4fab-9068-5e1bf1b244f1")
 	)
 	(label "LP1-"
-		(at 113.03 139.7 0)
+		(at 114.3 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10640,7 +10640,7 @@
 		(uuid "9a681f9a-a997-486c-a0b6-5216afb2d78a")
 	)
 	(label "LP2+"
-		(at 113.03 142.24 0)
+		(at 114.3 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10700,7 +10700,7 @@
 		(uuid "abfb7196-2d30-463e-aaac-169e38aeb1a8")
 	)
 	(label "CAN_H"
-		(at 113.03 170.18 0)
+		(at 114.3 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10729,7 +10729,7 @@
 		)
 		(uuid "b075226b-523d-413a-9cc5-cd18df61e73d")
 	)
-	(label "BRAKE_SIGNAL"
+	(label "BRK_LIGHT_SIGNAL"
 		(at 52.07 59.69 180)
 		(effects
 			(font
@@ -10770,7 +10770,7 @@
 		(uuid "b7c27c18-c60c-421a-ace5-ec1024ee80c2")
 	)
 	(label "TH2-"
-		(at 113.03 165.1 0)
+		(at 114.3 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10800,7 +10800,7 @@
 		(uuid "c0087a19-31e1-4f5b-912d-b4d350e8a54c")
 	)
 	(label "LP2-"
-		(at 113.03 144.78 0)
+		(at 114.3 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10959,7 +10959,7 @@
 		)
 		(uuid "db5e807e-e9e6-44c6-b291-6f0719900d38")
 	)
-	(label "IMD_FAULT_LED-"
+	(label "IMD_FAULT_LED+"
 		(at 290.83 139.7 0)
 		(effects
 			(font
@@ -10990,7 +10990,7 @@
 		(uuid "e6bf30c0-42b2-4cd4-b1c4-a0d029e83fe0")
 	)
 	(label "LP1_SIGNAL"
-		(at 113.03 149.86 0)
+		(at 114.3 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11060,7 +11060,7 @@
 		(uuid "fa98ab3c-64a5-404e-9904-da26f9ce7617")
 	)
 	(label "TH1+"
-		(at 113.03 157.48 0)
+		(at 114.3 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12292,7 +12292,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2f43ad85-830f-4a85-af31-09a1e6119075")
 		(property "Reference" "U3"
 			(at 71.12 118.11 0)
@@ -12305,8 +12304,7 @@
 			)
 		)
 		(property "Value" "5323"
-			(at 71.12 25.4 0)
-			(hide yes)
+			(at 59.182 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12743,7 +12741,6 @@
 		)
 		(property "Value" "ADS7142IRUGR"
 			(at 195.58 115.57 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13504,7 +13501,7 @@
 	)
 	(symbol
 		(lib_id "Anteater Parts:TE_776087-1")
-		(at 105.41 165.1 180)
+		(at 106.68 165.1 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13515,7 +13512,7 @@
 		(fields_autoplaced yes)
 		(uuid "574f956b-b9af-4602-acee-01274921ae76")
 		(property "Reference" "J4"
-			(at 104.14 132.08 0)
+			(at 105.41 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13525,7 +13522,7 @@
 			)
 		)
 		(property "Value" "TE_776087-1"
-			(at 104.14 132.59 0)
+			(at 105.41 132.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13536,7 +13533,7 @@
 			)
 		)
 		(property "Footprint" "Anteater - Connector:TE_776087-1"
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13547,7 +13544,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773950-7&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=776087-1"
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13558,7 +13555,7 @@
 			)
 		)
 		(property "Description" "AMPSEAL"
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13569,7 +13566,7 @@
 			)
 		)
 		(property "Current_A" ""
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13580,7 +13577,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13591,7 +13588,7 @@
 			)
 		)
 		(property "Power_W" ""
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13602,7 +13599,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13613,7 +13610,7 @@
 			)
 		)
 		(property "Voltage_V" ""
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13624,7 +13621,7 @@
 			)
 		)
 		(property "Voltage_VDC" ""
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13635,7 +13632,7 @@
 			)
 		)
 		(property "SearchPath" "Anteater Parts/components/Connector/TE_776087-1"
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13646,7 +13643,7 @@
 			)
 		)
 		(property "Manufacturer" "TE Connectivity"
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13657,7 +13654,7 @@
 			)
 		)
 		(property "MPN" "TE_776087-1"
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13668,7 +13665,7 @@
 			)
 		)
 		(property "PartID" "TE_776087-1"
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13679,7 +13676,7 @@
 			)
 		)
 		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
-			(at 105.41 165.1 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15769,7 +15766,6 @@
 		)
 		(property "Value" "ADS1115IDGST"
 			(at 300.99 49.53 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19633,7 +19629,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f20aef56-c34d-4f42-8209-eee7194a2597")
 		(property "Reference" "U1"
 			(at 196.85 26.67 0)
@@ -19646,8 +19641,7 @@
 			)
 		)
 		(property "Value" "TCAN330GD"
-			(at 196.85 44.45 0)
-			(hide yes)
+			(at 197.612 42.926 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
