@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "beee4d43-00c3-4d23-a390-65c490a7974e")
+	(uuid "b6344306-2013-45b9-92bc-804ae74a87c8")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Anteater Parts:TLC555ID"
@@ -715,292 +715,333 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "RED_LED oscillates at 2.5 to 5 Hz\n"
+	(text "RTML_LED oscillates at 0.6 to 1.3 3 Hz \n\n"
 		(exclude_from_sim no)
-		(at 169.926 63.246 0)
+		(at 148.59 64.516 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "a9daf984-255a-41d8-8f00-4dd6c68e1309")
+		(uuid "142b7f1e-2b93-4ef8-b0d6-4de7b14204bd")
 	)
-	(text "Frequency 3.006 Hx \nDuty cycle 50% \n"
+	(text "oscillates at 0.793 Hz \nduty cycle 50%\nRTM_555_OUT about 4.9 V when high 0.1 V when low\n"
 		(exclude_from_sim no)
-		(at 170.688 119.38 0)
+		(at 146.558 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "e06b2a6f-fe44-48c5-a272-97008fe7b1c1")
-	)
-	(text "TSSI_555_OUT, when high about 4.9 V, low about 0.1 V no gate drive needed\n"
-		(exclude_from_sim no)
-		(at 91.694 96.266 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f153102f-69fd-4644-94e6-d08fcb82452a")
+		(uuid "2362b899-7a97-4412-a698-59835d55f6bc")
 	)
 	(junction
-		(at 132.08 86.36)
+		(at 109.22 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0373c2c8-5e8a-43b8-9733-9b41411ed4eb")
+		(uuid "0fc01c93-5023-4426-817f-c9e913d99b25")
 	)
 	(junction
-		(at 127 83.82)
-		(diameter 0)
-		(color 0 0 255 1)
-		(uuid "5068c933-6ba4-4daa-8116-87497407f83a")
-	)
-	(junction
-		(at 132.08 76.2)
-		(diameter 0)
-		(color 0 0 255 1)
-		(uuid "d2c3190c-72b2-4dbc-a72f-29cb74fd94fd")
-	)
-	(junction
-		(at 132.08 110.49)
+		(at 116.84 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d472fe66-67b9-4777-8ad7-2aa16cb7d0ac")
+		(uuid "18fb6464-1b3f-440b-bc96-a769af0b0608")
 	)
 	(junction
-		(at 115.57 91.44)
+		(at 97.79 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ee7151c2-88a6-405b-b72b-a27a30005c32")
+		(uuid "6ee96c3c-89d0-4b0b-8f05-6ba83fd698a0")
+	)
+	(junction
+		(at 116.84 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9fc001be-c9f7-4c6e-965b-41b46aab23c3")
+	)
+	(junction
+		(at 92.71 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1582619-abaf-4a18-885c-5d60f088eaff")
 	)
 	(no_connect
-		(at 201.93 88.9)
-		(uuid "e9aafcf1-9279-4126-a119-36a98a3521d6")
+		(at 184.15 87.63)
+		(uuid "3e6c9f38-1c3c-464a-935e-c6046bcc871e")
 	)
 	(wire
 		(pts
-			(xy 127 83.82) (xy 127 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "02478e99-3d2d-4b13-86f4-b778fbb1fdc0")
-	)
-	(wire
-		(pts
-			(xy 201.93 93.98) (xy 201.93 110.49)
+			(xy 116.84 69.85) (xy 116.84 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "06f8b06e-a516-4c78-b11d-7c227af483aa")
+		(uuid "0da4ba55-7b9b-410b-b49c-206cd435682e")
 	)
 	(wire
 		(pts
-			(xy 132.08 76.2) (xy 220.98 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "29c62f1b-616b-4a79-8823-e532f451aa42")
-	)
-	(wire
-		(pts
-			(xy 128.27 110.49) (xy 132.08 110.49)
+			(xy 97.79 85.09) (xy 116.84 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2aa2ea30-f9a6-4293-8004-4d224a85857c")
+		(uuid "157e8688-bd19-4676-9296-2421c544b857")
 	)
 	(wire
 		(pts
-			(xy 132.08 85.09) (xy 132.08 86.36)
+			(xy 116.84 92.71) (xy 116.84 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "382a3237-6719-4b70-bd87-85d44a164ea4")
+		(uuid "242b6633-85f1-4a47-9c91-a9117eb30e0f")
 	)
 	(wire
 		(pts
-			(xy 132.08 110.49) (xy 166.37 110.49)
+			(xy 86.36 85.09) (xy 97.79 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3f518efe-3319-4251-954a-9ca9565875ce")
+		(uuid "2b98bc66-afa2-4ed3-aaf2-1d82cd1b80bb")
 	)
 	(wire
 		(pts
-			(xy 132.08 86.36) (xy 135.89 86.36)
+			(xy 109.22 69.85) (xy 109.22 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3fb84533-dcbc-471b-b2a1-e2674e9d1618")
+		(uuid "332daff2-b7f1-4cd5-9074-ff3aa9c11256")
 	)
 	(wire
 		(pts
-			(xy 110.49 91.44) (xy 115.57 91.44)
+			(xy 118.11 92.71) (xy 116.84 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "44f90817-cf4c-465f-bcc0-a3b5bcd1c679")
+		(uuid "4aa02d15-3c51-452f-920f-847bef77e6be")
 	)
 	(wire
 		(pts
-			(xy 127 76.2) (xy 132.08 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "5fca687f-3bde-4685-aa16-bd8c77bbbe8e")
-	)
-	(wire
-		(pts
-			(xy 220.98 91.44) (xy 201.93 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "64cb5865-4dc9-46ad-b570-2338e12afd27")
-	)
-	(wire
-		(pts
-			(xy 125.73 100.33) (xy 135.89 100.33)
+			(xy 92.71 90.17) (xy 118.11 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "676ffbd0-81cc-4ce1-b3cd-7ead77ebff75")
+		(uuid "52c9e731-525b-41aa-89d0-897884d7282a")
 	)
 	(wire
 		(pts
-			(xy 115.57 91.44) (xy 135.89 91.44)
+			(xy 97.79 111.76) (xy 143.51 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a2c1ae7d-411b-4ddd-9366-b106b39419e7")
+		(uuid "5af8cd12-6fa3-4e4d-a828-b1f22ff3763a")
 	)
 	(wire
 		(pts
-			(xy 135.89 100.33) (xy 135.89 93.98)
+			(xy 115.57 101.6) (xy 116.84 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "abe1737c-c76c-4e86-9113-2a5147cf040c")
+		(uuid "6659113a-d69f-42e6-87f8-3e27a3ff36a6")
 	)
 	(wire
 		(pts
-			(xy 127 88.9) (xy 127 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "bb5c9e72-af85-40ec-8570-4ba273111ba4")
-	)
-	(wire
-		(pts
-			(xy 132.08 110.49) (xy 132.08 86.36)
+			(xy 97.79 85.09) (xy 97.79 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c6205eb9-e8a3-4d35-bbcc-6eadff87d640")
+		(uuid "6747e28c-8c90-44ac-81aa-6d1eafc2a04a")
 	)
 	(wire
 		(pts
-			(xy 220.98 76.2) (xy 220.98 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "cf970bfd-e4b2-4fdf-bdfa-c2e5cbd39315")
-	)
-	(wire
-		(pts
-			(xy 135.89 88.9) (xy 127 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "d4877e44-70e2-4769-8b73-ccc17172fc9b")
-	)
-	(wire
-		(pts
-			(xy 115.57 83.82) (xy 127 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "d77977c6-583f-41a2-91e1-b402a1b85c22")
-	)
-	(wire
-		(pts
-			(xy 132.08 76.2) (xy 132.08 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "e01e4038-bacf-47dd-b4e7-332415e914ed")
-	)
-	(wire
-		(pts
-			(xy 201.93 110.49) (xy 173.99 110.49)
+			(xy 109.22 73.66) (xy 109.22 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ee05344a-5772-487c-ac57-28d98886bb9d")
+		(uuid "6ee06131-1480-4ad3-b583-028c316cce02")
 	)
-	(label "pin 2 & 6"
-		(at 139.7 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 116.84 81.28) (xy 116.84 85.09)
 		)
-		(uuid "698629e6-ad85-4f66-afc4-3c488855393c")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74fdc653-d4c3-4f17-b72f-92db5c04c9dc")
 	)
-	(global_label "TSSI_RESET"
+	(wire
+		(pts
+			(xy 116.84 69.85) (xy 109.22 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b3bcd8f-f1d9-48a2-8ba4-a023d01fbe6c")
+	)
+	(wire
+		(pts
+			(xy 184.15 80.01) (xy 184.15 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cba9c0e-08d8-4bc0-9a8c-dc39509461fd")
+	)
+	(wire
+		(pts
+			(xy 92.71 74.93) (xy 92.71 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84408559-431f-4f26-8b96-574af0032c6b")
+	)
+	(wire
+		(pts
+			(xy 185.42 80.01) (xy 184.15 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a39d912-6de8-4839-bd52-6758556475c4")
+	)
+	(wire
+		(pts
+			(xy 195.58 92.71) (xy 184.15 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ce45c9a-22f5-481c-b5d5-ea09596ef88a")
+	)
+	(wire
+		(pts
+			(xy 184.15 90.17) (xy 196.85 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91631aaa-802e-40df-9dd5-eadfee6af470")
+	)
+	(wire
+		(pts
+			(xy 86.36 90.17) (xy 92.71 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9327da9c-c119-4ef5-8578-a90a0577ddbf")
+	)
+	(wire
+		(pts
+			(xy 151.13 111.76) (xy 195.58 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98034de4-7df3-4f9f-ba1a-5cc8a6108435")
+	)
+	(wire
+		(pts
+			(xy 116.84 85.09) (xy 118.11 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99d3fe0b-b08d-455b-8ddc-dd0bff23a34e")
+	)
+	(wire
+		(pts
+			(xy 92.71 82.55) (xy 92.71 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5441174-0da6-4d2d-b237-f2fab05414af")
+	)
+	(wire
+		(pts
+			(xy 196.85 69.85) (xy 116.84 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca9be106-38fb-49ef-861a-1a8716cc9ef9")
+	)
+	(wire
+		(pts
+			(xy 109.22 87.63) (xy 118.11 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc9012ee-1d36-4277-850b-c16c616861ca")
+	)
+	(wire
+		(pts
+			(xy 196.85 90.17) (xy 196.85 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0fe489f-705d-4005-8534-dbf38d4b13ae")
+	)
+	(wire
+		(pts
+			(xy 92.71 73.66) (xy 109.22 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6374d61-c59a-42d7-b9e1-6e462a4fa4b8")
+	)
+	(wire
+		(pts
+			(xy 195.58 111.76) (xy 195.58 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9dd5a20-1441-468a-845e-4c8c7a28afc4")
+	)
+	(global_label "RTM_555_OUT"
 		(shape input)
-		(at 125.73 100.33 180)
+		(at 86.36 90.17 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1008,9 +1049,9 @@
 			)
 			(justify right)
 		)
-		(uuid "3cf67f88-5117-4b04-9473-3ccc1dce5946")
+		(uuid "162541db-d50e-4b49-9246-fd809f992f39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.0407 100.33 0)
+			(at 70.4935 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1022,9 +1063,9 @@
 			)
 		)
 	)
-	(global_label "TSSI_VDD"
+	(global_label "RTM_VDD"
 		(shape input)
-		(at 201.93 86.36 0)
+		(at 185.42 80.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1032,9 +1073,9 @@
 			)
 			(justify left)
 		)
-		(uuid "4d3b8845-e7f6-454b-a4f6-09fdcfb5154a")
+		(uuid "3b521ddb-2d38-47d2-8ffb-487166c43ca4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 213.5028 86.36 0)
+			(at 196.6904 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1046,9 +1087,9 @@
 			)
 		)
 	)
-	(global_label "TSSI_GROUND"
+	(global_label "RTM_GROUND"
 		(shape input)
-		(at 128.27 110.49 180)
+		(at 86.36 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1056,9 +1097,9 @@
 			)
 			(justify right)
 		)
-		(uuid "bad1e9a3-11b4-4af4-9f31-1fed0fe4bf16")
+		(uuid "a0cd5bad-ee80-4ddb-8fe5-87426018f010")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.5243 110.49 0)
+			(at 70.9167 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1070,9 +1111,9 @@
 			)
 		)
 	)
-	(global_label "TSSI_555_OUT"
+	(global_label "RTM_RESET"
 		(shape input)
-		(at 110.49 91.44 180)
+		(at 115.57 101.6 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1080,9 +1121,9 @@
 			)
 			(justify right)
 		)
-		(uuid "c0ec48dc-7695-4091-9ef1-6b7aec4f500d")
+		(uuid "d1da5ced-9789-44e8-a3e4-21ad70e04645")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 94.3211 91.44 0)
+			(at 102.1831 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1095,8 +1136,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 115.57 87.63 0)
+		(lib_id "Device:C")
+		(at 116.84 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1105,9 +1146,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "04d1d87d-557e-4132-a4a8-32c311769db8")
-		(property "Reference" "R12"
-			(at 118.11 86.3599 0)
+		(uuid "babcc51e-ce8f-4aa7-b0c8-b1e751a6751d")
+		(property "Reference" "C4"
+			(at 120.65 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1117,8 +1158,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24k"
-			(at 118.11 88.8999 0)
+		(property "Value" "100 uF"
+			(at 120.65 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1129,7 +1170,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.792 87.63 90)
+			(at 117.8052 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1140,7 +1181,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 87.63 0)
+			(at 116.84 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1150,8 +1191,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 115.57 87.63 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 116.84 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1162,23 +1203,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "d219e059-51b8-4550-b118-fe1cc86b4085")
+			(uuid "f3facccc-b26e-4593-a8e2-10c9e8f2cf41")
 		)
 		(pin "2"
-			(uuid "6b9889d1-b51d-4866-a4f6-0467559fd0c8")
+			(uuid "de6c7c63-ff5a-465a-9a06-76eb9f968428")
 		)
 		(instances
-			(project "ROC_V1"
-				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d/2db4eff8-90db-475d-917d-2c67746f9aa1"
-					(reference "R12")
+			(project "ROCB"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d/d6562e8c-afd4-4d2d-b123-f8f32d2da48f"
+					(reference "C4")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Anteater Parts:TLC555ID")
-		(at 135.89 86.36 0)
+		(lib_id "Device:R")
+		(at 92.71 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1187,9 +1228,91 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4555fb84-b91b-4dcc-891d-26b2a7ef6252")
-		(property "Reference" "U2"
-			(at 168.91 78.74 0)
+		(uuid "ca1904e5-5804-4436-9517-043e211ea7eb")
+		(property "Reference" "R13"
+			(at 95.25 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "9.1k"
+			(at 95.25 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.932 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 92.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bbc8861b-3ae1-4f61-9d7f-e40d48a6133e")
+		)
+		(pin "2"
+			(uuid "46862b90-ed2c-4ec7-be3b-ea607c9d9b43")
+		)
+		(instances
+			(project "ROCB"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d/d6562e8c-afd4-4d2d-b123-f8f32d2da48f"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Anteater Parts:TLC555ID")
+		(at 118.11 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb29b992-b5e9-452c-a4cd-3be4ec44eab9")
+		(property "Reference" "U3"
+			(at 151.13 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1199,7 +1322,7 @@
 			)
 		)
 		(property "Value" "TLC555ID"
-			(at 168.91 78.74 0)
+			(at 151.13 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1210,7 +1333,7 @@
 			)
 		)
 		(property "Footprint" "Anteater - Timer:TLC555ID"
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1222,7 +1345,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/gpn/tlc555"
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1234,7 +1357,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1245,7 +1368,7 @@
 			)
 		)
 		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1256,7 +1379,7 @@
 			)
 		)
 		(property "PartID" "TLC555ID"
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1267,7 +1390,7 @@
 			)
 		)
 		(property "MPN" "TLC555ID"
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1278,7 +1401,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1289,7 +1412,7 @@
 			)
 		)
 		(property "SearchPath" "Anteater Parts/components/Timer/TLC555ID"
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1300,7 +1423,7 @@
 			)
 		)
 		(property "Package" "8-SOIC"
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1311,7 +1434,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1322,7 +1445,7 @@
 			)
 		)
 		(property "Voltage_VDC" ""
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1333,7 +1456,7 @@
 			)
 		)
 		(property "Current_A" ""
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1344,7 +1467,7 @@
 			)
 		)
 		(property "Voltage_V" ""
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1355,7 +1478,7 @@
 			)
 		)
 		(property "Power_W" ""
-			(at 135.89 86.36 0)
+			(at 118.11 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1366,33 +1489,33 @@
 			)
 		)
 		(pin "7"
-			(uuid "be0533ca-b8c3-424a-be57-78d22555db19")
+			(uuid "26d60f8d-ae7e-4ced-a53d-8b1cf6be27c6")
 		)
 		(pin "6"
-			(uuid "eed6dd44-b14f-48e5-abd9-9a1b0613efc0")
+			(uuid "82d50baf-3308-4025-9955-185261cf505a")
 		)
 		(pin "8"
-			(uuid "a78845aa-4b26-49aa-8ba5-44758c5f45a3")
+			(uuid "9c671ae4-8214-47f2-93d8-0d904271a1d2")
 		)
 		(pin "5"
-			(uuid "8022cb4b-307e-482b-9093-efd5d91e56f0")
+			(uuid "9074d4f4-f30a-4224-baaf-dd39fcc849df")
 		)
 		(pin "2"
-			(uuid "70c3adc8-a923-4fb0-a00a-d81cc6400317")
+			(uuid "b6913ec9-9adc-43bd-9df1-62a578015776")
 		)
 		(pin "1"
-			(uuid "f420ed0b-af76-4caf-8194-bd8929f56d1e")
+			(uuid "c7643008-8a01-4661-a462-5c4baea91e3c")
 		)
 		(pin "4"
-			(uuid "ce618ad9-8897-48f0-a872-328eaddcb5aa")
+			(uuid "9e2e3363-34c0-4001-9e7d-de0e1ddd3ca3")
 		)
 		(pin "3"
-			(uuid "9b85f26b-82ef-4398-8ac3-593d36d59bf2")
+			(uuid "a5a60d7e-ceeb-4fec-8e5b-5cbd282be17e")
 		)
 		(instances
-			(project "ROC_V1"
-				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d/2db4eff8-90db-475d-917d-2c67746f9aa1"
-					(reference "U2")
+			(project "ROCB"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d/d6562e8c-afd4-4d2d-b123-f8f32d2da48f"
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -1400,7 +1523,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 132.08 81.28 0)
+		(at 147.32 111.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1409,91 +1532,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "93fc987b-d62c-46f8-a6a9-438b9a36e841")
-		(property "Reference" "C2"
-			(at 135.89 80.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10 uF"
-			(at 135.89 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.0452 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 132.08 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "15a7cccc-23b2-4ce7-bf2f-c5dacb66b037")
-		)
-		(pin "2"
-			(uuid "38c7633f-815f-4536-af99-1f33adf16a67")
-		)
-		(instances
-			(project "ROC_V1"
-				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d/2db4eff8-90db-475d-917d-2c67746f9aa1"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 170.18 110.49 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f678c917-6ffd-4555-988c-f3c1b26151bb")
-		(property "Reference" "C1"
-			(at 170.18 102.87 90)
+		(uuid "f898e8c6-820d-4dc3-a6d8-9d162b9cd730")
+		(property "Reference" "C3"
+			(at 147.32 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1503,7 +1544,7 @@
 			)
 		)
 		(property "Value" "0.01 uF"
-			(at 170.18 105.41 90)
+			(at 147.32 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1512,8 +1553,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 173.99 109.5248 0)
+		(property "Footprint" ""
+			(at 151.13 110.7948 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1524,7 +1565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 110.49 0)
+			(at 147.32 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1535,7 +1576,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 170.18 110.49 0)
+			(at 147.32 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1546,15 +1587,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "2fbc9849-e5e6-4f04-94c1-71e7cb0f41d0")
+			(uuid "86ffe406-ea30-44a8-82e7-18cffca9f3ed")
 		)
 		(pin "2"
-			(uuid "ad150321-3561-4717-8a15-d103f65a5b72")
+			(uuid "1a2db3d6-1f05-4716-8d1b-cd88c7835ba2")
 		)
 		(instances
-			(project "ROC_V1"
-				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d/2db4eff8-90db-475d-917d-2c67746f9aa1"
-					(reference "C1")
+			(project "ROCB"
+				(path "/19cb6025-5afe-4cbe-82f8-7b7ab9da466c/82463a24-1cbe-48d9-b1a9-86a7a119fb6d/d6562e8c-afd4-4d2d-b123-f8f32d2da48f"
+					(reference "C3")
 					(unit 1)
 				)
 			)

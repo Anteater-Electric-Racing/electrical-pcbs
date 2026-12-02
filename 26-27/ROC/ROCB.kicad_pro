@@ -466,7 +466,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "error",
+      "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -489,7 +489,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ROC.kicad_pro",
+    "filename": "ROCB.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -527,6 +527,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -616,7 +617,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 0,
+      "hop_over_size_choice": 2,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -626,7 +627,7 @@
       "label_size_ratio": 0.25,
       "operating_point_overlay_i_precision": 3,
       "operating_point_overlay_i_range": "~A",
-      "operating_point_overlay_v_precision": 1,
+      "operating_point_overlay_v_precision": 3,
       "operating_point_overlay_v_range": "~V",
       "overbar_offset_ratio": 1.23,
       "pin_symbol_size": 0.0,
@@ -644,18 +645,26 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ROC.kicad_sch",
-        "name": "ROC",
-        "uuid": "beb4defa-a91c-4f5d-8b77-131846075617"
+        "filename": "ROCB.kicad_sch",
+        "name": "Root",
+        "uuid": "19cb6025-5afe-4cbe-82f8-7b7ab9da466c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R47,#FLG1-8,J3,J5,#PWR46,#PWR60,#PWR75-77,CR1-3,U2,U8,TP3-6,TP12-13",
     "variants": []
   },
   "sheets": [
     [
-      "beb4defa-a91c-4f5d-8b77-131846075617",
-      "ROC"
+      "19cb6025-5afe-4cbe-82f8-7b7ab9da466c",
+      "Root"
+    ],
+    [
+      "82463a24-1cbe-48d9-b1a9-86a7a119fb6d",
+      "LED"
+    ],
+    [
+      "1aefbb2c-500e-477f-a207-e2390cd85fb7",
+      "LATCH"
     ]
   ],
   "text_variables": {},
