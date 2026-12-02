@@ -3,7 +3,8 @@
 Stored in appdata/boards.json inside the library, so it is shared through Publish:
     {"version": 1,
      "boards": {"26-27/HVB": {"name": "HVB", "season": "26-27"}},      # boards added by hand
-     "usage": {"<part ID>": {"26-27/FOCB": {"refs": "R1-R4, R7", "qty": 5, "source": "manual"}}}}
+     "usage": {"<part ID>": {"26-27/FOCB": {"refs": "R1-R4, R7", "qty": 5, "source": "manual"}}},
+     "excluded": ["26-27/VCU"]}                                         # boards kept out of the library
 
 Boards with a KiCad project in a season folder (26-27/, 25-26 Archive/, ...) are
 discovered automatically, keyed by season + name so next year's boards stay separate.
@@ -28,6 +29,7 @@ def load(lib):
     data.setdefault("version", 1)
     data.setdefault("boards", {})
     data.setdefault("usage", {})
+    data.setdefault("excluded", [])
     return data
 
 
@@ -55,6 +57,7 @@ def migrate(lib, data):
 def save(lib, data):
     migrate(lib, data)
     data["usage"] = {p: b for p, b in sorted(data["usage"].items()) if b}
+    data["excluded"] = sorted(set(data.get("excluded", [])))
     lib.transaction({FILE: json_bytes(data)}, lib.revision())
 
 
@@ -109,6 +112,8 @@ def all_boards(lib, data=None):
         for key in per_part:
             season, _, name = key.partition("/")
             boards.setdefault(key, dict(key=key, name=name, season=season, project="", archived=True))
+    for b in boards.values():
+        b["excluded"] = b["key"] in data["excluded"]
     return sorted(boards.values(), key=lambda b: (-int(b["season"][:2]), b["name"].lower()))
 
 
@@ -193,19 +198,38 @@ def import_schematic(lib, board_key, kicad_cli):
     return dict(state(lib), imported=sum(len(v) for v in refs.values()), notInLibrary=others)
 
 
+def set_excluded(lib, board_key, excluded):
+    """Keep a board out of the parts library (no auto-added parts, tags or to-do list), or bring it back."""
+    data = load(lib)
+    if excluded:
+        data["excluded"].append(board_key)
+        for per_part in data["usage"].values():
+            if per_part.get(board_key, {}).get("source") == "schematic":
+                del per_part[board_key]
+    else:
+        data["excluded"] = [k for k in data["excluded"] if k != board_key]
+    save(lib, data)
+    return state(lib)
+
+
 def remove_part(data, part_id):
     data["usage"].pop(part_id, None)
 
 
 def state(lib):
     data = migrate(lib, load(lib))
-    return dict(boards=all_boards(lib, data), usage=data["usage"])
+    report = lib.root / APPDATA / "board-parts.json"
+    parts = json.loads(report.read_text(encoding="utf-8")).get("boards", {}) if report.exists() else {}
+    return dict(boards=all_boards(lib, data), usage=data["usage"], parts=parts)
 
 
 def merge(base, ours, theirs, prefer=None):
     """Three-way merge of boards.json for Publish (ours=upstream, theirs=local). None on a clash."""
     b, o, t = (json.loads(x) if x else {"boards": {}, "usage": {}} for x in (base, ours, theirs))
     out = {"version": 1, "boards": {**o.get("boards", {}), **t.get("boards", {})}, "usage": {}}
+    be, oe, te = (set(x.get("excluded", [])) for x in (b, o, t))
+    out["excluded"] = sorted((oe & te) | (oe - be) | (te - be))  # keep each side's additions, drop each side's removals
+    out["excluded"] = sorted(set(out["excluded"]) - ((be - oe) | (be - te)))
     clashes = []
     for pid in set(o.get("usage", {})) | set(t.get("usage", {})) | set(b.get("usage", {})):
         bu, ou, tu = (x.get("usage", {}).get(pid, {}) for x in (b, o, t))

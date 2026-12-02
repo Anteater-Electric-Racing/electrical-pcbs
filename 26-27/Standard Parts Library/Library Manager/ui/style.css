@@ -2281,3 +2281,17 @@ input[type="range"] {
   margin-top: 6px;
   color: #b42318;
 }
+
+/* Anteater Racing addition: a board's to-do lists (needs an MPN / can't be added yet) */
+.todo-heading {
+  margin: 28px 0 4px;
+  font-size: 15px;
+}
+.todo-heading span {
+  margin-left: 6px;
+  color: var(--muted, #888);
+  font-weight: 500;
+}
+.board-table.todo tbody tr {
+  cursor: default;
+}

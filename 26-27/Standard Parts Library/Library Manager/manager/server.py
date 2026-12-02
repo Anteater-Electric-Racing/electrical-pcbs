@@ -485,6 +485,15 @@ def run(library=None, port=0, open_browser=True, desktop=False, parent_pid=None)
                             return self.send(B.add_board(lib, data.get("name"), data.get("season")))
                         if path == "/api/boards/import":
                             return self.send(B.import_schematic(lib, data["board"], kicad.cli_path()))
+                        if path == "/api/boards/exclude":
+                            return self.send(B.set_excluded(lib, data["board"], bool(data.get("excluded"))))
+                        if path == "/api/boards/check":  # refresh the to-do lists (parts are added by GitHub)
+                            from . import anteater_boardparts
+
+                            if not kicad.cli_path():
+                                raise ValueError("KiCad CLI was not found; install KiCad 10")
+                            anteater_boardparts.run(lib, kicad.cli_path(), add=False)
+                            return self.send(B.state(lib))
                     if path == "/api/note-image":  # Anteater Racing addition: pictures in Notes
                         from . import anteater_noteimages
 

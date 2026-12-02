@@ -250,7 +250,7 @@ def _resolve(g, prefer=None):
                 continue
             (g.top / path).write_text(merged, encoding="utf-8", newline="")
             g.run("add", "--", path)
-        elif lp and lp.startswith(DERIVED):
+        elif lp and (lp.startswith(DERIVED) or lp == "appdata/board-parts.json"):
             # take upstream's copy; it is regenerated from the merged catalog afterwards
             if g.run("checkout", "--ours", "--", path, check=False).returncode:
                 g.run("rm", "-q", "--cached", "--", path, check=False)

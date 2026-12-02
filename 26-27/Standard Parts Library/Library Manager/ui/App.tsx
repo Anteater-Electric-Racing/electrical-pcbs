@@ -315,7 +315,7 @@ export default function App() {
         >
           <CircuitBoard size={17} />
           Boards
-          <span>{boards?.boards.filter((b) => b.season === boards.boards[0]?.season).length || 0}</span>
+          <span>{boards?.boards.filter((b) => !b.excluded && b.season === boards.boards[0]?.season).length || 0}</span>
         </button>
         <button
           className={"nav-item " + (view === "setup" ? "active" : "")}
