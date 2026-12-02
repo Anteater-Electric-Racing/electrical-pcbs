@@ -1978,10 +1978,22 @@
 		(uuid "32edefb2-dded-43a2-b8b4-48737003c626")
 	)
 	(junction
+		(at 101.6 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "349a24a8-5d15-40b8-a356-28541df52844")
+	)
+	(junction
 		(at 77.47 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "33c4977c-a8e5-4238-b374-43057af7fd19")
+		(uuid "37806bae-ac85-4388-b6e7-e64ad1b8c22f")
+	)
+	(junction
+		(at 245.11 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47c87c3d-dae9-43c6-b530-06319d29a442")
 	)
 	(junction
 		(at 90.17 58.42)
@@ -2020,10 +2032,22 @@
 		(uuid "690b77b9-33c6-4645-9fe0-a6f1f133eca0")
 	)
 	(junction
+		(at 248.92 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71a840ae-78fa-42fd-8e45-f261994de9d9")
+	)
+	(junction
 		(at 248.92 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76db41b0-8c76-4792-bdb7-f8dd66f31324")
+	)
+	(junction
+		(at 248.92 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d3979c2-e7c4-450b-a362-c5e02c7e7ffc")
 	)
 	(junction
 		(at 201.93 60.96)
@@ -2080,6 +2104,12 @@
 		(uuid "b9154862-fba9-438f-9231-94ac0913e7cd")
 	)
 	(junction
+		(at 240.03 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b95e8249-be95-446d-84cc-105964355ace")
+	)
+	(junction
 		(at 48.26 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2108,6 +2138,12 @@
 		(diameter 0)
 		(color 0 132 0 1)
 		(uuid "c9c43711-0497-4f47-9207-9b29d66891f6")
+	)
+	(junction
+		(at 124.46 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb8b3dfd-8963-4ca8-aad4-12a27e8f9490")
 	)
 	(junction
 		(at 201.93 35.56)
@@ -2181,7 +2217,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 53.34) (xy 255.27 53.34)
+			(xy 240.03 53.34) (xy 248.92 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2271,6 +2307,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 168.91) (xy 129.54 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18d7da8a-a837-45ed-a815-5ba135b5c7b5")
+	)
+	(wire
+		(pts
 			(xy 161.29 110.49) (xy 161.29 114.3)
 		)
 		(stroke
@@ -2331,6 +2377,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 171.45) (xy 124.46 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2eb5545f-64e9-43e8-9b47-dca4c7f832e9")
+	)
+	(wire
+		(pts
 			(xy 217.17 83.82) (xy 203.2 83.82)
 		)
 		(stroke
@@ -2381,13 +2437,23 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 175.26) (xy 101.6 186.69)
+			(xy 240.03 26.67) (xy 245.11 26.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3fbe51c9-6325-4561-af66-054e9d509419")
+		(uuid "3f44dd6a-cd7f-4a20-8243-89782d047f5c")
+	)
+	(wire
+		(pts
+			(xy 248.92 71.12) (xy 248.92 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "430368dc-5f1e-4863-9cad-b1ff422643b1")
 	)
 	(wire
 		(pts
@@ -2762,6 +2828,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 50.8) (xy 248.92 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73737cae-b635-4b24-bd5c-59694356f84a")
+	)
+	(wire
+		(pts
 			(xy 55.88 132.08) (xy 85.09 132.08)
 		)
 		(stroke
@@ -2769,6 +2845,26 @@
 			(type default)
 		)
 		(uuid "749fbe72-eaf8-4a14-8ce0-110fb9f5bf85")
+	)
+	(wire
+		(pts
+			(xy 248.92 53.34) (xy 255.27 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "766c67ff-0abe-46f9-8cd2-9ac3c3a1f323")
+	)
+	(wire
+		(pts
+			(xy 245.11 26.67) (xy 247.65 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7774fc9a-377f-4e29-a05c-467337c5fee4")
 	)
 	(wire
 		(pts
@@ -2902,6 +2998,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 175.26) (xy 101.6 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af2d65b-669f-462e-bb90-1fcd62985a04")
+	)
+	(wire
+		(pts
 			(xy 222.25 92.71) (xy 241.3 92.71)
 		)
 		(stroke
@@ -2993,6 +3099,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 186.69) (xy 101.6 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95e4762b-72cb-4ebc-8a68-a847032a4fed")
+	)
+	(wire
+		(pts
 			(xy 163.83 29.21) (xy 163.83 44.45)
 		)
 		(stroke
@@ -3031,6 +3147,16 @@
 			(type default)
 		)
 		(uuid "9aeca8f8-1e47-469b-a8d1-72057f629575")
+	)
+	(wire
+		(pts
+			(xy 245.11 27.94) (xy 245.11 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c103ff9-36c4-495a-98d0-e574fbab01b6")
 	)
 	(wire
 		(pts
@@ -3185,6 +3311,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 73.66) (xy 256.54 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba61744c-663e-4e25-8540-08b145facb63")
+	)
+	(wire
+		(pts
 			(xy 203.2 138.43) (xy 203.2 140.97)
 		)
 		(stroke
@@ -3336,7 +3472,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 168.91) (xy 129.54 168.91)
+			(xy 120.65 168.91) (xy 124.46 168.91)
 		)
 		(stroke
 			(width 0)
@@ -3377,6 +3513,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 27.94) (xy 240.03 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ded7bf1f-abd5-4fdf-90ed-9e4df09f26a0")
+	)
+	(wire
+		(pts
 			(xy 63.5 33.02) (xy 71.12 33.02)
 		)
 		(stroke
@@ -3407,7 +3553,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 26.67) (xy 247.65 26.67)
+			(xy 237.49 26.67) (xy 240.03 26.67)
 		)
 		(stroke
 			(width 0)
@@ -3417,7 +3563,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 73.66) (xy 256.54 73.66)
+			(xy 237.49 73.66) (xy 248.92 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3569,7 +3715,7 @@
 		(uuid "ad6f024f-a590-4126-8495-bf8da73a9050")
 	)
 	(label "RTML_TSSI+"
-		(at 124.46 168.91 270)
+		(at 124.46 171.45 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3579,7 +3725,7 @@
 		(uuid "bc207bd6-d9bd-466f-a493-e885f95f7014")
 	)
 	(label "TSSI RED+"
-		(at 240.03 26.67 270)
+		(at 240.03 27.94 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3609,7 +3755,7 @@
 		(uuid "e8edd42e-6142-4272-a084-8f051f6add57")
 	)
 	(label "TSSI GREEN+"
-		(at 245.11 26.67 270)
+		(at 245.11 27.94 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3697,7 +3843,7 @@
 	)
 	(hierarchical_label "TSSI_RED-"
 		(shape output)
-		(at 248.92 53.34 90)
+		(at 248.92 50.8 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3742,7 +3888,7 @@
 	)
 	(hierarchical_label "TSSI_GREEN-"
 		(shape output)
-		(at 248.92 73.66 90)
+		(at 248.92 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3819,7 +3965,7 @@
 	)
 	(hierarchical_label "RTML_AMBER-"
 		(shape output)
-		(at 101.6 185.42 0)
+		(at 104.14 186.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)

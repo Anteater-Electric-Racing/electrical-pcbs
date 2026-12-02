@@ -1,0 +1,403 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "050ba9a1-7689-47bf-927c-9857e41ae0a7")
+	(paper "A4")
+	(lib_symbols)
+	(arc
+		(start 102.87 83.82)
+		(mid 104.7969 85.0572)
+		(end 106.68 86.36)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0851e2bd-a99f-4427-be54-f845422b83a0")
+	)
+	(rectangle
+		(start 15.24 63.5)
+		(end 54.61 104.14)
+		(stroke
+			(width 0)
+			(type dash_dot_dot)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 194 1)
+		)
+		(uuid "0d90f6dc-d721-4d9a-a453-ea493e3faccd")
+	)
+	(circle
+		(center 160.02 83.82)
+		(radius 5.2363)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "188709bb-f44c-4b13-98f0-51989514ce7d")
+	)
+	(arc
+		(start 55.6489 91.4004)
+		(mid 57.6681 92.6969)
+		(end 59.6414 94.0622)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1f3c9ad6-3cd7-4459-bc74-ad789e6862cb")
+	)
+	(rectangle
+		(start 107.95 63.246)
+		(end 124.46 103.886)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 255 229 191 1)
+		)
+		(uuid "86b55680-a99e-4708-890b-1a659ec9f946")
+	)
+	(rectangle
+		(start 35.306 39.878)
+		(end 50.546 49.022)
+		(stroke
+			(width 0)
+			(type dash_dot_dot)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 194 1)
+		)
+		(uuid "b0982883-504f-41ac-9deb-4564a9e87a53")
+	)
+	(text "TSMP Container"
+		(exclude_from_sim no)
+		(at 42.926 42.164 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0f944c55-df4d-4eb7-8e37-c235725affb0")
+	)
+	(text "Sheilding terminates \nat gland to housing"
+		(exclude_from_sim no)
+		(at 31.496 51.308 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "10f1ba57-d31e-427b-8802-5f3c30645874")
+	)
+	(text "All Inverter connections:\nSLPIPB50BSO1EH\nSheilding terminates:\nconnector on inverter"
+		(exclude_from_sim no)
+		(at 92.202 77.978 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2a423a4a-53fc-4d06-a71f-b348965a1383")
+	)
+	(text "No connector, wire passes \nthrough gland to inside container"
+		(exclude_from_sim no)
+		(at 72.136 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4061870f-0e26-466a-ac94-4beb8e9d672c")
+	)
+	(text "motor lug:\n5580850\nShielding underminated"
+		(exclude_from_sim no)
+		(at 155.448 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "606377bf-57d0-496c-be80-ad1b98e9c74d")
+	)
+	(text "TSMP connector\nCT2910-2\nSoldered Wire"
+		(exclude_from_sim no)
+		(at 61.468 45.212 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "62994eae-50c8-47be-9ca2-b0e6f6359479")
+	)
+	(text "HV+"
+		(exclude_from_sim no)
+		(at 111.76 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "64811169-6002-49f6-b3b8-40737820437b")
+	)
+	(text "All Inverter connections:\nSLPIPB50BSO1EH\nSheilding terminates\nat inverter connector"
+		(exclude_from_sim no)
+		(at 137.668 72.136 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "684d299f-16b6-4b67-9f05-6d4b41de7737")
+	)
+	(text "Sheild terminates \nat gland to HVB\n(No connector)"
+		(exclude_from_sim no)
+		(at 54.356 59.944 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6fb1b808-1b4c-4520-9f19-eceafc0c150c")
+	)
+	(text "HV-"
+		(exclude_from_sim no)
+		(at 111.76 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7c904288-77b7-4b53-adf9-9183fae93cf1")
+	)
+	(text "Motor Controller"
+		(exclude_from_sim no)
+		(at 116.078 74.676 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7fad985f-9eaa-44a8-9a9d-2127bae2bacf")
+	)
+	(text "TSMP wire:\nCF270-UL-07-04-D\n18 awg (0.82mm2)"
+		(exclude_from_sim no)
+		(at 30.226 59.182 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "931028fd-365d-4959-be45-08992713f503")
+	)
+	(text "TS-"
+		(exclude_from_sim no)
+		(at 46.99 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "943e23d4-b4b0-4a25-8231-4de80323a0f9")
+	)
+	(text "TS+"
+		(exclude_from_sim no)
+		(at 46.99 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9ddd6369-b6d5-4c57-8aa4-dc4ff7a94b8c")
+	)
+	(text "High Voltage Battery (HVB)"
+		(exclude_from_sim no)
+		(at 32.258 83.566 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b49a6aa9-81df-44b3-8f01-f43ed94dc9e4")
+	)
+	(text "Motor\n"
+		(exclude_from_sim no)
+		(at 160.02 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c4362136-3fde-4276-b0f3-3c5f02c2729b")
+	)
+	(text "TSMP Resistors \ninside accumulator"
+		(exclude_from_sim no)
+		(at 42.926 68.326 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d0b0f9b6-0b9b-4300-9758-75bd4b709150")
+	)
+	(text "50mm2\n"
+		(exclude_from_sim no)
+		(at 134.62 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "db48f39a-3ecf-4d61-be0b-23549f90fcd6")
+	)
+	(text "50mm2\n"
+		(exclude_from_sim no)
+		(at 78.74 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e37b391d-54a3-4d8e-91e8-4996f51af59f")
+	)
+	(text "Shield terminates \nat gland"
+		(exclude_from_sim no)
+		(at 64.77 84.074 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e6770a83-3b2e-4e75-b37f-8fbedd61a693")
+	)
+	(wire
+		(pts
+			(xy 124.46 86.36) (xy 154.94 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "0e76f664-08f6-4dff-b4a9-adec1332cc5c")
+	)
+	(wire
+		(pts
+			(xy 124.46 83.82) (xy 154.94 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "204283b9-1ff6-41b5-b367-846a27ee3f67")
+	)
+	(wire
+		(pts
+			(xy 44.196 47.498) (xy 44.196 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "31b71405-5c66-4cc4-83f8-c2dd06502b91")
+	)
+	(wire
+		(pts
+			(xy 41.656 44.704) (xy 41.656 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "3dbad751-ff8a-4755-aec2-c0fdb35ba9f0")
+	)
+	(wire
+		(pts
+			(xy 41.656 44.704) (xy 52.324 44.704)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "44ed7457-0b70-43f9-ad68-b7b3309ff0ca")
+	)
+	(wire
+		(pts
+			(xy 49.53 87.63) (xy 55.88 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 152 0 1)
+		)
+		(uuid "7b1bc43d-65c7-4e79-9150-3397e538a9f0")
+	)
+	(wire
+		(pts
+			(xy 44.196 47.498) (xy 52.324 47.498)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "85ca0aff-b358-4aa9-83ca-fd71d0532569")
+	)
+	(wire
+		(pts
+			(xy 124.46 81.28) (xy 154.94 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "bd316b99-07c6-44a0-9770-e50b30228d7d")
+	)
+	(wire
+		(pts
+			(xy 49.53 90.17) (xy 111.76 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "e2293a41-ef4c-4b4c-9218-04f8b88a9258")
+	)
+	(wire
+		(pts
+			(xy 55.88 87.63) (xy 111.76 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "e6e1f54c-2d07-4500-a38d-17d8d0f82717")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
