@@ -64,7 +64,7 @@ export default function ComponentPreviews({ partID }: { partID: string }) {
   return (
     <div className="component-previews">
       <section className="component-step">
-        <h3>STEP model</h3>
+        <h3>{(data?.models?.length || 0) > 1 ? `STEP models (${data.models.length})` : "STEP model"}</h3>
         {status && <p role="status">{status}</p>}
         {data?.model && (
           <ModelViewer
@@ -73,6 +73,10 @@ export default function ComponentPreviews({ partID }: { partID: string }) {
             footprint={data.footprint}
             transform={data.model}
             onChange={() => {}}
+            others={(data.models || []).slice(1).map((m: any, i: number) => ({
+              url: assetURL("component-preview", { partID, kind: "step", index: String(i + 1) }),
+              transform: m,
+            }))}
           />
         )}
       </section>

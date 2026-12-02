@@ -201,7 +201,7 @@ def run(library=None, port=0, open_browser=True, desktop=False, parent_pid=None)
                             return self.send(anteater_publish.status(state.lib()))
                         if path == "/api/component-preview":
                             kind = query.get("kind", ["model"])[0]
-                            result = component_preview(state.lib(), query["partID"][0], kind)
+                            result = component_preview(state.lib(), query["partID"][0], kind, int(query.get("index", ["0"])[0]))
                             if kind == "step":
                                 return self.send(result, content_type="application/octet-stream")
                             return self.send(result)

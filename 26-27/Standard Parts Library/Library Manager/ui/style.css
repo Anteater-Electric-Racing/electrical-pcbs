@@ -2295,3 +2295,46 @@ input[type="range"] {
 .board-table.todo tbody tr {
   cursor: default;
 }
+
+/* Anteater Racing: To do tab */
+.todo-board {
+  margin-top: 28px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line, #e3e6e4);
+}
+.todo-board-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.todo-board-heading h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.todo-board-heading .text-button {
+  margin-left: auto;
+}
+.todo-board .todo-heading {
+  margin-top: 16px;
+}
+.todo-link {
+  margin-top: 20px;
+}
+.todo-link button {
+  margin-top: 8px;
+}
+/* Anteater Racing: more 3D models on one footprint */
+.extra-models {
+  margin-top: 12px;
+}
+.extra-models h4 {
+  margin: 0 0 2px;
+}
+.extra-model-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+.extra-model-row .field {
+  flex: 1;
+}

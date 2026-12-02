@@ -93,6 +93,7 @@ class ImportSession:
             draft["symbolName"] = (
                 row["Symbol"].split(":", 1)[1] if row["Symbol"] else ""
             )
+            draft["extraModels"] = []  # Anteater Racing: more 3D models on one footprint
             if row["FootprintFile"]:
                 fp = cad.footprint_data(
                     inside(lib.root, row["FootprintFile"]).read_text()
@@ -108,9 +109,15 @@ class ImportSession:
                     self.existing_fingerprints[model_relative] = digest(
                         path.read_bytes()
                     )
-                    if path.suffix.lower() not in (".step", ".stp") or draft.get(
-                        "modelAsset"
-                    ):
+                    if path.suffix.lower() not in (".step", ".stp"):
+                        continue
+                    if draft.get("modelAsset"):
+                        name = f"current/model-{index + 1}" + path.suffix.lower()
+                        self.upload(name, path.read_bytes())
+                        draft["extraModels"].append(dict(
+                            asset=digest(name.encode())[:24],
+                            transform={k: model[k] for k in ("offset", "rotate", "scale")},
+                        ))
                         continue
                     name = "current/model" + path.suffix.lower()
                     self.upload(name, path.read_bytes())
@@ -563,6 +570,7 @@ class ImportSession:
                 draft.get(key, "") == baseline.get(key, "")
                 for key in ("symbolAsset", "symbolName", "footprintAsset", "modelAsset")
             )
+            and (draft.get("extraModels") or []) == (baseline.get("extraModels") or [])
             and not draft.get("alternative")
             and draft.get("modelAction", "preserve") == "preserve"
             and (
@@ -860,10 +868,13 @@ class ImportSession:
             )
             if model_action not in ("preserve", "replace", "remove"):
                 raise ValueError("Choose a supported model action")
+            extra_models = draft.get("extraModels") or []
+            extras_changed = extra_models != ((baseline or {}).get("extraModels") or [] if same_edit else [])
             preserve_models = bool(
                 same_edit
                 and model_action == "preserve"
                 and draft.get("modelAsset", "") == baseline.get("modelAsset", "")
+                and not extras_changed
             )
             transform = draft.get("transform") or (
                 info["footprint"]["models"][0] if info["footprint"]["models"] else None
@@ -901,15 +912,33 @@ class ImportSession:
                         warnings.append(
                             "The selected STEP replaces multiple supplier model references. Check that it represents the complete component."
                         )
-                elif info["footprint"]["models"]:
+                elif info["footprint"]["models"] and not extra_models:
                     warnings.append(
                         "3D model references are removed because no local STEP file was selected."
                     )
+                # Anteater Racing: extra models (mating connector, sockets, ...) as model-2.step, model-3.step...
+                extras = []
+                for number, extra in enumerate(extra_models, start=2):
+                    asset = self.asset(extra["asset"], [".step", ".stp"])
+                    extra_path = f"{folder}/model-{number}.step"
+                    writes[extra_path] = asset["path"].read_bytes()
+                    extras.append(("${MYCO_PARTS_DIR}/../" + extra_path, extra.get("transform")))
+                stale = re.compile(re.escape(folder) + r"/model-\d+\.(?:step|stp)")
+                for name in [n for n in writes if stale.fullmatch(n)]:
+                    if name not in {f"{folder}/model-{n}.step" for n in range(2, len(extras) + 2)}:
+                        del writes[name]
+                folder_path = inside(lib.root, folder)
+                if folder_path.is_dir():
+                    for old_model in folder_path.glob("model-*.st*p"):
+                        name = old_model.relative_to(lib.root).as_posix()
+                        if stale.fullmatch(name) and name not in writes and name not in deletes:
+                            deletes.append(name)
                 footprint_text = cad.footprint_payload(
                     footprint_text,
                     footprint_working_name,
                     "${MYCO_PARTS_DIR}/../" + model_path if model_path else None,
                     transform,
+                    extra_models=extras,
                 )
             if not shared_symbol:
                 writes[row["SymbolFile"]] = symbol_text.encode()

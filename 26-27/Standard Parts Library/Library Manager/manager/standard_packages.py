@@ -14,7 +14,10 @@ def select(session, package):
     if entry is None:
         raise ValueError("Select a bundled standard package")
     result = {}
-    for key in ("footprint", "model"):
+    # Anteater Racing: some packages (the 0805 set) also bring a default KiCad symbol
+    for key in ("footprint", "model", "symbol"):
+        if key not in entry:
+            continue
         name = "standard_packages/" + entry[key]
         payload = inside(ROOT, entry[key]).read_bytes()
         if digest(payload) != entry[key + "SHA256"]:
@@ -23,6 +26,8 @@ def select(session, package):
         ident = digest(name.encode())[:24]
         session.assets[ident]["standardPackage"] = package
         result[key + "Asset"] = ident
+    if "symbol" in entry:
+        result["symbolName"] = entry["symbolName"]
     for filename in ("ATTRIBUTION.md", "LICENSE-KICAD.md", "inventory.json"):
         session.upload("standard_packages/" + filename, (ROOT / filename).read_bytes())
     return dict(inventory=session.inventory(), package=package, **result)
@@ -35,7 +40,8 @@ def template_writes(session, lib, footprint_asset):
         return {}
     entry = next(item for item in inventory() if item["id"] == package)
     writes = {}
-    for name in (entry["footprint"], entry["model"], "ATTRIBUTION.md", "LICENSE-KICAD.md"):
+    for name in (entry["footprint"], entry["model"], *([entry["symbol"]] if "symbol" in entry else []),
+                 "ATTRIBUTION.md", "LICENSE-KICAD.md"):
         target = "components/generic_models/standard_packages/" + name
         payload = inside(ROOT, name).read_bytes()
         existing = inside(lib.root, target)

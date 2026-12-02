@@ -398,7 +398,10 @@ def footprint_payload(
     preserve_models=False,
     transform_model_index=None,
     path_moves=None,
+    extra_models=(),
 ):
+    """extra_models: (path, transform) pairs written after the main model (Anteater Racing:
+    e.g. the mating connector, or the header sockets under a dev board)."""
     node = parse(text)
     node[1] = Q(name)
     if preserve_models:
@@ -432,12 +435,13 @@ def footprint_payload(
                         + str(model[1])[len(prefix) :]
                     )
                     break
-    elif model_path:
+    elif model_path or extra_models:
         node = [n for n in node if not (isinstance(n, list) and n and n[0] == "model")]
-        transform = transform or dict(
-            offset=[0, 0, 0], rotate=[0, 0, 0], scale=[1, 1, 1]
-        )
-        node.append(["model", Q(model_path), *_model_transform_nodes(transform)])
+        identity = dict(offset=[0, 0, 0], rotate=[0, 0, 0], scale=[1, 1, 1])
+        if model_path:
+            node.append(["model", Q(model_path), *_model_transform_nodes(transform or identity)])
+        for extra_path, extra_transform in extra_models:
+            node.append(["model", Q(extra_path), *_model_transform_nodes(extra_transform or identity)])
     elif children(node, "model"):
         node = [n for n in node if not (isinstance(n, list) and n and n[0] == "model")]
     return dump(node) + "\n"

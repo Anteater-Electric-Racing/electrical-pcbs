@@ -126,6 +126,9 @@ export default function ImportDialog({
     [modelAsset, setModelAsset] = useState(""),
     [modelAction, setModelAction] = useState("preserve"),
     [modelIndex, setModelIndex] = useState<number | null>(null);
+  // Anteater Racing: more 3D models on the same footprint (mating connector, header sockets...)
+  const [extraModels, setExtraModels] = useState<{ asset: string; transform: Transform }[]>([]),
+    [activeModel, setActiveModel] = useState(-1); // -1 = the main model
   const [alternative, setAlternative] = useState(false),
     [layout, setLayout] = useState("single"),
     [confirmed, setConfirmed] = useState(false),
@@ -189,6 +192,7 @@ export default function ImportDialog({
           setModelAsset(d.modelAsset || "");
           setModelAction(d.modelAction || "preserve");
           setModelIndex(d.modelIndex ?? null);
+          setExtraModels(d.extraModels || []);
           setURL(d.part.SupplierURL || "");
           if (d.transform) setTransform(d.transform);
         }
@@ -217,6 +221,7 @@ export default function ImportDialog({
       Object.entries(padMap).map(([k, v]) => [k, v === "__nc__" ? "" : v]),
     ),
     transform,
+    extraModels,
     recipe: { version: 1, items: recipes },
   };
   useEffect(() => {
@@ -588,6 +593,35 @@ export default function ImportDialog({
       : modelAsset && session
         ? assetURL("asset", { session: session.id, asset: modelAsset })
         : "";
+  const stepAssets =
+    session?.assets.filter((a: any) => [".step", ".stp"].includes(a.type)) || [];
+  const shownExtras =
+    mode === "bespoke" && session ? extraModels.filter((m) => m.asset) : [];
+  const extraURL = (asset: string) =>
+    assetURL("asset", { session: session.id, asset });
+  // the model being aligned in the 3D view and the Model alignment fields
+  const aligning =
+    activeModel >= 0 && shownExtras[activeModel] ? activeModel : -1;
+  const alignURL =
+    aligning >= 0 ? extraURL(shownExtras[aligning].asset) : modelURL;
+  const alignTransform =
+    aligning >= 0 ? shownExtras[aligning].transform : transform;
+  const setAlignTransform = (t: Transform) => {
+    if (aligning < 0) setTransform(t);
+    else {
+      const target = shownExtras[aligning];
+      setExtraModels((list) =>
+        list.map((m) => (m === target ? { ...m, transform: t } : m)),
+      );
+    }
+    setReview(null);
+  };
+  const alignOthers = [
+    ...(aligning >= 0 && modelURL ? [{ url: modelURL, transform }] : []),
+    ...shownExtras
+      .filter((_, i) => i !== aligning)
+      .map((m) => ({ url: extraURL(m.asset), transform: m.transform })),
+  ];
   return (
     <div className="modal-backdrop">
       <section
@@ -811,6 +845,83 @@ export default function ImportDialog({
                             setReview(null);
                           }}
                         />
+                        <div className="extra-models">
+                          <h4>More 3D models</h4>
+                          <p className="muted">
+                            For parts shown with something else, e.g. the
+                            mating connector or the header sockets under a dev
+                            board. Upload their STEP files, then align each one.
+                          </p>
+                          {extraModels.map((m, i) => (
+                            <div className="extra-model-row" key={i}>
+                              <AssetSelect
+                                label={`3D model ${i + 2}`}
+                                assets={stepAssets}
+                                value={m.asset}
+                                onChange={(v) => {
+                                  setExtraModels((list) =>
+                                    list.map((x, j) =>
+                                      j === i ? { ...x, asset: v } : x,
+                                    ),
+                                  );
+                                  setReview(null);
+                                }}
+                              />
+                              <button
+                                className="text-button"
+                                disabled={!m.asset}
+                                onClick={() => {
+                                  setActiveModel(
+                                    extraModels
+                                      .filter((x) => x.asset)
+                                      .indexOf(m),
+                                  );
+                                  setPreviewTab("3d");
+                                }}
+                              >
+                                Align
+                              </button>
+                              <button
+                                className="text-button"
+                                onClick={() => {
+                                  setExtraModels((list) =>
+                                    list.filter((_, j) => j !== i),
+                                  );
+                                  setActiveModel(-1);
+                                  setReview(null);
+                                }}
+                              >
+                                Remove
+                              </button>
+                            </div>
+                          ))}
+                          <button
+                            className="secondary"
+                            disabled={!stepAssets.length}
+                            title={
+                              stepAssets.length
+                                ? ""
+                                : "Upload the extra STEP files first"
+                            }
+                            onClick={() => {
+                              const unused = stepAssets.find(
+                                (a: any) =>
+                                  a.id !== modelAsset &&
+                                  !extraModels.some((x) => x.asset === a.id),
+                              );
+                              setExtraModels((list) => [
+                                ...list,
+                                {
+                                  asset: unused?.id || "",
+                                  transform: JSON.parse(JSON.stringify(transform)),
+                                },
+                              ]);
+                              setReview(null);
+                            }}
+                          >
+                            Add another 3D model
+                          </button>
+                        </div>
                         {!!editingID &&
                           (info?.footprint?.models?.length || 0) > 1 && (
                             <p className="info-box">
@@ -931,7 +1042,8 @@ export default function ImportDialog({
                   </div>
                 ))}
               </div>
-              {part.Type === "IC" && (
+              {/* Anteater Racing: offered for every custom-model part, not just ICs */}
+              {mode === "bespoke" && (
                 <label className="field">
                   <span>Standard package</span>
                   <select
@@ -961,8 +1073,16 @@ export default function ImportDialog({
                         setModelAsset(result.modelAsset);
                         setModelAction("replace");
                         setModelIndex(null);
+                        if (result.symbolAsset) {
+                          // the 0805 set brings KiCad's stock symbol too
+                          setSymbolAsset(result.symbolAsset);
+                          setSymbolName(result.symbolName);
+                        }
                         setMode("bespoke");
-                        partSet("Package", result.package);
+                        partSet(
+                          "Package",
+                          result.package.startsWith("0805-") ? "0805" : result.package,
+                        );
                         setPreviewTab("footprint");
                       });
                     }}
@@ -975,8 +1095,9 @@ export default function ImportDialog({
                     ))}
                   </select>
                   <small>
-                    Includes a footprint and STEP model. Supply the device
-                    symbol and check its pinout against the datasheet.
+                    Includes a footprint and STEP model; the 0805 choices also
+                    include KiCad's standard symbol. Otherwise supply the
+                    device symbol, and check the pinout against the datasheet.
                   </small>
                 </label>
               )}
@@ -1329,6 +1450,23 @@ export default function ImportDialog({
               {modelURL && mode !== "generic" && (
                 <div className="transforms">
                   <h4>Model alignment</h4>
+                  {shownExtras.length > 0 && (
+                    <label className="field">
+                      <span>Aligning</span>
+                      <select
+                        value={aligning}
+                        onChange={(e) => setActiveModel(+e.target.value)}
+                      >
+                        <option value={-1}>Main 3D model</option>
+                        {shownExtras.map((m, i) => (
+                          <option key={i} value={i}>
+                            3D model {i + 2} ·{" "}
+                            {stepAssets.find((a: any) => a.id === m.asset)?.label}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  )}
                   {(["offset", "rotate", "scale"] as const).map((group) => (
                     <div className="transform-row" key={group}>
                       <label>
@@ -1351,15 +1489,14 @@ export default function ImportDialog({
                                   ? 0.01
                                   : 0.5
                             }
-                            value={Number(transform[group][i].toFixed(4))}
+                            value={Number(alignTransform[group][i].toFixed(4))}
                             onChange={(e) => {
-                              setTransform({
-                                ...transform,
-                                [group]: transform[group].map((v, j) =>
+                              setAlignTransform({
+                                ...alignTransform,
+                                [group]: alignTransform[group].map((v, j) =>
                                   i === j ? +e.target.value : v,
                                 ),
                               });
-                              setReview(null);
                             }}
                           />
                         </label>
@@ -1369,6 +1506,7 @@ export default function ImportDialog({
                   <div className="inline">
                     <button
                       className="text-button"
+                      disabled={aligning >= 0}
                       onClick={() => {
                         setTransform(initialTransform.current);
                         setReview(null);
@@ -1531,13 +1669,11 @@ export default function ImportDialog({
               modelURL ? (
                 <ModelViewer
                   editable={mode !== "generic"}
-                  url={modelURL}
+                  url={alignURL}
                   footprint={visibleInfo?.footprint}
-                  transform={transform}
-                  onChange={(t) => {
-                    setTransform(t);
-                    setReview(null);
-                  }}
+                  transform={alignTransform}
+                  onChange={setAlignTransform}
+                  others={alignOthers}
                 />
               ) : (
                 <PreviewEmpty text="Select a STEP model to inspect its alignment." />

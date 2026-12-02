@@ -1,5 +1,5 @@
 // Anteater Racing addition: tag parts with the boards they're on, and view each board's parts.
-import { CircuitBoard, Download, EyeOff, Plus, RefreshCw, X } from "lucide-react";
+import { CircuitBoard, Download, EyeOff, ListTodo, Plus, RefreshCw, X } from "lucide-react";
 import { useState } from "react";
 import { api, Library, Part } from "./api";
 
@@ -24,6 +24,12 @@ export type BoardsState = { boards: Board[]; usage: Usage; parts?: Record<string
 
 export const inLibrary = (boards: BoardsState | null) => (boards?.boards || []).filter((b) => !b.excluded);
 
+// how many to-do items a board has (each ref needing an MPN, plus each part that can't be added)
+export const todoCount = (r?: BoardReport) =>
+  !r ? 0 : r.error ? 1 : r.needsMpn.reduce((n, l) => n + l.refs.split(", ").length, 0) + r.problems.length;
+export const allTodo = (boards: BoardsState | null) =>
+  inLibrary(boards).reduce((n, b) => n + todoCount(boards?.parts?.[b.key]), 0);
+
 const label = (b?: Board) => (b ? `${b.name} · ${b.season}` : "");
 
 export function BoardView({
@@ -33,6 +39,7 @@ export function BoardView({
   notify,
   onBoards,
   onOpenPart,
+  onTodo,
 }: {
   board: Board;
   boards: BoardsState;
@@ -40,6 +47,7 @@ export function BoardView({
   notify: (s: string, e?: boolean) => void;
   onBoards: (b: BoardsState) => void;
   onOpenPart: (p: Part) => void;
+  onTodo: (board: string) => void;
 }) {
   const [busy, setBusy] = useState(false);
   const report = boards.parts?.[board.key];
@@ -159,7 +167,15 @@ export function BoardView({
           </p>
         </div>
       )}
-      {!board.excluded && report && <BoardTodo report={report} />}
+      {!board.excluded && todoCount(report) > 0 && (
+        <div className="info-box todo-link">
+          <strong>{todoCount(report)} to-do item{todoCount(report) === 1 ? "" : "s"} on this board</strong>
+          <p>Parts that still need an MPN, or can't be added to the library yet.</p>
+          <button className="secondary" onClick={() => onTodo(board.key)}>
+            <ListTodo size={16} /> Open in To do
+          </button>
+        </div>
+      )}
     </div>
   );
 }
@@ -392,6 +408,95 @@ export function FilterBar({
   );
 }
 
+// Anteater Racing: the To do tab — every included board's open items in one place
+export function TodoView({
+  boards,
+  focus,
+  onFocus,
+  onBoards,
+  onOpenBoard,
+  notify,
+}: {
+  boards: BoardsState;
+  focus: string;
+  onFocus: (board: string) => void;
+  onBoards: (b: BoardsState) => void;
+  onOpenBoard: (board: string) => void;
+  notify: (s: string, e?: boolean) => void;
+}) {
+  const [busy, setBusy] = useState(false);
+  const list = inLibrary(boards).filter((b) => boards.parts?.[b.key]);
+  const shown = list.filter((b) => !focus || b.key === focus);
+  const open = shown.filter((b) => todoCount(boards.parts?.[b.key]) > 0);
+  return (
+    <div className="content">
+      <div className="page-heading">
+        <div>
+          <div className="eyebrow">BOARDS</div>
+          <h1>To do <span className="count">{allTodo(boards)}</span></h1>
+          <p>
+            What the schematics still need before their parts can go in the library. GitHub refreshes
+            this on every push; Check schematics refreshes it on your computer.
+          </p>
+        </div>
+        <div style={{ display: "flex", gap: 8, alignItems: "flex-start" }}>
+          <select aria-label="Board" style={{ minWidth: 220 }} value={focus} onChange={(e) => onFocus(e.target.value)}>
+            <option value="">All boards</option>
+            {list.map((b) => (
+              <option key={b.key} value={b.key}>
+                {b.name} · {b.season} ({todoCount(boards.parts?.[b.key])})
+              </option>
+            ))}
+          </select>
+          <button
+            className="secondary"
+            disabled={busy}
+            title="Re-read every board's schematics now"
+            onClick={async () => {
+              setBusy(true);
+              try {
+                onBoards(await api("boards/check", {}));
+                notify("To-do lists refreshed from the schematics. Publish to share.");
+              } catch (e) {
+                notify(String(e), true);
+              } finally {
+                setBusy(false);
+              }
+            }}
+          >
+            <RefreshCw size={16} /> {busy ? "Checking…" : "Check schematics"}
+          </button>
+        </div>
+      </div>
+      {open.length === 0 && (
+        <div className="info-box">
+          <strong>Nothing to do</strong>
+          <p>Every placed part {focus ? "on this board " : ""}is in the library or has what it needs.</p>
+        </div>
+      )}
+      {open.map((b) => {
+        const r = boards.parts![b.key];
+        return (
+          <section className="todo-board" key={b.key}>
+            <div className="todo-board-heading">
+              <h2>
+                {b.name} <span className="count">{todoCount(r)}</span>
+              </h2>
+              <span className="muted">
+                {r.inLibrary}/{r.placed} placed parts are from the library
+              </span>
+              <button className="text-button" onClick={() => onOpenBoard(b.key)}>
+                Open board
+              </button>
+            </div>
+            <BoardTodo report={r} />
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
 export function BoardsOverview({
   boards,
   library,
@@ -418,7 +523,7 @@ export function BoardsOverview({
   const card = (b: Board) => {
     const s = stats(b.key);
     const r = boards.parts?.[b.key];
-    const todo = r && !b.excluded ? r.needsMpn.reduce((n, l) => n + l.refs.split(", ").length, 0) + r.problems.length : 0;
+    const todo = b.excluded ? 0 : todoCount(r);
     return (
       <button
         key={b.key}
