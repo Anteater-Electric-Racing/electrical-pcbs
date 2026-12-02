@@ -2,20 +2,6 @@
   "version": 1,
   "boards": {},
   "usage": {
-    "0039281023": {
-      "26-27/VCU": {
-        "refs": "J5",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
-    "0039281063": {
-      "26-27/VCU": {
-        "refs": "J2",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
     "0469990138": {
       "26-27/ChargeBoardMaster": {
         "refs": "J2, J3, J4, J5, J7",
@@ -86,13 +72,6 @@
         "source": "schematic"
       }
     },
-    "AP2112K-3.3TRG1": {
-      "26-27/VCU": {
-        "refs": "U8",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
     "Adafruit_Feather_ESP32S3_5323": {
       "26-27/FOCB": {
         "refs": "U4",
@@ -105,37 +84,11 @@
         "source": "schematic"
       }
     },
-    "C0805C103K5RACTU": {
-      "26-27/VCU": {
-        "refs": "C3",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
     "C0805C104K5RACTU": {
-      "26-27/VCU": {
-        "refs": "C1, C2, C4-C6, C9, C12-C14, C17",
-        "qty": 10,
-        "source": "manual"
-      },
       "26-27/PCC": {
         "refs": "C1, C4, C6, C13, C14, C15, C16, C17, C24, C26, C28, C29, C30, C33, C36, C37, C40, C41, C42, C43, C44, C45, C46, C47, C48",
         "qty": 25,
         "source": "schematic"
-      }
-    },
-    "C0805C106K4PACTU": {
-      "26-27/VCU": {
-        "refs": "C7, C10, C11",
-        "qty": 3,
-        "source": "manual"
-      }
-    },
-    "C0805C270J5GACTU": {
-      "26-27/VCU": {
-        "refs": "C15, C16",
-        "qty": 2,
-        "source": "manual"
       }
     },
     "CC0805KRX7R9BB104": {
@@ -187,27 +140,6 @@
         "source": "schematic"
       }
     },
-    "CRCW080520K0FKEA": {
-      "26-27/VCU": {
-        "refs": "R11, R13",
-        "qty": 2,
-        "source": "manual"
-      }
-    },
-    "CRCW08055K10FKEA": {
-      "26-27/VCU": {
-        "refs": "R6, R7",
-        "qty": 2,
-        "source": "manual"
-      }
-    },
-    "CRCW080560R4FKEAHP": {
-      "26-27/VCU": {
-        "refs": "R3, R16, R25, R28",
-        "qty": 4,
-        "source": "manual"
-      }
-    },
     "CRG0805F12K": {
       "26-27/PCC": {
         "refs": "R33, R39",
@@ -255,13 +187,6 @@
         "source": "schematic"
       }
     },
-    "ESP32-S3-WROOM-1-N8": {
-      "26-27/VCU": {
-        "refs": "U1",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
     "G6B-2214P-US_DC12": {
       "26-27/ROCB": {
         "refs": "K1, K2, K3",
@@ -270,11 +195,6 @@
       }
     },
     "GCM21BR71H105KA03L": {
-      "26-27/VCU": {
-        "refs": "C8",
-        "qty": 1,
-        "source": "manual"
-      },
       "26-27/FOCB": {
         "refs": "C32, C33, C36, C37, C38, C39, C40, C41",
         "qty": 8,
@@ -349,25 +269,11 @@
         "source": "schematic"
       }
     },
-    "MCP2518FDT-E-QBB": {
-      "26-27/VCU": {
-        "refs": "U5",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
     "MCP2518FDT-E_SL": {
       "26-27/FOCB": {
         "refs": "U6",
         "qty": 1,
         "source": "schematic"
-      }
-    },
-    "MCP6001T-I-OT": {
-      "26-27/VCU": {
-        "refs": "U6",
-        "qty": 1,
-        "source": "manual"
       }
     },
     "MFR-25FTF52-560R": {
@@ -382,13 +288,6 @@
         "refs": "U6",
         "qty": 1,
         "source": "schematic"
-      }
-    },
-    "MJTP1250": {
-      "26-27/VCU": {
-        "refs": "SW2, SW3",
-        "qty": 2,
-        "source": "manual"
       }
     },
     "NCP1117ST50T3G": {
@@ -408,41 +307,6 @@
         "refs": "U5",
         "qty": 1,
         "source": "schematic"
-      }
-    },
-    "PH2-06-UA": {
-      "26-27/VCU": {
-        "refs": "J1",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
-    "RC0805FR-07100RL": {
-      "26-27/VCU": {
-        "refs": "R15",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
-    "RC0805FR-0710KL": {
-      "26-27/VCU": {
-        "refs": "R4, R5, R26, R27",
-        "qty": 4,
-        "source": "manual"
-      }
-    },
-    "RC0805FR-0711KL": {
-      "26-27/VCU": {
-        "refs": "R10, R12",
-        "qty": 2,
-        "source": "manual"
-      }
-    },
-    "RC0805FR-071KL": {
-      "26-27/VCU": {
-        "refs": "R14",
-        "qty": 1,
-        "source": "manual"
       }
     },
     "RC0805FR-0720KL": {
@@ -548,13 +412,6 @@
         "source": "schematic"
       }
     },
-    "TCAN3413DR": {
-      "26-27/VCU": {
-        "refs": "U7",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
     "TE_776087-1": {
       "26-27/FOCB": {
         "refs": "1",
@@ -593,20 +450,6 @@
         "refs": "PS1, PS2",
         "qty": 2,
         "source": "schematic"
-      }
-    },
-    "UJ20-C-H-G-SMT-4-P16-TR": {
-      "26-27/VCU": {
-        "refs": "J4",
-        "qty": 1,
-        "source": "manual"
-      }
-    },
-    "USBLC6-2SC6": {
-      "26-27/VCU": {
-        "refs": "U4",
-        "qty": 1,
-        "source": "manual"
       }
     },
     "VO617A-3X016": {
