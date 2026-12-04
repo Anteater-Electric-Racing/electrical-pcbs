@@ -1,5 +1,5 @@
 // Anteater Racing addition: tag parts with the boards they're on, and view each board's parts.
-import { CircuitBoard, Download, Plus, RefreshCw, X } from "lucide-react";
+import { CircuitBoard, Download, EyeOff, ListTodo, Plus, RefreshCw, X } from "lucide-react";
 import { useState } from "react";
 import { api, Library, Part } from "./api";
 
@@ -9,9 +9,26 @@ export type Board = {
   season: string;
   project: string;
   archived: boolean;
+  excluded?: boolean; // kept out of the parts library (Boards page > Exclude)
 };
 export type Usage = Record<string, Record<string, { refs: string; qty: number; source: string }>>;
-export type BoardsState = { boards: Board[]; usage: Usage };
+// appdata/board-parts.json, written by the GitHub Action (and Check schematics)
+export type BoardReport = {
+  placed: number;
+  inLibrary: number;
+  error?: string;
+  needsMpn: { refs: string; value: string; footprint: string }[];
+  problems: { refs: string; value: string; mpn: string; reason: string }[];
+};
+export type BoardsState = { boards: Board[]; usage: Usage; parts?: Record<string, BoardReport> };
+
+export const inLibrary = (boards: BoardsState | null) => (boards?.boards || []).filter((b) => !b.excluded);
+
+// how many to-do items a board has (each ref needing an MPN, plus each part that can't be added)
+export const todoCount = (r?: BoardReport) =>
+  !r ? 0 : r.error ? 1 : r.needsMpn.reduce((n, l) => n + l.refs.split(", ").length, 0) + r.problems.length;
+export const allTodo = (boards: BoardsState | null) =>
+  inLibrary(boards).reduce((n, b) => n + todoCount(boards?.parts?.[b.key]), 0);
 
 const label = (b?: Board) => (b ? `${b.name} · ${b.season}` : "");
 
@@ -22,6 +39,7 @@ export function BoardView({
   notify,
   onBoards,
   onOpenPart,
+  onTodo,
 }: {
   board: Board;
   boards: BoardsState;
@@ -29,8 +47,10 @@ export function BoardView({
   notify: (s: string, e?: boolean) => void;
   onBoards: (b: BoardsState) => void;
   onOpenPart: (p: Part) => void;
+  onTodo: (board: string) => void;
 }) {
   const [busy, setBusy] = useState(false);
+  const report = boards.parts?.[board.key];
   const lines = library.parts
     .filter((p) => boards.usage[p.ID]?.[board.key])
     .map((p) => ({ part: p, ...boards.usage[p.ID][board.key] }))
@@ -55,7 +75,9 @@ export function BoardView({
     <div className="content">
       <div className="page-heading">
         <div>
-          <div className="eyebrow">BOARD · {board.season}{board.archived ? " · ARCHIVED" : ""}</div>
+          <div className="eyebrow">
+            BOARD · {board.season}{board.archived ? " · ARCHIVED" : ""}{board.excluded ? " · EXCLUDED" : ""}
+          </div>
           <h1>
             {board.name} <span>{lines.length}</span>
           </h1>
@@ -65,25 +87,16 @@ export function BoardView({
           </p>
         </div>
         <div style={{ display: "flex", gap: 8 }}>
-          {board.project && (
+          {board.project && !board.excluded && (
             <button
               className="secondary"
               disabled={busy}
-              title="Replace this board's tags with what its KiCad schematic contains"
+              title="Re-read the schematics now. Parts with an MPN are added to the library by GitHub after you push."
               onClick={async () => {
-                if (!window.confirm(
-                  `Update ${label(board)} from its KiCad schematic?\n\n` +
-                  "This replaces this board's tags with the library parts actually placed in the schematic.",
-                )) return;
                 setBusy(true);
                 try {
-                  const r = await api("boards/import", { board: board.key });
-                  onBoards(r);
-                  notify(
-                    `${r.imported} library part placement(s) found` +
-                    (r.notInLibrary ? `; ${r.notInLibrary} other symbol(s) aren't library parts yet.` : ".") +
-                    " Publish to share.",
-                  );
+                  onBoards(await api("boards/check", {}));
+                  notify("Board tags and to-do lists refreshed from the schematics. Publish to share.");
                 } catch (e) {
                   notify(String(e), true);
                 } finally {
@@ -91,9 +104,32 @@ export function BoardView({
                 }
               }}
             >
-              <RefreshCw size={16} /> Update from schematic
+              <RefreshCw size={16} /> Check schematics
             </button>
           )}
+          <button
+            className="secondary"
+            disabled={busy}
+            title={board.excluded ? "Add this board's parts to the library again" : "Keep this board's parts out of the library"}
+            onClick={async () => {
+              if (!board.excluded && !window.confirm(
+                `Exclude ${label(board)} from the parts library?\n\n` +
+                "Its parts won't be added automatically, its schematic tags are removed, and it is hidden " +
+                "from the board filters. Parts already in the library stay. You can include it again later.",
+              )) return;
+              setBusy(true);
+              try {
+                onBoards(await api("boards/exclude", { board: board.key, excluded: !board.excluded }));
+                notify(`${board.name} ${board.excluded ? "is back in" : "is excluded from"} the parts library. Publish to share.`);
+              } catch (e) {
+                notify(String(e), true);
+              } finally {
+                setBusy(false);
+              }
+            }}
+          >
+            <EyeOff size={16} /> {board.excluded ? "Include in library" : "Exclude from library"}
+          </button>
           <button className="primary" disabled={!lines.length} onClick={exportCSV}>
             <Download size={16} /> Export CSV
           </button>
@@ -123,14 +159,68 @@ export function BoardView({
         </table>
       ) : (
         <div className="info-box">
-          <strong>No parts tagged on this board yet</strong>
+          <strong>{board.excluded ? "This board is excluded from the parts library" : "No parts tagged on this board yet"}</strong>
           <p>
-            Open a component and add {board.name} under <em>Used on boards</em>
-            {board.project ? ", or click Update from schematic." : "."}
+            {board.excluded
+              ? "Click Include in library to add its parts automatically again."
+              : <>Open a component and add {board.name} under <em>Used on boards</em>.</>}
           </p>
         </div>
       )}
+      {!board.excluded && todoCount(report) > 0 && (
+        <div className="info-box todo-link">
+          <strong>{todoCount(report)} to-do item{todoCount(report) === 1 ? "" : "s"} on this board</strong>
+          <p>Parts that still need an MPN, or can't be added to the library yet.</p>
+          <button className="secondary" onClick={() => onTodo(board.key)}>
+            <ListTodo size={16} /> Open in To do
+          </button>
+        </div>
+      )}
     </div>
+  );
+}
+
+function BoardTodo({ report }: { report: BoardReport }) {
+  if (report.error) {
+    return <div className="info-box"><strong>KiCad couldn't read this board's schematic</strong><p>{report.error}</p></div>;
+  }
+  const missing = report.needsMpn.reduce((n, l) => n + l.refs.split(", ").length, 0);
+  return (
+    <>
+      {report.problems.length > 0 && (
+        <>
+          <h3 className="todo-heading">Can't be added yet <span>{report.problems.length}</span></h3>
+          <p className="muted">These have an MPN in the schematic, but something needs fixing first.</p>
+          <table className="board-table todo">
+            <thead><tr><th>Refs</th><th>Value</th><th>MPN</th><th>What to do</th></tr></thead>
+            <tbody>
+              {report.problems.map((p) => (
+                <tr key={p.mpn + p.refs}>
+                  <td className="mono">{p.refs}</td><td>{p.value}</td><td className="mono">{p.mpn}</td><td>{p.reason}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </>
+      )}
+      {report.needsMpn.length > 0 && (
+        <>
+          <h3 className="todo-heading">Needs an MPN <span>{missing}</span></h3>
+          <p className="muted">
+            Add <code>MPN</code> and <code>Manufacturer</code> fields to these symbols in KiCad (Symbol Properties) and
+            push: GitHub adds them to the library and tags this board.
+          </p>
+          <table className="board-table todo">
+            <thead><tr><th>Refs</th><th>Value</th><th>Footprint</th></tr></thead>
+            <tbody>
+              {report.needsMpn.map((n) => (
+                <tr key={n.refs}><td className="mono">{n.refs}</td><td>{n.value}</td><td className="mono">{n.footprint || "—"}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </>
+      )}
+    </>
   );
 }
 
@@ -160,7 +250,7 @@ export function BoardTags({
         <div className="board-tag-row" key={i}>
           <select value={r.board} onChange={(e) => set(i, "board", e.target.value)}>
             <option value="">Choose a board…</option>
-            {boards.boards.map((b) => (
+            {boards.boards.filter((b) => !b.excluded || b.key === r.board).map((b) => (
               <option key={b.key} value={b.key}>{label(b)}</option>
             ))}
           </select>
@@ -186,7 +276,7 @@ export function BoardTags({
       <div style={{ display: "flex", gap: 8 }}>
         <button
           className="secondary"
-          onClick={() => setRows([...rows, { board: boards.boards.find((b) => !b.archived)?.key || "", refs: "", qty: "" }])}
+          onClick={() => setRows([...rows, { board: boards.boards.find((b) => !b.archived && !b.excluded)?.key || "", refs: "", qty: "" }])}
         >
           <Plus size={15} /> Add board
         </button>
@@ -260,8 +350,8 @@ export function FilterBar({
   const shown = cats.filter((x) => x.n > 0 || showEmpty || x.c === category);
   const empty = cats.filter((x) => x.n === 0).length;
   const season = boards?.boards[0]?.season;
-  const current = boards?.boards.filter((b) => b.season === season) || [];
-  const older = boards?.boards.filter((b) => b.season !== season) || [];
+  const current = inLibrary(boards).filter((b) => b.season === season);
+  const older = inLibrary(boards).filter((b) => b.season !== season);
   const tagged = (key: string) => parts.filter((p) => boards?.usage[p.ID]?.[key]).length;
   return (
     <div className="filter-bar">
@@ -318,6 +408,95 @@ export function FilterBar({
   );
 }
 
+// Anteater Racing: the To do tab — every included board's open items in one place
+export function TodoView({
+  boards,
+  focus,
+  onFocus,
+  onBoards,
+  onOpenBoard,
+  notify,
+}: {
+  boards: BoardsState;
+  focus: string;
+  onFocus: (board: string) => void;
+  onBoards: (b: BoardsState) => void;
+  onOpenBoard: (board: string) => void;
+  notify: (s: string, e?: boolean) => void;
+}) {
+  const [busy, setBusy] = useState(false);
+  const list = inLibrary(boards).filter((b) => boards.parts?.[b.key]);
+  const shown = list.filter((b) => !focus || b.key === focus);
+  const open = shown.filter((b) => todoCount(boards.parts?.[b.key]) > 0);
+  return (
+    <div className="content">
+      <div className="page-heading">
+        <div>
+          <div className="eyebrow">BOARDS</div>
+          <h1>To do <span className="count">{allTodo(boards)}</span></h1>
+          <p>
+            What the schematics still need before their parts can go in the library. GitHub refreshes
+            this on every push; Check schematics refreshes it on your computer.
+          </p>
+        </div>
+        <div style={{ display: "flex", gap: 8, alignItems: "flex-start" }}>
+          <select aria-label="Board" style={{ minWidth: 220 }} value={focus} onChange={(e) => onFocus(e.target.value)}>
+            <option value="">All boards</option>
+            {list.map((b) => (
+              <option key={b.key} value={b.key}>
+                {b.name} · {b.season} ({todoCount(boards.parts?.[b.key])})
+              </option>
+            ))}
+          </select>
+          <button
+            className="secondary"
+            disabled={busy}
+            title="Re-read every board's schematics now"
+            onClick={async () => {
+              setBusy(true);
+              try {
+                onBoards(await api("boards/check", {}));
+                notify("To-do lists refreshed from the schematics. Publish to share.");
+              } catch (e) {
+                notify(String(e), true);
+              } finally {
+                setBusy(false);
+              }
+            }}
+          >
+            <RefreshCw size={16} /> {busy ? "Checking…" : "Check schematics"}
+          </button>
+        </div>
+      </div>
+      {open.length === 0 && (
+        <div className="info-box">
+          <strong>Nothing to do</strong>
+          <p>Every placed part {focus ? "on this board " : ""}is in the library or has what it needs.</p>
+        </div>
+      )}
+      {open.map((b) => {
+        const r = boards.parts![b.key];
+        return (
+          <section className="todo-board" key={b.key}>
+            <div className="todo-board-heading">
+              <h2>
+                {b.name} <span className="count">{todoCount(r)}</span>
+              </h2>
+              <span className="muted">
+                {r.inLibrary}/{r.placed} placed parts are from the library
+              </span>
+              <button className="text-button" onClick={() => onOpenBoard(b.key)}>
+                Open board
+              </button>
+            </div>
+            <BoardTodo report={r} />
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
 export function BoardsOverview({
   boards,
   library,
@@ -334,10 +513,34 @@ export function BoardsOverview({
   onAdd: () => void;
 }) {
   const season = boards.boards[0]?.season;
-  const list = boards.boards.filter((b) => showOld || b.season === season);
+  const all = boards.boards.filter((b) => showOld || b.season === season);
+  const list = all.filter((b) => !b.excluded);
+  const excluded = all.filter((b) => b.excluded);
   const stats = (key: string) => {
     const lines = library.parts.filter((p) => boards.usage[p.ID]?.[key]);
     return { parts: lines.length, qty: lines.reduce((n, p) => n + boards.usage[p.ID][key].qty, 0) };
+  };
+  const card = (b: Board) => {
+    const s = stats(b.key);
+    const r = boards.parts?.[b.key];
+    const todo = b.excluded ? 0 : todoCount(r);
+    return (
+      <button
+        key={b.key}
+        className={"board-card" + (b.archived || b.excluded ? " archived" : "")}
+        onClick={() => onOpen(b.key)}
+      >
+        <div className="board-card-top">
+          <CircuitBoard size={20} />
+          <span className="season">{b.excluded ? "excluded" : b.season}</span>
+        </div>
+        <strong>{b.name}</strong>
+        <span className="board-card-stats">
+          {s.parts} part{s.parts === 1 ? "" : "s"} · {s.qty} placed{todo ? ` · ${todo} to do` : ""}
+        </span>
+        <small>{b.project ? b.project.split("/").slice(1).join("/") : "No KiCad project yet"}</small>
+      </button>
+    );
   };
   return (
     <div className="content">
@@ -345,7 +548,10 @@ export function BoardsOverview({
         <div>
           <div className="eyebrow">SEASON {season}</div>
           <h1>Boards <span className="count">{list.length}</span></h1>
-          <p>Every board in the repo. Open one to see its parts, refs and quantities.</p>
+          <p>
+            Every board in the repo. Parts with an MPN on these boards are added to the library
+            automatically; open a board to see its parts and what still needs an MPN.
+          </p>
         </div>
         <div style={{ display: "flex", gap: 8 }}>
           {boards.boards.some((b) => b.season !== season) && (
@@ -358,24 +564,14 @@ export function BoardsOverview({
           </button>
         </div>
       </div>
-      <div className="board-grid">
-        {list.map((b) => {
-          const s = stats(b.key);
-          return (
-            <button key={b.key} className={"board-card" + (b.archived ? " archived" : "")} onClick={() => onOpen(b.key)}>
-              <div className="board-card-top">
-                <CircuitBoard size={20} />
-                <span className="season">{b.season}</span>
-              </div>
-              <strong>{b.name}</strong>
-              <span className="board-card-stats">
-                {s.parts} part{s.parts === 1 ? "" : "s"} · {s.qty} placed
-              </span>
-              <small>{b.project ? b.project.split("/").slice(1).join("/") : "No KiCad project yet"}</small>
-            </button>
-          );
-        })}
-      </div>
+      <div className="board-grid">{list.map(card)}</div>
+      {excluded.length > 0 && (
+        <>
+          <h3 className="todo-heading">Not in the parts library <span>{excluded.length}</span></h3>
+          <p className="muted">Excluded boards. Open one and click Include in library to add its parts again.</p>
+          <div className="board-grid">{excluded.map(card)}</div>
+        </>
+      )}
     </div>
   );
 }

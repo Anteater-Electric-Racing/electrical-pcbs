@@ -13,6 +13,8 @@ type Props = {
   footprint: any;
   transform: Transform;
   onChange: (t: Transform) => void;
+  // Anteater Racing: the footprint's other 3D models (e.g. the mating connector), shown in place
+  others?: { url: string; transform: Transform }[];
 };
 
 export default function ModelViewer({
@@ -21,7 +23,11 @@ export default function ModelViewer({
   footprint,
   transform,
   onChange,
+  others = [],
 }: Props) {
+  const otherURLs = others.map((o) => o.url).join("\n");
+  const otherTransforms = useRef(others.map((o) => o.transform));
+  otherTransforms.current = others.map((o) => o.transform);
   const panel = useRef<HTMLDivElement>(null);
   const host = useRef<HTMLDivElement>(null);
   const controller = useRef<any>(null);
@@ -205,9 +211,9 @@ export default function ModelViewer({
         scale: model.scale.toArray(),
       });
     });
-    function apply(t: Transform) {
-      model.position.fromArray(t.offset);
-      model.rotation.set(
+    function place(target: THREE.Object3D, t: Transform) {
+      target.position.fromArray(t.offset);
+      target.rotation.set(
         ...(t.rotate.map((a) => -THREE.MathUtils.degToRad(a)) as [
           number,
           number,
@@ -215,10 +221,23 @@ export default function ModelViewer({
         ]),
         "ZYX",
       );
-      model.scale.fromArray(t.scale);
+      target.scale.fromArray(t.scale);
     }
+    const apply = (t: Transform) => place(model, t);
+    const otherGroups = otherURLs
+      ? otherURLs.split("\n").map(() => {
+          const g = new THREE.Group();
+          g.rotation.order = "ZYX";
+          scene.add(g);
+          return g;
+        })
+      : [];
+    const placeOthers = (ts: Transform[]) =>
+      otherGroups.forEach((g, i) => ts[i] && place(g, ts[i]));
+    placeOthers(otherTransforms.current);
     function view(name: string) {
       const box = new THREE.Box3().setFromObject(model);
+      for (const g of otherGroups) box.union(new THREE.Box3().setFromObject(g));
       box.union(new THREE.Box3().setFromObject(pads));
       if (box.isEmpty())
         box.setFromCenterAndSize(
@@ -252,10 +271,52 @@ export default function ModelViewer({
       orbit.update();
     }
     apply(current.current);
-    controller.current = { model, pads, gizmo, rings, view, apply };
-    const worker = new Worker(new URL("./step.worker.ts", import.meta.url));
+    controller.current = { model, pads, gizmo, rings, view, apply, placeOthers, otherGroups };
     const abort = new AbortController();
     let disposed = false;
+    const workers: Worker[] = [];
+    // the other models load the same way, into their own groups, and don't move the camera
+    otherGroups.forEach((group, i) => {
+      const w = new Worker(new URL("./step.worker.ts", import.meta.url));
+      workers.push(w);
+      fetch(otherURLs.split("\n")[i], { signal: abort.signal })
+        .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject()))
+        .then((buffer) => w.postMessage(buffer, [buffer]))
+        .catch(() => {});
+      w.onmessage = (e) => {
+        if (disposed || e.data.error) return;
+        for (const mesh of e.data.result.meshes) group.add(meshFrom(mesh));
+      };
+    });
+    function meshFrom(mesh: any) {
+      const geometry = new THREE.BufferGeometry();
+      geometry.setAttribute(
+        "position",
+        new THREE.Float32BufferAttribute(mesh.attributes.position.array, 3),
+      );
+      if (mesh.attributes.normal)
+        geometry.setAttribute(
+          "normal",
+          new THREE.Float32BufferAttribute(mesh.attributes.normal.array, 3),
+        );
+      geometry.setIndex(mesh.index.array);
+      if (!mesh.attributes.normal) geometry.computeVertexNormals();
+      const color = mesh.color
+        ? new THREE.Color(...(mesh.color as [number, number, number]))
+        : new THREE.Color(0x939b9c);
+      const material = new THREE.MeshStandardMaterial({
+        color,
+        transparent: display.current.opacity < 1,
+        opacity: display.current.opacity,
+        depthWrite: display.current.opacity === 1,
+        metalness: 0.25,
+        roughness: 0.45,
+        side: THREE.DoubleSide,
+      });
+      return new THREE.Mesh(geometry, material);
+    }
+    const worker = new Worker(new URL("./step.worker.ts", import.meta.url));
+    workers.push(worker);
     setStatus("Loading STEP geometry…");
     fetch(url, { signal: abort.signal })
       .then((r) => {
@@ -272,33 +333,7 @@ export default function ModelViewer({
         setStatus(e.data.error);
         return;
       }
-      for (const mesh of e.data.result.meshes) {
-        const geometry = new THREE.BufferGeometry();
-        geometry.setAttribute(
-          "position",
-          new THREE.Float32BufferAttribute(mesh.attributes.position.array, 3),
-        );
-        if (mesh.attributes.normal)
-          geometry.setAttribute(
-            "normal",
-            new THREE.Float32BufferAttribute(mesh.attributes.normal.array, 3),
-          );
-        geometry.setIndex(mesh.index.array);
-        if (!mesh.attributes.normal) geometry.computeVertexNormals();
-        const color = mesh.color
-          ? new THREE.Color(...(mesh.color as [number, number, number]))
-          : new THREE.Color(0x939b9c);
-        const material = new THREE.MeshStandardMaterial({
-          color,
-          transparent: display.current.opacity < 1,
-          opacity: display.current.opacity,
-          depthWrite: display.current.opacity === 1,
-          metalness: 0.25,
-          roughness: 0.45,
-          side: THREE.DoubleSide,
-        });
-        model.add(new THREE.Mesh(geometry, material));
-      }
+      for (const mesh of e.data.result.meshes) model.add(meshFrom(mesh));
       view("iso");
       setStatus("");
     };
@@ -318,7 +353,7 @@ export default function ModelViewer({
     return () => {
       disposed = true;
       abort.abort();
-      worker.terminate();
+      workers.forEach((w) => w.terminate());
       resize.disconnect();
       renderer.setAnimationLoop(null);
       rings.dispose();
@@ -335,10 +370,13 @@ export default function ModelViewer({
       renderer.domElement.remove();
       controller.current = null;
     };
-  }, [url, footprint, editable]);
+  }, [url, footprint, editable, otherURLs]);
   useEffect(() => {
     controller.current?.apply(transform);
   }, [transform]);
+  useEffect(() => {
+    controller.current?.placeOthers(otherTransforms.current);
+  }, [JSON.stringify(otherTransforms.current)]);
   useEffect(() => {
     const controls = controller.current;
     if (!controls) return;
@@ -348,7 +386,8 @@ export default function ModelViewer({
     else controls.gizmo.detach();
   }, [mode, editable]);
   useEffect(() => {
-    controller.current?.model.traverse((o: any) => {
+    const groups = [controller.current?.model, ...(controller.current?.otherGroups || [])];
+    for (const g of groups) g?.traverse((o: any) => {
       if (o.material) {
         o.material.transparent = opacity < 1;
         o.material.opacity = opacity;

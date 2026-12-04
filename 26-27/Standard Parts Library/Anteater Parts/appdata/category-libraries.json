@@ -11,14 +11,19 @@
         "LM_8960b80c09_63699f27acfd:0039281023": "0039281023",
         "LM_8960b80c09_74bcbb0ec6f7:0039281063": "0039281063",
         "LM_8960b80c09_a68a9ab40a17:PH2-06-UA": "PH2-06-UA",
-        "LM_8960b80c09_7dad41ec78a3:UJ20-C-H-G-SMT-4-P16-TR": "UJ20-C-H-G-SMT-4-P16-TR"
+        "LM_8960b80c09_7dad41ec78a3:UJ20-C-H-G-SMT-4-P16-TR": "UJ20-C-H-G-SMT-4-P16-TR",
+        "LM_8960b80c09_7635f92287d8:TE_776087-1": "TE_776087-1",
+        "LM_8960b80c09_3d4f98756923:0469990138": "0469990138",
+        "LM_8960b80c09_e99439761936:110-44-628-41-001000": "110-44-628-41-001000",
+        "LM_8960b80c09_cd10e708b1fc:DT15-12PA": "DT15-12PA"
       }
     },
     "components/Capacitor": {
       "name": "Anteater - Capacitor",
       "items": {
         "LM_8960b80c09_capacitor:C_0805_2012Metric": "C_0805_2012Metric",
-        "LM_8960b80c09_00d94e8adbb2:50TPV330M10X10.5": "50TPV330M10X10.5"
+        "LM_8960b80c09_00d94e8adbb2:50TPV330M10X10.5": "50TPV330M10X10.5",
+        "LM_8960b80c09_capacitor:C_0603_1608Metric": "C_0603_1608Metric"
       }
     },
     "components/CAN Controller": {
@@ -35,7 +40,8 @@
         "LM_8960b80c09_5bd8e693e534:1N4007W": "1N4007W",
         "LM_8960b80c09_9c2637978085:SMAJ15A": "SMAJ15A",
         "LM_8960b80c09_0513a803cae3:ESD562DBZRQ1": "ESD562DBZRQ1",
-        "LM_8960b80c09_bbe3b69728c0:USBLC6-2SC6": "USBLC6-2SC6"
+        "LM_8960b80c09_bbe3b69728c0:USBLC6-2SC6": "USBLC6-2SC6",
+        "LM_8960b80c09_501661f7e95a:CD0603-B0240R": "CD0603-B0240R"
       }
     },
     "components/Comparator - Op-Amp": {
@@ -44,7 +50,9 @@
         "LM_8960b80c09_0a62379e5c58:LM2903D": "LM2903D",
         "LM_8960b80c09_3ae32b197ec3:TLV2372IP": "TLV2372IP",
         "LM_8960b80c09_d5935a34bbe5:MCP6001T-I-OT": "MCP6001T-I-OT",
-        "LM_8960b80c09_cd2af068af86:TLV2371": "TLV2371"
+        "LM_8960b80c09_cd2af068af86:TLV2371": "TLV2371",
+        "LM_8960b80c09_2d49bbe90741:AMC3311-Q1": "AMC3311-Q1",
+        "LM_8960b80c09_13b53ca8ba26:LM393P": "LM393P"
       }
     },
     "components/DC-DC Converter": {
@@ -60,7 +68,8 @@
     "components/Potentiometer": {
       "name": "Anteater - Potentiometer",
       "items": {
-        "LM_8960b80c09_22737214ee46:3224W-1-102E": "3224W-1-102E"
+        "LM_8960b80c09_22737214ee46:3224W-1-102E": "3224W-1-102E",
+        "LM_8960b80c09_a7f6c301a0e5:3296Y-1-502LF": "3296Y-1-502LF"
       }
     },
     "components/MOSFET": {
@@ -68,7 +77,9 @@
       "items": {
         "LM_8960b80c09_c2d11b6740b4:NTF2955": "NTF2955",
         "LM_8960b80c09_1c5ef3831f8a:IRLZ44NPBF": "IRLZ44NPBF",
-        "LM_8960b80c09_9415ef0f8417:IRLR2905TRPBF": "IRLR2905TRPBF"
+        "LM_8960b80c09_9415ef0f8417:IRLR2905TRPBF": "IRLR2905TRPBF",
+        "LM_8960b80c09_07508aa3a69f:IRF9540NPBF": "IRF9540NPBF",
+        "LM_8960b80c09_99b798d26e04:SI2304A": "SI2304A"
       }
     },
     "components/Relay": {
@@ -83,7 +94,8 @@
       "items": {
         "LM_8960b80c09_c45e224bdcaa:MP925-1": "MP925-1",
         "LM_8960b80c09_a47979b1b2d9:RTO020F47R00JTE3": "RTO020F47R00JTE3",
-        "LM_8960b80c09_resistor:R_0805_2012Metric": "R_0805_2012Metric"
+        "LM_8960b80c09_resistor:R_0805_2012Metric": "R_0805_2012Metric",
+        "LM_8960b80c09_3918332010d7:MFR-25FTF52-560R": "MFR-25FTF52-560R"
       }
     },
     "components/Timer": {
@@ -99,7 +111,8 @@
       "items": {
         "LM_8960b80c09_9921044ddebd:TCAN330GD": "TCAN330GD",
         "LM_8960b80c09_810610dcf4ba:ISO1044BD": "ISO1044BD",
-        "LM_8960b80c09_316172c1ce04:TCAN3413DR": "TCAN3413DR"
+        "LM_8960b80c09_316172c1ce04:TCAN3413DR": "TCAN3413DR",
+        "LM_8960b80c09_b16df1379109:SN65HVD230DR": "SN65HVD230DR"
       }
     },
     "components/Regulator": {
@@ -123,7 +136,8 @@
       "name": "Anteater - Switch",
       "items": {
         "LM_8960b80c09_1f5631896eca:KMR241G LFS": "KMR241G LFS",
-        "LM_8960b80c09_bd5d0a60ac3b:MJTP1250": "MJTP1250"
+        "LM_8960b80c09_bd5d0a60ac3b:MJTP1250": "MJTP1250",
+        "LM_8960b80c09_968aec644777:ST141D00": "ST141D00"
       }
     },
     "components/Optocoupler": {
@@ -139,7 +153,17 @@
         "LM_8960b80c09_80d0a316cf60:ADS1115IDGSR": "ADS1115IDGSR",
         "LM_8960b80c09_2d4d0af0485a:ADS7142IRUGR": "ADS7142IRUGR",
         "LM_8960b80c09_53a625015515:ADS1015BQDGSRQ1": "ADS1015BQDGSRQ1",
-        "LM_8960b80c09_97e583acb5c4:TPS2553QDBVRQ1": "TPS2553QDBVRQ1"
+        "LM_8960b80c09_97e583acb5c4:TPS2553QDBVRQ1": "TPS2553QDBVRQ1",
+        "LM_8960b80c09_dcd647106835:SN74LVC1G32DBVR": "SN74LVC1G32DBVR",
+        "LM_8960b80c09_e6df14956e2c:CD40106BE": "CD40106BE",
+        "LM_8960b80c09_22082153a933:CD4071BE": "CD4071BE",
+        "LM_8960b80c09_4c481c5f84c8:CD4081BEE4": "CD4081BEE4"
+      }
+    },
+    "components/LED": {
+      "name": "Anteater - LED",
+      "items": {
+        "LM_8960b80c09_e4f2a89338f7:SLR-56VC3F": "SLR-56VC3F"
       }
     }
   }

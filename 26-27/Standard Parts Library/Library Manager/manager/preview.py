@@ -7,7 +7,7 @@ from . import cad, kicad
 from .storage import inside
 
 
-def component_preview(lib, ident, kind):
+def component_preview(lib, ident, kind, index=0):
     row = next((row for row in lib.rows() if row["ID"] == ident), None)
     if row is None:
         raise ValueError("Component no longer exists")
@@ -32,15 +32,19 @@ def component_preview(lib, ident, kind):
             pretty.mkdir()
             (pretty / source.name).write_text(text)
             return {"svgs": kicad.render("fp", pretty)}
+    # Anteater Racing: a footprint can carry several local STEP models (e.g. a mating connector);
+    # "model" lists them all, "step" serves the one at `index`.
+    local = []
     for model in footprint["models"]:
         prefix = "${MYCO_PARTS_DIR}/../"
         if not model["path"].startswith(prefix):
             continue
         path = inside(lib.root, model["path"].removeprefix(prefix))
         if path.suffix.lower() in (".step", ".stp") and path.is_file():
-            if kind == "step":
-                return path.read_bytes()
-            return {"footprint": footprint, "model": model}
+            local.append((path, model))
     if kind == "step":
-        raise ValueError("No local STEP model available")
-    return {"footprint": footprint, "model": None}
+        if not 0 <= index < len(local):
+            raise ValueError("No local STEP model available")
+        return local[index][0].read_bytes()
+    return {"footprint": footprint, "model": local[0][1] if local else None,
+            "models": [m for _, m in local]}

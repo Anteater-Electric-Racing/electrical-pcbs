@@ -1,0 +1,612 @@
+{
+  "version": 1,
+  "boards": {
+    "26-27/ChargeBoardMaster": {
+      "placed": 29,
+      "inLibrary": 12,
+      "needsMpn": [
+        {
+          "refs": "D1",
+          "value": "IMD_FAULT",
+          "footprint": "LED_D5.0mm"
+        },
+        {
+          "refs": "D2, D3, D8",
+          "value": "SB560-3G",
+          "footprint": "D_DO-201_P15.24mm_Horizontal"
+        },
+        {
+          "refs": "D4",
+          "value": "D",
+          "footprint": ""
+        },
+        {
+          "refs": "D6",
+          "value": "BMS_FAULT",
+          "footprint": "LED_D5.0mm"
+        },
+        {
+          "refs": "D7",
+          "value": "SDC Return",
+          "footprint": "LED_D5.0mm"
+        },
+        {
+          "refs": "J6",
+          "value": "Conn_01x02_Socket",
+          "footprint": "Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"
+        },
+        {
+          "refs": "J8",
+          "value": "Conn_02x02_Odd_Even",
+          "footprint": "WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+        },
+        {
+          "refs": "K1, K2",
+          "value": "G6B-2214P-US DC12",
+          "footprint": "RELAY_G6B-2114P-US_OMR"
+        },
+        {
+          "refs": "R8, R11",
+          "value": "1k",
+          "footprint": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+        },
+        {
+          "refs": "R10, R12",
+          "value": "10k",
+          "footprint": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+        },
+        {
+          "refs": "SW2, SW3",
+          "value": "SW_Push",
+          "footprint": "SW_PUSH_6mm"
+        }
+      ],
+      "problems": []
+    },
+    "26-27/FOCB": {
+      "placed": 140,
+      "inLibrary": 39,
+      "needsMpn": [
+        {
+          "refs": "C11, C12",
+          "value": "4.7uF",
+          "footprint": "C_0805_2012Metric"
+        },
+        {
+          "refs": "C26, C30, C35, C46, C47",
+          "value": "0.1uF",
+          "footprint": "C_0805_2012Metric"
+        },
+        {
+          "refs": "C42, C43, C44, C45",
+          "value": "100nF",
+          "footprint": "C_0805_2012Metric"
+        },
+        {
+          "refs": "J11",
+          "value": "SteeringWheelAngleSensor",
+          "footprint": ""
+        },
+        {
+          "refs": "J13, J14, J15, J18, J20",
+          "value": "Conn_01x02_Socket",
+          "footprint": "Molex_Mini-Fit_Jr_5566-02A2_2x01_P4.20mm_Vertical"
+        },
+        {
+          "refs": "J16, J17, J21, J22, J23, J24, J25, J26, J27, J28, J29, J30, J31, J32, J33, J35",
+          "value": "Conn_01x04_Socket",
+          "footprint": "Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+        },
+        {
+          "refs": "Q8, Q9, Q10, Q11",
+          "value": "IRLZ34N",
+          "footprint": "TO-220-3_Vertical"
+        },
+        {
+          "refs": "R3",
+          "value": "120ohms",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R4, R50",
+          "value": "1.02k",
+          "footprint": ""
+        },
+        {
+          "refs": "R5, R6",
+          "value": "49.9k",
+          "footprint": ""
+        },
+        {
+          "refs": "R7, R51",
+          "value": "47.5k",
+          "footprint": ""
+        },
+        {
+          "refs": "R8, R9",
+          "value": "100k",
+          "footprint": ""
+        },
+        {
+          "refs": "R17, R20, R24, R28, R40, R47, R48, R60, R61",
+          "value": "10k",
+          "footprint": ""
+        },
+        {
+          "refs": "R18, R22, R25, R26, R41, R45",
+          "value": "5.6M",
+          "footprint": ""
+        },
+        {
+          "refs": "R19, R21, R23, R27, R29, R46",
+          "value": "5k",
+          "footprint": ""
+        },
+        {
+          "refs": "R34, R39, R72, R74",
+          "value": "8.2k",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R42, R43",
+          "value": "4.7k",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R44",
+          "value": "1.34k",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R49, R52",
+          "value": "2.49k",
+          "footprint": ""
+        },
+        {
+          "refs": "R53",
+          "value": "56k",
+          "footprint": ""
+        },
+        {
+          "refs": "R54",
+          "value": "68k",
+          "footprint": ""
+        },
+        {
+          "refs": "R55",
+          "value": "330k",
+          "footprint": ""
+        },
+        {
+          "refs": "R56",
+          "value": "6.8k",
+          "footprint": ""
+        },
+        {
+          "refs": "R57",
+          "value": "3.9k",
+          "footprint": ""
+        },
+        {
+          "refs": "R58",
+          "value": "4.3k",
+          "footprint": ""
+        },
+        {
+          "refs": "R59",
+          "value": "17.4k",
+          "footprint": ""
+        },
+        {
+          "refs": "R62",
+          "value": "10M",
+          "footprint": ""
+        },
+        {
+          "refs": "R63",
+          "value": "4.7k",
+          "footprint": ""
+        },
+        {
+          "refs": "R64, R66, R68, R70",
+          "value": "50k",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R65, R67, R69, R71",
+          "value": "97k",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R73, R75, R76, R77",
+          "value": "10k",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "U8, U9",
+          "value": "LM2903",
+          "footprint": ""
+        }
+      ],
+      "problems": [
+        {
+          "refs": "C7",
+          "value": "1.2uF",
+          "mpn": "C0603C335K9PACTU",
+          "reason": "The MPN is a 3.3uF part but the schematic says 1.2uF"
+        },
+        {
+          "refs": "C9",
+          "value": "100nF",
+          "mpn": "GRM188R72E102KW07D",
+          "reason": "The MPN is a 1nF part but the schematic says 100nF"
+        }
+      ]
+    },
+    "26-27/PCC": {
+      "placed": 167,
+      "inLibrary": 100,
+      "needsMpn": [
+        {
+          "refs": "C5",
+          "value": "100n",
+          "footprint": "C_0805_2012Metric"
+        },
+        {
+          "refs": "C9, C10",
+          "value": "B32529C0105K189",
+          "footprint": "CAPRR500W50L730T450H950"
+        },
+        {
+          "refs": "J1",
+          "value": "Conn_01x04_Socket",
+          "footprint": "Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+        },
+        {
+          "refs": "J2",
+          "value": "874271202",
+          "footprint": "12pSTminifit"
+        },
+        {
+          "refs": "J3, J13",
+          "value": "462070206",
+          "footprint": "6pMinifitJR"
+        },
+        {
+          "refs": "J5",
+          "value": "IMD",
+          "footprint": "6pMinifitJR"
+        },
+        {
+          "refs": "J6",
+          "value": "Thermistor Expansion",
+          "footprint": "Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+        },
+        {
+          "refs": "J7",
+          "value": "~",
+          "footprint": "Molex_Mini-Fit_Jr_5566-02A2_2x01_P4.20mm_Vertical"
+        },
+        {
+          "refs": "J8",
+          "value": "BMS",
+          "footprint": "Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+        },
+        {
+          "refs": "J9",
+          "value": "EnergyMeter",
+          "footprint": "Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+        },
+        {
+          "refs": "J10",
+          "value": "INVTR",
+          "footprint": "Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+        },
+        {
+          "refs": "K1",
+          "value": "Relay_SPDT",
+          "footprint": "RH3_Mount"
+        },
+        {
+          "refs": "Q6, Q7",
+          "value": "PMOS IRF9540",
+          "footprint": "TO-220-3_Vertical"
+        },
+        {
+          "refs": "R5",
+          "value": "1k",
+          "footprint": ""
+        },
+        {
+          "refs": "R8, R10",
+          "value": "20k",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R13, R14",
+          "value": "1k",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R20",
+          "value": "56k",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R21, R26, R30",
+          "value": "6k8",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R22",
+          "value": "10R",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R23",
+          "value": "10",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R24, R27, R28",
+          "value": "60",
+          "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "R25, R29",
+          "value": "NTC",
+          "footprint": "PinSocket_1x02_P2.00mm_Vertical"
+        },
+        {
+          "refs": "SDC1",
+          "value": "Conn_01x02_Socket",
+          "footprint": "Molex_Mini-Fit_Jr_5566-02A2_2x01_P4.20mm_Vertical"
+        }
+      ],
+      "problems": [
+        {
+          "refs": "F1, F3, F4, F19, F20, F21, F22, F23, F24, F25, F26",
+          "value": "1A",
+          "mpn": "0031.8222",
+          "reason": "Footprint footprints:5x20fuseblock not found; add it with Add component"
+        },
+        {
+          "refs": "R81, R82",
+          "value": "0.3r",
+          "mpn": "CSRN2512FKR300",
+          "reason": "Couldn't read the tolerance/rating from this MPN; add it with Add component"
+        },
+        {
+          "refs": "U10",
+          "value": "4N35",
+          "mpn": "Lite-On Inc.",
+          "reason": "The MPN field holds a company name, not a part number"
+        },
+        {
+          "refs": "R1, R2",
+          "value": "R_US",
+          "mpn": "MP925-15.0K-1%",
+          "reason": "Footprint footprints:TO-220-2_Vertical-SMD not found; add it with Add component"
+        },
+        {
+          "refs": "R41, R42, R45, R46, R68, R70, R71, R72, R73, R74, R75, R76",
+          "value": "100K 1%",
+          "mpn": "RMCF0805FG100K",
+          "reason": "Same MPN on different values (100K 1% R41, 100K 1% R42, 100K R45, 100K R46, 10k R68, 10k R72, 10k R73, 10k R75, 39k R70, 39k R71, 39k R74, 39k R76)"
+        },
+        {
+          "refs": "R3, R6",
+          "value": "4.7k",
+          "mpn": "RTO020F27000JTE3",
+          "reason": "The MPN is a 2.7kΩ part but the schematic says 4.7k"
+        },
+        {
+          "refs": "U2, U12",
+          "value": "~",
+          "mpn": "SPAN02A-12",
+          "reason": "Footprint footprints:isoDCDC(removedPins) not found; add it with Add component"
+        },
+        {
+          "refs": "U4, U5",
+          "value": "~",
+          "mpn": "Texas Instruments",
+          "reason": "The MPN field holds a company name, not a part number"
+        }
+      ]
+    },
+    "26-27/ROCB": {
+      "placed": 98,
+      "inLibrary": 26,
+      "needsMpn": [
+        {
+          "refs": "C2",
+          "value": "100n",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C5, C10, C11",
+          "value": "100nF",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C6",
+          "value": "10uF",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C7, C16",
+          "value": "0.1uF",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C8, C9",
+          "value": "1 uF",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C12, C14, C15",
+          "value": "4.7uF",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C13",
+          "value": "22uF",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C17",
+          "value": "10 uF",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C18",
+          "value": "0.01 uF",
+          "footprint": "SOIC-8_3.9x4.9mm_P1.27mm"
+        },
+        {
+          "refs": "C19",
+          "value": "100 uF",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C20",
+          "value": "0.01 uF",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "C21",
+          "value": "0.1 u",
+          "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+        },
+        {
+          "refs": "D2, D3, D4, D5, D6",
+          "value": "D",
+          "footprint": "D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+        },
+        {
+          "refs": "F1",
+          "value": "10A",
+          "footprint": "Fuse_0805_2012Metric"
+        },
+        {
+          "refs": "J1",
+          "value": "Conn_02x06_Odd_Even",
+          "footprint": "Molex_Mini-Fit_Jr_5566-12A2_2x06_P4.20mm_Vertical"
+        },
+        {
+          "refs": "J2",
+          "value": "Conn_02x02_Counter_Clockwise",
+          "footprint": "Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+        },
+        {
+          "refs": "R1, R2, R3, R9, R10, R20, R24, R25, R26, R29, R33, R34, R44, R45, R46",
+          "value": "10k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R4, R11",
+          "value": "470R",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R7, R8",
+          "value": "4.7k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R12, R17",
+          "value": "1000k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R13, R18, R28",
+          "value": "1k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R14, R16",
+          "value": "680R",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R15",
+          "value": "500R",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R19, R36",
+          "value": "100",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R21",
+          "value": "24k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R22, R37",
+          "value": "470",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R23, R32",
+          "value": "27k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R30",
+          "value": "9.1k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R38, R40",
+          "value": "39K",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R39",
+          "value": "39k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R41",
+          "value": "12K",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R42, R43",
+          "value": "12k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "R47",
+          "value": "100k",
+          "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+        },
+        {
+          "refs": "SW1",
+          "value": "BMS_RESET",
+          "footprint": "DIP-8_W7.62mm"
+        },
+        {
+          "refs": "SW2",
+          "value": "BSPD_RESET",
+          "footprint": "DIP-8_W7.62mm"
+        },
+        {
+          "refs": "SW3",
+          "value": "IMD_RESET",
+          "footprint": "DIP-8_W7.62mm"
+        }
+      ],
+      "problems": [
+        {
+          "refs": "J5",
+          "value": "GLVMP",
+          "mpn": "CT3149-0",
+          "reason": "Footprint GLVMP_Banana_Jack:GLVMP_Banana_Jack not found; add it with Add component"
+        }
+      ]
+    }
+  }
+}
