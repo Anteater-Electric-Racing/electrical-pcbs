@@ -2252,6 +2252,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 130.81) (xy 34.29 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03b9e922-6c6d-4aaa-91f0-ab0226f161c6")
+	)
+	(wire
+		(pts
 			(xy 53.34 60.96) (xy 55.88 60.96)
 		)
 		(stroke
@@ -2342,13 +2352,13 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 128.27) (xy 35.052 128.778)
+			(xy 36.83 130.81) (xy 34.29 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43573b67-2b44-4b3a-a03f-f48b91d73f56")
+		(uuid "43af4b87-ba19-4685-bc2a-3fcb21888287")
 	)
 	(wire
 		(pts
@@ -2412,16 +2422,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 130.81) (xy 35.052 131.318)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99ff4651-e15e-4a8f-b9d3-0bd508bd4d0d")
-	)
-	(wire
-		(pts
 			(xy 119.126 97.79) (xy 115.062 97.79)
 		)
 		(stroke
@@ -2452,6 +2452,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 128.27) (xy 34.29 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca829b8a-63d8-4a5f-86fa-a2ac84e3c519")
+	)
+	(wire
+		(pts
 			(xy 36.83 120.65) (xy 35.052 121.158)
 		)
 		(stroke
@@ -2459,6 +2469,16 @@
 			(type default)
 		)
 		(uuid "cb6066da-1617-4089-b3ee-3610e3e7a091")
+	)
+	(wire
+		(pts
+			(xy 36.83 128.27) (xy 34.29 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf3da18c-d5e8-40e1-b2ee-9f74e55ec8a2")
 	)
 	(wire
 		(pts
@@ -2561,7 +2581,7 @@
 		(uuid "0a6d7314-c5cf-4947-b1ef-f039eef1d0b2")
 	)
 	(label "BMS_FAULT"
-		(at 35.052 131.318 180)
+		(at 34.29 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2681,7 +2701,7 @@
 		(uuid "a6b7cef2-68a0-42e9-85be-f4df493a46de")
 	)
 	(label "IMD_FAULT"
-		(at 35.052 128.778 180)
+		(at 34.29 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4616,7 +4636,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "MODELS:TE_DT15-4P_Vertical"
 			(at 72.39 71.12 0)
 			(hide yes)
 			(show_name no)
