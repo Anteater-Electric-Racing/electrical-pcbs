@@ -414,8 +414,8 @@
     },
     "TE_776087-1": {
       "26-27/FOCB": {
-        "refs": "1",
-        "qty": 1,
+        "refs": "1, J2, J3",
+        "qty": 3,
         "source": "schematic"
       },
       "26-27/ROCB": {
@@ -449,6 +449,13 @@
       "26-27/FOCB": {
         "refs": "PS1, PS2",
         "qty": 2,
+        "source": "schematic"
+      }
+    },
+    "USB4235-03-C": {
+      "26-27/FOCB": {
+        "refs": "J1",
+        "qty": 1,
         "source": "schematic"
       }
     },

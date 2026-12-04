@@ -64,8 +64,8 @@
       "problems": []
     },
     "26-27/FOCB": {
-      "placed": 135,
-      "inLibrary": 36,
+      "placed": 140,
+      "inLibrary": 39,
       "needsMpn": [
         {
           "refs": "C11, C12",
@@ -221,6 +221,11 @@
           "refs": "R73, R75, R76, R77",
           "value": "10k",
           "footprint": "R_0805_2012Metric"
+        },
+        {
+          "refs": "U8, U9",
+          "value": "LM2903",
+          "footprint": ""
         }
       ],
       "problems": [
