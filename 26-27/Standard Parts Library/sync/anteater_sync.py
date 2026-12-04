@@ -124,7 +124,10 @@ def discover_boards():
         if len(group) > 1:  # e.g. two BSPD projects in one season
             for b in group:
                 b["name"] = f"{b['name']} ({b['repo_path'].split('/')[1]})"
-    return boards
+    # boards kept out of the parts library on the Library Manager's Boards page
+    tags = REPO / CFG["library"] / "appdata" / "boards.json"
+    excluded = set(json.loads(tags.read_text(encoding="utf-8")).get("excluded", [])) if tags.exists() else set()
+    return [b for b in boards if f"{b['season']}/{b['name']}" not in excluded]
 
 
 def kicad_cli():

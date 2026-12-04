@@ -11,6 +11,7 @@ import {
   Folder,
   FolderOpen,
   LibraryBig,
+  ListTodo,
   LoaderCircle,
   Package,
   Plus,
@@ -29,7 +30,7 @@ import CatalogPreviews from "./CatalogPreviews";
 import { Publish } from "./Publish";
 import { NotionInfo } from "./NotionInfo";
 import { NotesView } from "./NoteImages";
-import { addBoardPrompt, BoardsOverview, BoardTags, BoardView, BoardsState, FilterBar } from "./Boards";
+import { addBoardPrompt, allTodo, BoardsOverview, BoardTags, BoardView, BoardsState, FilterBar, TodoView } from "./Boards";
 import teamLogo from "./anteater-logo.png";
 import {
   closeGuard,
@@ -62,6 +63,7 @@ export default function App() {
     [view, setView] = useState("catalog"),
     [importing, setImporting] = useState(false);
   // Anteater Racing: board tags
+  const [todoBoard, setTodoBoard] = useState(""); // To do tab: one board, or "" for all
   const [boards, setBoards] = useState<BoardsState | null>(null),
     [boardKey, setBoardKey] = useState(""),
     [showOldSeasons, setShowOldSeasons] = useState(false),
@@ -315,7 +317,19 @@ export default function App() {
         >
           <CircuitBoard size={17} />
           Boards
-          <span>{boards?.boards.filter((b) => b.season === boards.boards[0]?.season).length || 0}</span>
+          <span>{boards?.boards.filter((b) => !b.excluded && b.season === boards.boards[0]?.season).length || 0}</span>
+        </button>
+        <button
+          className={"nav-item " + (view === "todo" ? "active" : "")}
+          onClick={() => {
+            setTodoBoard("");
+            setView("todo");
+            loadBoards();
+          }}
+        >
+          <ListTodo size={17} />
+          To do
+          <span>{allTodo(boards)}</span>
         </button>
         <button
           className={"nav-item " + (view === "setup" ? "active" : "")}
@@ -496,6 +510,22 @@ export default function App() {
             notify={notify}
             onBoards={setBoards}
             onOpenPart={setSelected}
+            onTodo={(key) => {
+              setTodoBoard(key);
+              setView("todo");
+            }}
+          />
+        ) : view === "todo" && boards ? (
+          <TodoView
+            boards={boards}
+            focus={todoBoard}
+            onFocus={setTodoBoard}
+            onBoards={setBoards}
+            onOpenBoard={(key) => {
+              setBoardKey(key);
+              setView("board");
+            }}
+            notify={notify}
           />
         ) : view === "publish" ? (
           <Publish library={library} notify={notify} onLibrary={setLibrary} />

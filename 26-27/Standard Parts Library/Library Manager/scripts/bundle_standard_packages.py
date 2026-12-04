@@ -1,4 +1,7 @@
-"""Bundle a small, explicit package collection from a supplied KiCad installation."""
+"""Bundle a small, explicit package collection from a supplied KiCad installation.
+
+Anteater Racing: afterwards run add_0805_packages.py, which adds the 0805 set (with symbols).
+"""
 import argparse
 import hashlib
 import json

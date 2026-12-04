@@ -52,6 +52,27 @@ jobs:
       - uses: actions/checkout@v4
         with:
           submodules: recursive   # boards linked from other repos, e.g. 26-27/VCU
+      - name: Add parts from the board schematics
+        # Parts placed on a board (not excluded on the Boards page) that have an MPN but aren't in the
+        # library yet are added here, the one place that adds them; board tags and each board's
+        # "needs an MPN" list are refreshed too. If someone publishes meanwhile, start again from theirs.
+        if: ${{ !inputs.dry_run }}
+        env:
+          KICAD_CLI: kicad-cli
+        run: |
+          lib="26-27/Standard Parts Library/Anteater Parts"
+          branch="${GITHUB_REF_NAME:-main}"
+          for i in 1 2 3; do
+            (cd "26-27/Standard Parts Library/Library Manager" && python3 -m manager.anteater_boardparts "../Anteater Parts" --add) || exit 1
+            git add -A -- "$lib"
+            git diff --cached --quiet && exit 0
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Update library from board schematics"
+            if git pull --rebase --quiet origin "$branch" && git push --quiet origin HEAD:"$branch"; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            git fetch --quiet origin "$branch" && git reset --quiet --hard "origin/$branch"
+            sleep 5
+          done
+          exit 1
       - name: Sync
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
