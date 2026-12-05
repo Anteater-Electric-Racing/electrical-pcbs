@@ -16598,7 +16598,7 @@
 				)
 			)
 		)
-		(property "Value" "GLV+"
+		(property "Value" "+12V ISO"
 			(at 363.982 224.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16726,84 +16726,6 @@
 			(project "PCC"
 				(path "/c58cde33-e458-47ec-aeb0-d84059b6c676"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:-3V3")
-		(at 364.49 265.43 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0eb567b3-c668-4e43-bd4e-fac93caff07b")
-		(property "Reference" "#PWR099"
-			(at 364.49 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GLV-"
-			(at 364.49 270.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 364.49 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 364.49 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"-3V3\""
-			(at 364.49 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd00c8c4-9263-4ad5-97b5-6899197cc270")
-		)
-		(instances
-			(project "PCC"
-				(path "/c58cde33-e458-47ec-aeb0-d84059b6c676"
-					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -26012,6 +25934,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDS")
+		(at 364.49 265.43 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7bb992f8-24a8-445b-96e2-d62d91c35e65")
+		(property "Reference" "#PWR062"
+			(at 364.49 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND ISO"
+			(at 360.68 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 364.49 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 364.49 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
+			(at 364.49 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e65affc7-ee75-46f9-89c6-76487e6aa4fc")
+		)
+		(instances
+			(project "PCC"
+				(path "/c58cde33-e458-47ec-aeb0-d84059b6c676"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 313.69 152.4 0)
 		(unit 1)
@@ -33664,7 +33665,7 @@
 			)
 		)
 		(property "Value" "GND ISO"
-			(at 376.936 268.224 0)
+			(at 372.11 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
