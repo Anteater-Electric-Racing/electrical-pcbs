@@ -8666,13 +8666,13 @@
 		(uuid "16ac3842-36f3-4a11-9bc6-27fa67204d08")
 	)
 	(junction
-		(at 468.63 224.536)
+		(at 469.138 224.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16cd6788-b9be-4a29-98ab-d67a07db4857")
 	)
 	(junction
-		(at 468.63 232.156)
+		(at 469.138 232.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2180afcf-f6a3-4d51-bf79-9a5a39e96306")
@@ -8756,7 +8756,7 @@
 		(uuid "4f4ec80a-ab41-4057-b9e2-c412d2574d04")
 	)
 	(junction
-		(at 459.74 224.536)
+		(at 460.248 224.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "547bd6a9-3379-45f1-a9ed-615309f96618")
@@ -8828,7 +8828,7 @@
 		(uuid "7a80a87a-b679-4dde-9597-691cda408d6a")
 	)
 	(junction
-		(at 480.822 232.156)
+		(at 481.33 232.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "806503ea-3590-4b75-9396-8f2765446bbf")
@@ -9233,7 +9233,7 @@
 	)
 	(wire
 		(pts
-			(xy 480.822 232.156) (xy 480.822 234.95)
+			(xy 481.33 232.41) (xy 481.33 236.22)
 		)
 		(stroke
 			(width 0)
@@ -9443,7 +9443,7 @@
 	)
 	(wire
 		(pts
-			(xy 468.63 232.156) (xy 480.822 232.156)
+			(xy 469.138 232.41) (xy 481.33 232.41)
 		)
 		(stroke
 			(width 0)
@@ -9653,7 +9653,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 232.156) (xy 468.63 232.156)
+			(xy 460.248 232.41) (xy 469.138 232.41)
 		)
 		(stroke
 			(width 0)
@@ -9703,7 +9703,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 224.536) (xy 468.63 224.536)
+			(xy 460.248 224.79) (xy 469.138 224.79)
 		)
 		(stroke
 			(width 0)
@@ -9833,7 +9833,7 @@
 	)
 	(wire
 		(pts
-			(xy 468.63 224.536) (xy 473.202 224.536)
+			(xy 469.138 224.79) (xy 473.71 224.79)
 		)
 		(stroke
 			(width 0)
@@ -11273,7 +11273,7 @@
 	)
 	(wire
 		(pts
-			(xy 458.47 224.536) (xy 459.74 224.536)
+			(xy 458.978 224.79) (xy 460.248 224.79)
 		)
 		(stroke
 			(width 0)
@@ -18886,7 +18886,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 468.63 228.346 0)
+		(at 469.138 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18896,7 +18896,7 @@
 		(dnp no)
 		(uuid "449134d2-6ed5-4678-8ad3-a0f834129fca")
 		(property "Reference" "C26"
-			(at 469.646 226.06 0)
+			(at 470.154 226.314 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18907,7 +18907,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 469.646 230.632 0)
+			(at 470.154 230.886 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18918,7 +18918,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 469.5952 232.156 0)
+			(at 470.1032 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18929,7 +18929,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/CC0805KRX7R9BB104/302874"
-			(at 468.63 228.346 0)
+			(at 469.138 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18940,7 +18940,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 468.63 228.346 0)
+			(at 469.138 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18951,7 +18951,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX7R9BB104 "
-			(at 468.63 228.346 0)
+			(at 469.138 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18962,7 +18962,7 @@
 			)
 		)
 		(property "MFG" "YAGEO"
-			(at 468.63 228.346 0)
+			(at 469.138 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20946,7 +20946,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 488.442 224.536 270)
+		(at 488.95 224.79 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20956,7 +20956,7 @@
 		(dnp no)
 		(uuid "59204cbf-c9e9-46cd-91e9-7fc9dfe09242")
 		(property "Reference" "#PWR069"
-			(at 484.632 224.536 0)
+			(at 485.14 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20967,7 +20967,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 488.188 222.25 90)
+			(at 488.696 222.504 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20978,7 +20978,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 488.442 224.536 0)
+			(at 488.95 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20989,7 +20989,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 488.442 224.536 0)
+			(at 488.95 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21000,7 +21000,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 488.442 224.536 0)
+			(at 488.95 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22450,7 +22450,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:LM1117T-5.0")
-		(at 480.822 224.536 0)
+		(at 481.33 224.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22461,7 +22461,7 @@
 		(fields_autoplaced yes)
 		(uuid "758e9e9a-74ef-4226-9aa1-0b46dd1640cd")
 		(property "Reference" "U8"
-			(at 480.822 218.186 0)
+			(at 481.33 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22471,7 +22471,7 @@
 			)
 		)
 		(property "Value" "LM1117T-5.0"
-			(at 480.822 220.726 0)
+			(at 481.33 220.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22481,7 +22481,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 480.822 224.536 0)
+			(at 481.33 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22492,7 +22492,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm1117.pdf"
-			(at 480.822 224.536 0)
+			(at 481.33 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22503,7 +22503,7 @@
 			)
 		)
 		(property "Description" "800mA Low-Dropout Linear Regulator, 5.0V fixed output, TO-220"
-			(at 480.822 224.536 0)
+			(at 481.33 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22514,7 +22514,7 @@
 			)
 		)
 		(property "MFG" "Texas Instruments "
-			(at 480.822 224.536 0)
+			(at 481.33 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22525,7 +22525,7 @@
 			)
 		)
 		(property "MPN" "LM1117T-5.0/NOPB "
-			(at 480.822 224.536 0)
+			(at 481.33 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24815,7 +24815,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 458.47 224.536 90)
+		(at 458.978 224.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24825,7 +24825,7 @@
 		(dnp no)
 		(uuid "858f9d9f-7f7d-4902-bb2e-f9724304d072")
 		(property "Reference" "#PWR063"
-			(at 462.28 224.536 0)
+			(at 462.788 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24836,7 +24836,7 @@
 			)
 		)
 		(property "Value" "GLV+"
-			(at 458.47 222.504 90)
+			(at 458.978 222.758 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24846,7 +24846,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 458.47 224.536 0)
+			(at 458.978 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24857,7 +24857,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 458.47 224.536 0)
+			(at 458.978 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24868,7 +24868,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 458.47 224.536 0)
+			(at 458.978 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27607,84 +27607,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 480.822 234.95 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7dd3f1e-9341-4e0a-a107-9189ee371116")
-		(property "Reference" "#PWR068"
-			(at 480.822 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GLV-"
-			(at 480.822 240.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 480.822 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 480.822 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 480.822 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e3baa8df-535e-432c-bcc1-aaa66e98e8f7")
-		)
-		(instances
-			(project "PCC"
-				(path "/cd50b4df-2796-417a-bb78-7e5b371bc4af"
-					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 473.71 162.56 0)
 		(unit 1)
@@ -29177,7 +29099,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 459.74 228.346 0)
+		(at 460.248 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29187,7 +29109,7 @@
 		(dnp no)
 		(uuid "d073ea1c-1696-4437-b4d9-9dee72f5fd73")
 		(property "Reference" "C24"
-			(at 460.756 226.06 0)
+			(at 461.264 226.314 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29198,7 +29120,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 460.502 230.632 0)
+			(at 461.01 230.886 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29209,7 +29131,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 460.7052 232.156 0)
+			(at 461.2132 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29220,7 +29142,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KBFNNNE/3886687"
-			(at 459.74 228.346 0)
+			(at 460.248 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29231,7 +29153,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 459.74 228.346 0)
+			(at 460.248 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29242,7 +29164,7 @@
 			)
 		)
 		(property "MPN" "CL21B105KBFNNNE "
-			(at 459.74 228.346 0)
+			(at 460.248 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29253,7 +29175,7 @@
 			)
 		)
 		(property "MFG" "Samsung Electro-Mechanics"
-			(at 459.74 228.346 0)
+			(at 460.248 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32435,6 +32357,84 @@
 			(project "PCC"
 				(path "/cd50b4df-2796-417a-bb78-7e5b371bc4af"
 					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:-3V3")
+		(at 481.33 236.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc823ffe-0667-4720-a3f7-05d5ecd3c025")
+		(property "Reference" "#PWR068"
+			(at 481.33 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GLV-"
+			(at 481.33 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 481.33 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 481.33 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-3V3\""
+			(at 481.33 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bf66f45-533d-4566-be7c-f71b3e01afe3")
+		)
+		(instances
+			(project "PCC"
+				(path "/cd50b4df-2796-417a-bb78-7e5b371bc4af"
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)

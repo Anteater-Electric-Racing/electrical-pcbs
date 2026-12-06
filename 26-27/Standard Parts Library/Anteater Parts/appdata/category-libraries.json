@@ -95,7 +95,8 @@
         "LM_8960b80c09_c45e224bdcaa:MP925-1": "MP925-1",
         "LM_8960b80c09_a47979b1b2d9:RTO020F47R00JTE3": "RTO020F47R00JTE3",
         "LM_8960b80c09_resistor:R_0805_2012Metric": "R_0805_2012Metric",
-        "LM_8960b80c09_3918332010d7:MFR-25FTF52-560R": "MFR-25FTF52-560R"
+        "LM_8960b80c09_3918332010d7:MFR-25FTF52-560R": "MFR-25FTF52-560R",
+        "LM_8960b80c09_4e3e62a756c7:MPT100C4K7F": "MPT100C4K7F"
       }
     },
     "components/Timer": {
@@ -164,6 +165,12 @@
       "name": "Anteater - LED",
       "items": {
         "LM_8960b80c09_e4f2a89338f7:SLR-56VC3F": "SLR-56VC3F"
+      }
+    },
+    "components/Heat Sink": {
+      "name": "Anteater - Heat Sink",
+      "items": {
+        "LM_8960b80c09_68b2afacc0d7:657-15ABPE": "657-15ABPE"
       }
     }
   }
