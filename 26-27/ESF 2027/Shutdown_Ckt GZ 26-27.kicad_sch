@@ -2228,7 +2228,7 @@
 		)
 		(uuid "795dd487-37d7-42ca-a216-088ffb24791b")
 	)
-	(text "SHUTDOWN CIRCUIT MZ\n"
+	(text "SHUTDOWN CIRCUIT GZ\n"
 		(exclude_from_sim no)
 		(at 231.394 174.752 0)
 		(effects
@@ -2406,12 +2406,6 @@
 		(diameter 0)
 		(color 0 0 255 1)
 		(uuid "d2cfe921-9809-436c-8f8d-c21cb52513ae")
-	)
-	(junction
-		(at 115.57 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d87ec5e9-1cec-4242-92b4-249c7dd48120")
 	)
 	(junction
 		(at 132.842 139.7)
@@ -2672,16 +2666,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 139.7) (xy 105.41 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36e5e769-a502-4627-965f-af54108a0a1f")
-	)
-	(wire
-		(pts
 			(xy 196.85 62.23) (xy 237.49 62.23)
 		)
 		(stroke
@@ -2854,16 +2838,6 @@
 			(type default)
 		)
 		(uuid "715b40f0-eef5-46a2-947a-732a1835604a")
-	)
-	(wire
-		(pts
-			(xy 113.03 139.7) (xy 115.57 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "792177a0-2fa9-4de3-a061-2c1dd1caa4d9")
 	)
 	(wire
 		(pts
@@ -4174,84 +4148,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDS")
-		(at 105.41 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "759689a0-11dc-48da-bad8-d42ffc3d7ab1")
-		(property "Reference" "#PWR063"
-			(at 105.41 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 106.934 145.288 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.41 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 105.41 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2d25c38f-8787-4e94-af4e-a43c41929568")
-		)
-		(instances
-			(project "Shutdown_Ckt GZ 26-27"
-				(path "/d4c6940e-e35a-479c-8a99-a60b32358073"
-					(reference "#PWR063")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Fuse")
 		(at 16.51 73.66 180)
 		(unit 1)
@@ -4328,87 +4224,6 @@
 			(project "Shutdown_Ckt GZ 26-27"
 				(path "/d4c6940e-e35a-479c-8a99-a60b32358073"
 					(reference "10A")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 109.22 139.7 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7e5fde33-6778-4ffd-9dbb-bc19dc662ffb")
-		(property "Reference" "R7"
-			(at 107.188 134.112 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 107.188 136.652 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 108.966 140.716 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 109.22 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4622c597-0ef3-4734-9e50-c42a1d3175f1")
-		)
-		(pin "2"
-			(uuid "09d65369-0f35-41e6-b772-ce46ddd38497")
-		)
-		(instances
-			(project "Shutdown_Ckt GZ 26-27"
-				(path "/d4c6940e-e35a-479c-8a99-a60b32358073"
-					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -4901,7 +4716,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3be765b-c28f-4c01-bceb-3ee78d127993")
-		(property "Reference" "R18"
+		(property "Reference" "R7"
 			(at 120.015 133.9849 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4912,7 +4727,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "75R 25W"
 			(at 120.015 136.5249 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4965,7 +4780,7 @@
 		(instances
 			(project "Shutdown_Ckt GZ 26-27"
 				(path "/d4c6940e-e35a-479c-8a99-a60b32358073"
-					(reference "R18")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -6187,7 +6002,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f97b4bd7-b476-4df5-b36c-f2bacbad209e")
-		(property "Reference" "Rincon_R81C335"
+		(property "Reference" "Rincon_R81C235"
 			(at 99.06 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6251,7 +6066,7 @@
 		(instances
 			(project "Shutdown_Ckt GZ 26-27"
 				(path "/d4c6940e-e35a-479c-8a99-a60b32358073"
-					(reference "Rincon_R81C335")
+					(reference "Rincon_R81C235")
 					(unit 1)
 				)
 			)

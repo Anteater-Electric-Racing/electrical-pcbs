@@ -3377,12 +3377,6 @@
 		(uuid "bd8179ab-89c2-4227-9fd9-3f0925e41f35")
 	)
 	(junction
-		(at 179.07 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cb12bc17-afbe-4270-83f3-73fc15396676")
-	)
-	(junction
 		(at 120.65 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3422,16 +3416,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 81.28) (xy 186.69 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "055ddd0c-c374-4f20-ba56-bc4a4e3adc4e")
-	)
-	(wire
-		(pts
 			(xy 147.32 74.93) (xy 153.67 74.93)
 		)
 		(stroke
@@ -3452,7 +3436,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 48.26) (xy 210.82 48.26)
+			(xy 217.17 50.8) (xy 210.82 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3602,7 +3586,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 48.26) (xy 210.82 53.34)
+			(xy 210.82 50.8) (xy 210.82 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3732,26 +3716,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 68.58) (xy 203.2 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fb663a8-940c-4d95-b662-8881a6db7663")
-	)
-	(wire
-		(pts
-			(xy 179.07 71.12) (xy 179.07 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "527df649-c6e4-4f04-938d-2ebcd6a36ae5")
-	)
-	(wire
-		(pts
 			(xy 185.42 142.24) (xy 185.42 143.51)
 		)
 		(stroke
@@ -3822,7 +3786,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 60.96) (xy 210.82 63.5)
+			(xy 210.82 63.5) (xy 210.82 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3932,16 +3896,6 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 102.87) (xy 186.69 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91cde262-5778-44b5-a497-66956ba47d1a")
-	)
-	(wire
-		(pts
 			(xy 104.14 95.25) (xy 106.68 95.25)
 		)
 		(stroke
@@ -4032,7 +3986,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 71.12) (xy 179.07 71.12)
+			(xy 170.18 71.12) (xy 203.2 71.12)
 		)
 		(stroke
 			(width 0)
@@ -4059,16 +4013,6 @@
 			(type default)
 		)
 		(uuid "b1fb74e4-5ccd-4999-9ba8-b6d057350dc5")
-	)
-	(wire
-		(pts
-			(xy 179.07 68.58) (xy 179.07 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b70d58b0-ee5d-4af4-9752-96c3126b2918")
 	)
 	(wire
 		(pts
@@ -4120,16 +4064,6 @@
 		)
 		(uuid "c02a1dd0-f5b9-4148-809d-810161168dfb")
 	)
-	(wire
-		(pts
-			(xy 186.69 90.17) (xy 186.69 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6a8d9ae-6b8c-4419-aa71-4207a1f94dfa")
-	)
 	(polyline
 		(pts
 			(xy 161.29 21.59) (xy 161.29 118.11)
@@ -4152,7 +4086,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 86.36) (xy 212.09 86.36)
+			(xy 210.82 88.9) (xy 212.09 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4250,16 +4184,6 @@
 		)
 		(uuid "e4596342-fb6c-47c6-aea4-7f1daf25e27f")
 	)
-	(wire
-		(pts
-			(xy 186.69 81.28) (xy 186.69 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5b949f6-8829-44c1-a389-0c25e8550d27")
-	)
 	(polyline
 		(pts
 			(xy 161.29 21.59) (xy 161.29 119.38)
@@ -4302,7 +4226,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 73.66) (xy 210.82 86.36)
+			(xy 210.82 76.2) (xy 210.82 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4463,30 +4387,6 @@
 		(uuid "3cefda55-68d6-45d1-8dba-6d9d0a0ff344")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 119.7043 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "12V_LV"
-		(shape input)
-		(at 186.69 110.49 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "74c5860b-301a-40fe-96b6-0605bf2959c3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.2952 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4716,7 +4616,7 @@
 	)
 	(global_label "12V_LV"
 		(shape input)
-		(at 212.09 86.36 0)
+		(at 212.09 88.9 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4726,7 +4626,7 @@
 		)
 		(uuid "d482f82d-3b26-4280-826f-42bd5a40ed46")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 222.6952 86.36 0)
+			(at 222.6952 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4819,17 +4719,6 @@
 		)
 		(uuid "96698ee8-daf1-4356-98b1-3c1adbe11fea")
 	)
-	(hierarchical_label "Indicator LED"
-		(shape input)
-		(at 189.23 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c7350cc5-fff0-48cf-b472-96455e98c66c")
-	)
 	(hierarchical_label "GLV-GND"
 		(shape input)
 		(at 116.84 180.34 0)
@@ -4843,7 +4732,7 @@
 	)
 	(hierarchical_label "RTM Indicator"
 		(shape input)
-		(at 217.17 48.26 0)
+		(at 217.17 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5359,7 +5248,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 210.82 57.15 0)
+		(at 210.82 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5370,17 +5259,6 @@
 		(fields_autoplaced yes)
 		(uuid "5cfb17a4-b1fa-47c9-afd9-b5dfd772924e")
 		(property "Reference" "R14"
-			(at 213.36 55.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
 			(at 213.36 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5391,8 +5269,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "1k"
+			(at 213.36 60.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 211.836 57.404 90)
+			(at 211.836 59.944 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5403,7 +5292,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 57.15 0)
+			(at 210.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5414,7 +5303,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 210.82 57.15 0)
+			(at 210.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5425,7 +5314,7 @@
 			)
 		)
 		(property "Note" "Change to 24k, 0.125W, 0805"
-			(at 210.82 57.15 0)
+			(at 210.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5650,124 +5539,6 @@
 			(project "PCC"
 				(path "/c58cde33-e458-47ec-aeb0-d84059b6c676/2a612ca3-33b9-44d1-8219-5e44da8d09b3"
 					(reference "R65")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "PMOS_2")
-		(lib_id "Simulation_SPICE:PMOS")
-		(at 184.15 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "66d058c6-b8db-4939-8ae3-c1a2dfdbf94d")
-		(property "Reference" "Q6"
-			(at 188.976 96.012 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PMOS IRF9540"
-			(at 180.848 104.648 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 189.23 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/91078/91078.pdf"
-			(at 184.15 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "P-MOSFET transistor, drain/source/gate"
-			(at 184.15 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "PMOS"
-			(at 184.15 114.935 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 184.15 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "2=D 1=G 3=S"
-			(at 184.15 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "0a9493a7-4c28-4440-ae07-303c5a1c4805")
-		)
-		(pin "2"
-			(uuid "77ee0944-4a13-4e8a-a327-97776772a966")
-		)
-		(pin "1"
-			(uuid "087c0d7a-9f00-4d1b-8c87-bdec5b2a16d2")
-		)
-		(instances
-			(project "PCC"
-				(path "/c58cde33-e458-47ec-aeb0-d84059b6c676/2a612ca3-33b9-44d1-8219-5e44da8d09b3"
-					(reference "Q6")
 					(unit 1)
 				)
 			)
@@ -6155,7 +5926,7 @@
 	(symbol
 		(lib_name "PMOS_2")
 		(lib_id "Simulation_SPICE:PMOS")
-		(at 208.28 68.58 0)
+		(at 208.28 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6165,7 +5936,7 @@
 		(dnp no)
 		(uuid "86b08769-f6e1-4655-8e3a-e44fd52a58f2")
 		(property "Reference" "Q7"
-			(at 213.106 66.802 0)
+			(at 213.106 69.342 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6176,7 +5947,7 @@
 			)
 		)
 		(property "Value" "PMOS IRF9540"
-			(at 204.978 75.438 0)
+			(at 204.978 77.978 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6187,7 +5958,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 213.36 66.04 0)
+			(at 213.36 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6198,7 +5969,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/91078/91078.pdf"
-			(at 208.28 81.28 0)
+			(at 208.28 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6209,7 +5980,7 @@
 			)
 		)
 		(property "Description" "P-MOSFET transistor, drain/source/gate"
-			(at 208.28 68.58 0)
+			(at 208.28 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6220,7 +5991,7 @@
 			)
 		)
 		(property "Sim.Device" "PMOS"
-			(at 208.28 85.725 0)
+			(at 208.28 88.265 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6231,7 +6002,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 208.28 87.63 0)
+			(at 208.28 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6242,7 +6013,18 @@
 			)
 		)
 		(property "Sim.Pins" "2=D 1=G 3=S"
-			(at 208.28 83.82 0)
+			(at 208.28 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IRF9540NPBF"
+			(at 208.28 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6649,6 +6431,17 @@
 			)
 		)
 		(property "Note" "Change to 24k, 0.125W, 0805"
+			(at 170.18 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0720KL"
 			(at 170.18 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7276,99 +7069,6 @@
 			(project "PCC"
 				(path "/c58cde33-e458-47ec-aeb0-d84059b6c676/2a612ca3-33b9-44d1-8219-5e44da8d09b3"
 					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 186.69 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c657bf52-d873-4130-8b27-65d3c9adaa68")
-		(property "Reference" "R13"
-			(at 189.23 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 189.23 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 187.706 86.614 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 186.69 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 186.69 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "Change to 24k, 0.125W, 0805"
-			(at 186.69 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6a952cfa-af75-427f-8c09-3154e9285acc")
-		)
-		(pin "2"
-			(uuid "3b6b7b94-eee4-4686-87e3-d03bff36f6c5")
-		)
-		(instances
-			(project "PCC"
-				(path "/c58cde33-e458-47ec-aeb0-d84059b6c676/2a612ca3-33b9-44d1-8219-5e44da8d09b3"
-					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -8014,6 +7714,17 @@
 			)
 		)
 		(property "Note" "Change to 24k, 0.125W, 0805"
+			(at 179.07 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0720KL"
 			(at 179.07 49.53 0)
 			(hide yes)
 			(show_name no)
