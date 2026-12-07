@@ -1395,6 +1395,160 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Small_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0.762 0.508 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "R_Small_US"
+				(at 0.762 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "r resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_US_1_1"
+				(polyline
+					(pts
+						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_US"
 			(pin_numbers
 				(hide yes)
@@ -6799,6 +6953,678 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "R81C335_1"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "K1"
+				(at -0.508 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R81C235"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Anteater - Relay:R81C335"
+				(at -10.668 -19.304 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://downloads.rinconpower.com/r81c-series-datasheet.pdf"
+				(at -3.556 -22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current_A" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power_W" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage_V" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage_VDC" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SearchPath" "Anteater Parts/components/Relay/R81C235"
+				(at -2.54 8.128 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "R81C235"
+				(at 2.032 -16.764 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Rincon"
+				(at 2.032 -12.954 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PartID" "R81C335"
+				(at 2.286 -14.732 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
+				(at -8.89 -19.812 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Anteater{space}-{space}Relay:R81C335"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R81C335_1_0_1"
+				(rectangle
+					(start -6.35 3.81)
+					(end 6.35 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R81C335_1_1_1"
+				(circle
+					(center -2.54 -1.27)
+					(radius 0.25)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 0.25)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -8.89 -1.27 0)
+					(length 2.54)
+					(name "NO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 1.27 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "COM"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 6.35 270)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 6.35 270)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R81C335_2"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "K1"
+				(at -0.508 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R81C235"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Anteater - Relay:R81C335"
+				(at -10.668 -19.304 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://downloads.rinconpower.com/r81c-series-datasheet.pdf"
+				(at -3.556 -22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current_A" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power_W" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage_V" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage_VDC" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SearchPath" "Anteater Parts/components/Relay/R81C235"
+				(at -2.54 8.128 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "R81C235"
+				(at 2.032 -16.764 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Rincon"
+				(at 2.032 -12.954 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PartID" "R81C335"
+				(at 2.286 -14.732 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
+				(at -8.89 -19.812 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Anteater{space}-{space}Relay:R81C335"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R81C335_2_0_1"
+				(rectangle
+					(start -6.35 3.81)
+					(end 6.35 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R81C335_2_1_1"
+				(circle
+					(center -2.54 -1.27)
+					(radius 0.25)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 0.25)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -8.89 -1.27 0)
+					(length 2.54)
+					(name "NO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 1.27 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "COM"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 6.35 270)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 6.35 270)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_DPST_x2"
 			(pin_names
 				(offset 0)
@@ -7338,19 +8164,6 @@
 		(uuid "1bbfa3ad-bb91-4f06-83b8-1698f6c8f237")
 	)
 	(rectangle
-		(start 61.214 95.758)
-		(end 194.818 128.27)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type color)
-			(color 187 255 185 1)
-		)
-		(uuid "2ba7a060-8fd2-42d7-a4a1-b11b898570f1")
-	)
-	(rectangle
 		(start 21.336 21.336)
 		(end 245.491 139.319)
 		(stroke
@@ -7374,6 +8187,19 @@
 			(type none)
 		)
 		(uuid "3d37d730-7091-42e8-836c-09d4e64fc48d")
+	)
+	(rectangle
+		(start 31.75 161.29)
+		(end 165.354 193.802)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 187 255 185 1)
+		)
+		(uuid "40846795-1f8c-4ea2-bd14-c4ec8424dd8e")
 	)
 	(rectangle
 		(start 149.352 62.611)
@@ -7610,7 +8436,7 @@
 		)
 		(uuid "1017aed9-9c22-4e1c-bac2-982251f21604")
 	)
-	(text "20 cells in series\n"
+	(text "26 cells in series\n"
 		(exclude_from_sim no)
 		(at 183.896 32.893 0)
 		(effects
@@ -7620,9 +8446,9 @@
 		)
 		(uuid "11fb83b9-b892-4501-a543-80bb7a3727dd")
 	)
-	(text "RH3-12v Precharge/Discharge\nSPDT\nDischarge is NC\nPrecharge is NO"
+	(text "R81C235 Precharge/Discharge\nSPDT\nDischarge is NC\nPrecharge is NO"
 		(exclude_from_sim no)
-		(at 91.44 107.188 0)
+		(at 66.04 122.682 0)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -7661,16 +8487,6 @@
 			)
 		)
 		(uuid "17f49227-1ff8-4c23-a7e3-e4f4142c6dd1")
-	)
-	(text "Connector 1:\n0462070206"
-		(exclude_from_sim no)
-		(at 131.064 93.472 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "2031ecee-3f88-451a-9e52-307f2917f795")
 	)
 	(text "output connector 2:\n0039288120"
 		(exclude_from_sim no)
@@ -7991,7 +8807,7 @@
 	)
 	(text "19mm PCB trace"
 		(exclude_from_sim no)
-		(at 102.616 112.522 0)
+		(at 102.87 115.57 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -8001,7 +8817,7 @@
 	)
 	(text "Connector 1:\n0462070206"
 		(exclude_from_sim no)
-		(at 115.57 93.726 0)
+		(at 138.684 91.694 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8153,7 +8969,7 @@
 		)
 		(uuid "a9542e0d-ad10-487b-b7b0-d7dc9f168320")
 	)
-	(text "20 cells in series\n"
+	(text "26 cells in series\n"
 		(exclude_from_sim no)
 		(at 83.566 32.893 0)
 		(effects
@@ -8246,7 +9062,7 @@
 	)
 	(text "16mm pcb trace"
 		(exclude_from_sim no)
-		(at 67.818 114.3 0)
+		(at 25.908 145.542 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -8256,7 +9072,7 @@
 	)
 	(text "242266 lugs"
 		(exclude_from_sim no)
-		(at 53.34 113.284 90)
+		(at 53.086 106.426 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8371,7 +9187,7 @@
 	)
 	(text "Connector 1:\n0462070206"
 		(exclude_from_sim no)
-		(at 91.948 92.964 0)
+		(at 91.948 90.932 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8421,7 +9237,7 @@
 	)
 	(text "B- used for \nsense circuitry"
 		(exclude_from_sim no)
-		(at 79.502 98.044 0)
+		(at 75.692 96.012 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -8472,7 +9288,7 @@
 	)
 	(text "2 series 2.7k\nRTO020F27000JTE3\n"
 		(exclude_from_sim no)
-		(at 92.964 118.11 0)
+		(at 51.054 149.352 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -8588,6 +9404,12 @@
 		(uuid "8fefd4a3-1f0c-4938-87a6-47e88b4b6b12")
 	)
 	(junction
+		(at 52.07 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1b279f1-2660-46bb-bed2-c3aba98066e0")
+	)
+	(junction
 		(at 215.646 48.133)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8598,6 +9420,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0929e2a-4575-4ee8-b8b4-08cb12371bb5")
+	)
+	(junction
+		(at 110.49 123.698)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdd89d8e-c3c6-4ee8-9bfa-336a1191349d")
 	)
 	(junction
 		(at 89.916 35.433)
@@ -8640,6 +9468,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e377cf6b-e618-4ba1-8dff-6a08f683b84f")
+	)
+	(junction
+		(at 138.176 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efbfe091-dafd-48c6-83a5-8b40c606120d")
 	)
 	(junction
 		(at 190.246 55.753)
@@ -8821,7 +9655,7 @@
 	)
 	(wire
 		(pts
-			(xy 51.181 107.823) (xy 50.292 107.823)
+			(xy 52.07 107.95) (xy 49.53 107.95)
 		)
 		(stroke
 			(width 0)
@@ -8913,7 +9747,7 @@
 	)
 	(wire
 		(pts
-			(xy 51.181 131.445) (xy 81.788 131.445)
+			(xy 52.07 131.572) (xy 81.788 131.572)
 		)
 		(stroke
 			(width 0)
@@ -9003,6 +9837,17 @@
 			(type dot)
 		)
 		(uuid "32ee18da-ba03-4c8e-bcc9-14e0aaa3b9d1")
+	)
+	(wire
+		(pts
+			(xy 52.07 116.84) (xy 93.98 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "3475b5f4-c78e-4a64-a428-1820954a96dd")
 	)
 	(wire
 		(pts
@@ -9200,7 +10045,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.566 90.424) (xy 226.314 90.424)
+			(xy 210.82 90.17) (xy 226.568 90.17)
 		)
 		(stroke
 			(width 0)
@@ -9220,7 +10065,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.878 90.424) (xy 85.344 90.424)
+			(xy 39.878 89.408) (xy 82.55 89.408)
 		)
 		(stroke
 			(width 0)
@@ -9323,6 +10168,17 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 90.17) (xy 203.2 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "7fc5e920-ab48-42d1-8664-671d9f579cc8")
+	)
+	(wire
+		(pts
 			(xy 83.566 85.471) (xy 124.46 85.471)
 		)
 		(stroke
@@ -9372,17 +10228,6 @@
 			(type default)
 		)
 		(uuid "8c6b5ae8-40e4-4b5f-8f66-1697c2566f3b")
-	)
-	(wire
-		(pts
-			(xy 106.172 90.424) (xy 202.946 90.424)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 255 1)
-		)
-		(uuid "8d6d270b-340a-4681-8909-f86c1532f8d7")
 	)
 	(wire
 		(pts
@@ -9497,7 +10342,18 @@
 	)
 	(wire
 		(pts
-			(xy 81.788 131.445) (xy 81.788 137.414)
+			(xy 110.49 123.698) (xy 110.49 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "a2b180aa-7c87-449d-9fad-7bbad04771c7")
+	)
+	(wire
+		(pts
+			(xy 81.788 131.572) (xy 81.788 137.414)
 		)
 		(stroke
 			(width 0)
@@ -9505,6 +10361,17 @@
 			(color 255 155 0 1)
 		)
 		(uuid "a5391b00-9bd1-4d62-9e88-ff62712ccd12")
+	)
+	(wire
+		(pts
+			(xy 106.68 97.79) (xy 106.68 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "a646ea59-eef0-4670-b39e-1aa0d11bf7f9")
 	)
 	(wire
 		(pts
@@ -9538,7 +10405,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.172 90.424) (xy 106.172 98.044)
+			(xy 106.68 90.17) (xy 106.68 97.79)
 		)
 		(stroke
 			(width 0)
@@ -9556,6 +10423,17 @@
 			(type default)
 		)
 		(uuid "addf69c6-048b-4c1c-b58c-5d0a1439f285")
+	)
+	(wire
+		(pts
+			(xy 49.53 107.823) (xy 50.292 107.823)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "af732b06-37ae-435e-af4b-52dc60d66e2f")
 	)
 	(wire
 		(pts
@@ -9579,7 +10457,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 120.904) (xy 110.49 134.62)
+			(xy 110.49 120.904) (xy 110.49 123.698)
 		)
 		(stroke
 			(width 0)
@@ -9672,7 +10550,7 @@
 	)
 	(wire
 		(pts
-			(xy 51.181 107.823) (xy 51.181 131.445)
+			(xy 52.07 107.95) (xy 52.07 116.84)
 		)
 		(stroke
 			(width 0)
@@ -9690,6 +10568,17 @@
 			(type default)
 		)
 		(uuid "c9948d52-24c2-4a80-8046-8a5e6d8626c8")
+	)
+	(wire
+		(pts
+			(xy 96.52 116.84) (xy 106.68 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "c9f97cbe-9124-4e2b-86b1-53ccc6537f1d")
 	)
 	(wire
 		(pts
@@ -9734,13 +10623,24 @@
 	)
 	(wire
 		(pts
-			(xy 226.314 90.424) (xy 226.314 100.33)
+			(xy 226.568 90.17) (xy 226.568 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cec8a708-c62f-4892-86fa-c42a57d13e64")
+	)
+	(wire
+		(pts
+			(xy 95.25 93.98) (xy 138.176 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "cfa310c1-c46f-4850-a342-9e9a25a22cd4")
 	)
 	(wire
 		(pts
@@ -9796,6 +10696,28 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 107.95) (xy 49.53 107.823)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "d7e0c7d5-18a2-4768-a17a-7d71ced87221")
+	)
+	(wire
+		(pts
+			(xy 111.76 123.19) (xy 110.49 123.698)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "dcf04cc1-12d5-4e97-b01d-72526f1dae32")
+	)
+	(wire
+		(pts
 			(xy 90.678 124.206) (xy 90.678 129.794)
 		)
 		(stroke
@@ -9817,7 +10739,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.344 90.424) (xy 85.344 98.806)
+			(xy 82.55 89.408) (xy 82.55 97.79)
 		)
 		(stroke
 			(width 0)
@@ -9920,7 +10842,18 @@
 	)
 	(wire
 		(pts
-			(xy 39.878 90.424) (xy 39.878 97.536)
+			(xy 52.07 116.84) (xy 52.07 131.572)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 155 0 1)
+		)
+		(uuid "f6be7954-1f08-4806-97ba-314e85bb806c")
+	)
+	(wire
+		(pts
+			(xy 39.878 89.408) (xy 39.878 97.536)
 		)
 		(stroke
 			(width 0)
@@ -10093,7 +11026,7 @@
 		(uuid "477f0361-a35d-4dee-94d6-2f44fa80f217")
 	)
 	(label "B-"
-		(at 85.344 98.806 0)
+		(at 82.55 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10103,7 +11036,7 @@
 		(uuid "5cfaed0d-6d3e-4107-8548-dbae82510e69")
 	)
 	(label "TS- unfused"
-		(at 73.66 117.348 180)
+		(at 31.75 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10143,7 +11076,7 @@
 		(uuid "732bd00d-21f1-4d26-9be5-9b53e26efbcb")
 	)
 	(label "B+"
-		(at 106.172 98.044 0)
+		(at 106.68 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10153,7 +11086,7 @@
 		(uuid "78ffa4d2-367d-4a79-acf8-a13e45e35481")
 	)
 	(label "TS- unfused"
-		(at 110.49 123.698 0)
+		(at 111.76 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10173,7 +11106,7 @@
 		(uuid "ac279cca-0a85-4784-ac1c-da9681325663")
 	)
 	(label "B+"
-		(at 73.66 112.268 180)
+		(at 31.75 143.51 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10203,7 +11136,7 @@
 		(uuid "e3e98f23-b3b2-47eb-94d0-13c8b56397fe")
 	)
 	(label "TS+ unfused"
-		(at 96.52 114.808 0)
+		(at 54.61 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10320,6 +11253,219 @@
 			(project "TS accu internal MZ 2026"
 				(path "/03f64918-958e-4caf-8fe7-9d692de7236c"
 					(reference "F32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "R81C335_2")
+		(lib_id "Anteater Parts:R81C335")
+		(at 95.25 107.95 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "047204a0-a106-40c0-b543-9ae5a06b7321")
+		(property "Reference" "K2"
+			(at 100.33 107.9499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "R81C235"
+			(at 88.9 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Anteater - Relay:R81C335"
+			(at 114.554 118.618 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://downloads.rinconpower.com/r81c-series-datasheet.pdf"
+			(at 117.602 111.506 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 95.25 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current_A" ""
+			(at 95.25 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 95.25 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_W" ""
+			(at 95.25 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 95.25 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_V" ""
+			(at 95.25 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_VDC" ""
+			(at 95.25 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SearchPath" "Anteater Parts/components/Relay/R81C235"
+			(at 87.122 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "R81C235"
+			(at 112.014 105.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Rincon"
+			(at 108.204 105.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartID" "R81C335"
+			(at 109.982 105.664 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
+			(at 115.062 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a7019ef-c15f-47fe-9f9e-7c62cd703398")
+		)
+		(pin "2"
+			(uuid "9d567537-25bc-422b-bb29-f5029a88e2ca")
+		)
+		(pin "3"
+			(uuid "1e4d8735-2f16-4b2e-8f46-821650bfb2a1")
+		)
+		(pin "5"
+			(uuid "0bb29529-aaa2-48cd-b57e-69c9f59a814d")
+		)
+		(pin "4"
+			(uuid "7f9b21ed-c0f9-4db2-b4c2-e1dd28b2b760")
+		)
+		(instances
+			(project "TS accu internal MZ 2026"
+				(path "/03f64918-958e-4caf-8fe7-9d692de7236c"
+					(reference "K2")
 					(unit 1)
 				)
 			)
@@ -11147,6 +12293,90 @@
 			(project "TS accu internal MZ 2026"
 				(path "/03f64918-958e-4caf-8fe7-9d692de7236c"
 					(reference "F31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 95.25 96.52 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3dfd39cd-511b-4d51-9c7e-7d95c36319ed")
+		(property "Reference" "Pre-Resist4"
+			(at 92.456 94.996 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "## Ohm"
+			(at 92.456 97.536 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 95.25 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f24836a-8536-4e85-84b0-745899938d94")
+		)
+		(pin "2"
+			(uuid "a8a80e84-321d-4b25-971b-914a2ec5e688")
+		)
+		(instances
+			(project "TS accu internal MZ 2026"
+				(path "/03f64918-958e-4caf-8fe7-9d692de7236c"
+					(reference "Pre-Resist4")
 					(unit 1)
 				)
 			)
@@ -11986,7 +13216,7 @@
 	)
 	(symbol
 		(lib_id "Analog_Switch:ADG734")
-		(at 81.28 114.808 180)
+		(at 39.37 146.05 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11996,7 +13226,7 @@
 		(dnp no)
 		(uuid "748793f6-6169-483d-b20c-3558dcca42a3")
 		(property "Reference" "U1"
-			(at 81.28 104.902 0)
+			(at 39.37 136.144 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12006,8 +13236,8 @@
 				)
 			)
 		)
-		(property "Value" "RH3"
-			(at 81.026 108.966 0)
+		(property "Value" "R81C235"
+			(at 39.116 140.208 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12017,7 +13247,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 78.105 103.378 0)
+			(at 36.195 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12029,7 +13259,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ADG733_734.pdf"
-			(at 78.105 100.838 0)
+			(at 36.195 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12041,7 +13271,7 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
-			(at 81.28 114.808 0)
+			(at 39.37 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12192,7 +13422,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 92.71 114.808 270)
+		(at 50.8 146.05 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -12203,7 +13433,7 @@
 		(dnp no)
 		(uuid "7dc29a53-84bd-49de-ad95-8a5ffc988a6e")
 		(property "Reference" "Pre-Resist1"
-			(at 94.234 112.014 0)
+			(at 52.324 143.256 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12215,7 +13445,7 @@
 			)
 		)
 		(property "Value" "## Ohm"
-			(at 91.694 112.014 0)
+			(at 49.784 143.256 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12227,7 +13457,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.456 113.792 90)
+			(at 50.546 145.034 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12238,7 +13468,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 114.808 0)
+			(at 50.8 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12249,7 +13479,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 92.71 114.808 0)
+			(at 50.8 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13270,6 +14500,218 @@
 			(project "TS accu internal MZ 2026"
 				(path "/03f64918-958e-4caf-8fe7-9d692de7236c"
 					(reference "F30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "R81C335_1")
+		(lib_id "Anteater Parts:R81C335")
+		(at 35.56 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a1b539d2-95e9-4aeb-8630-ab17ce20fdeb")
+		(property "Reference" "K1"
+			(at 35.052 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R81C235"
+			(at 35.56 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Anteater - Relay:R81C335"
+			(at 24.892 141.224 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://downloads.rinconpower.com/r81c-series-datasheet.pdf"
+			(at 32.004 144.272 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current_A" ""
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_W" ""
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" ""
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_V" ""
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage_VDC" ""
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SearchPath" "Anteater Parts/components/Relay/R81C235"
+			(at 33.02 113.792 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "R81C235"
+			(at 37.592 138.684 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Rincon"
+			(at 37.592 134.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartID" "R81C335"
+			(at 37.846 136.652 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
+			(at 26.67 141.732 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5490500d-9938-4f7b-86a3-c070053235ce")
+		)
+		(pin "1"
+			(uuid "73b73182-e757-4fc8-86f0-4a8d91ac15ee")
+		)
+		(pin "3"
+			(uuid "ba5252dd-f8d5-47f9-9d8b-ba87bcb81815")
+		)
+		(pin "4"
+			(uuid "451c223e-c9df-4f2d-9e32-01256b563d0d")
+		)
+		(pin "5"
+			(uuid "ffdfcf0c-4cbd-48b3-b8b1-1dbb34633790")
+		)
+		(instances
+			(project "TS accu internal MZ 2026"
+				(path "/03f64918-958e-4caf-8fe7-9d692de7236c"
+					(reference "K1")
 					(unit 1)
 				)
 			)
@@ -14530,7 +15972,7 @@
 	(symbol
 		(lib_name "Fuse_5")
 		(lib_id "fuse:Fuse")
-		(at 206.756 94.234 0)
+		(at 207.01 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14541,7 +15983,7 @@
 		(fields_autoplaced yes)
 		(uuid "fca8abff-a835-4aa5-ab67-7282f362ca3d")
 		(property "Reference" "F18"
-			(at 207.3911 92.964 90)
+			(at 207.6451 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14553,7 +15995,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 206.756 92.964 0)
+			(at 207.01 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14563,7 +16005,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 206.756 94.234 0)
+			(at 207.01 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14574,7 +16016,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 206.756 94.234 0)
+			(at 207.01 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14585,7 +16027,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 206.756 94.234 0)
+			(at 207.01 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

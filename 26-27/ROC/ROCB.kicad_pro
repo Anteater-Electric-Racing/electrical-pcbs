@@ -416,11 +416,30 @@
     "reuse_designators": true,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
-    "top_level_sheets": [],
-    "used_designators": "",
+    "top_level_sheets": [
+      {
+        "filename": "ROCB.kicad_sch",
+        "name": "Root",
+        "uuid": "19cb6025-5afe-4cbe-82f8-7b7ab9da466c"
+      }
+    ],
+    "used_designators": "R50,TP6,#PWR89",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "19cb6025-5afe-4cbe-82f8-7b7ab9da466c",
+      "Root"
+    ],
+    [
+      "82463a24-1cbe-48d9-b1a9-86a7a119fb6d",
+      "LED"
+    ],
+    [
+      "1aefbb2c-500e-477f-a207-e2390cd85fb7",
+      "LATCH"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
