@@ -6053,6 +6053,16 @@
 		)
 		(uuid "3fca5c40-7fd0-4678-86cd-26c171c71f4c")
 	)
+	(text "AUDIO OFF-BOARD WIRING NOTES:\n- Amp: Dayton Audio KAB-250v4 (2x50W Class D) screwed onto the PCB.\n- Signal Input: Monotone / mono audio fed to amp line-in (LIN) with shared\n  signal GND reference (RIN left unconnected/terminated).\n- Speaker Outputs (BTL): Both the Dayton Audio PC83-4 (3\" driver) and\n  DAEX32EP-4 (exciter) take standard +/- speaker level signals and are\n  interchangeable. Monotone output is wired to L+ and L- for the driver;\n  R+ and R- can be wired out to an optional exciter lead/connector to attach\n  if used, or swapped/terminated at the end as needed.\n- Safety / Handling: Do NOT tie L-, R-, L+, or R+ to GND or each other\n  (Class D BTL outputs). Insulate any unused/disconnected leads with heat\n  shrink so vibration cannot cause shorts. Keep speaker/exciter leads\n  twisted and clear of sensor and high-voltage harnesses."
+		(exclude_from_sim no)
+		(at 120.396 26.416 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bdad2b55-1e2b-4e52-a00a-f0231e867c20")
+	)
 	(junction
 		(at 88.9 82.55)
 		(diameter 0)
