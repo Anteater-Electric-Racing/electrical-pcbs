@@ -4216,6 +4216,158 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -6088,6 +6240,18 @@
 		(uuid "233099f2-6c7e-44d8-b39a-321dc0695c64")
 	)
 	(junction
+		(at 116.84 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "237b5ac3-f32a-4553-aeda-0ab961ebcf5d")
+	)
+	(junction
+		(at 88.9 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26bfd907-2509-4d49-bf62-3e15f6ac8227")
+	)
+	(junction
 		(at 125.73 397.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6130,6 +6294,12 @@
 		(uuid "4b493147-a883-41b9-b145-a9ffde2e9180")
 	)
 	(junction
+		(at 36.83 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5932edc8-380b-45ef-89fd-cffad8c1c873")
+	)
+	(junction
 		(at 39.37 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6140,12 +6310,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70bc5464-bef6-4284-b0c9-eab08fa7b842")
-	)
-	(junction
-		(at 96.52 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7891c07e-cc82-4d28-9721-8124a84ae6d8")
 	)
 	(junction
 		(at 36.83 36.83)
@@ -6166,6 +6330,18 @@
 		(uuid "808920ab-921f-480a-b454-f59b4b9bf0e6")
 	)
 	(junction
+		(at 111.76 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80c3f1b2-3f21-454b-b3ad-2f027c409999")
+	)
+	(junction
+		(at 38.1 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8421cdd7-74e4-4a7c-a0af-6dda9a1d655b")
+	)
+	(junction
 		(at 77.47 411.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6178,10 +6354,22 @@
 		(uuid "97ee92bf-5b0b-4cd0-88b5-2b85e51af2f1")
 	)
 	(junction
+		(at 104.14 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ac503fa-bc39-44d0-b5c6-324b3d1cc498")
+	)
+	(junction
 		(at 77.47 397.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a54a12cc-6085-48c2-bf28-8f4faf1b6092")
+	)
+	(junction
+		(at 111.76 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6df0ebb-3df9-41b8-a774-d6d33decc10b")
 	)
 	(junction
 		(at 119.38 365.76)
@@ -6202,7 +6390,7 @@
 		(uuid "bf5c15df-c8f9-4b67-8047-19a46d798bd8")
 	)
 	(junction
-		(at 95.25 149.86)
+		(at 104.14 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c9dad6f4-0231-44dc-8f5e-dfeec87e9c8f")
@@ -6232,23 +6420,23 @@
 		(uuid "ffdf9b4a-7198-4c01-b42b-cecce61c2a0b")
 	)
 	(no_connect
-		(at 30.48 134.62)
+		(at 39.37 134.62)
 		(uuid "2e75d4ca-2cc2-4bc3-92f0-bcc714fbaba8")
 	)
 	(no_connect
-		(at 30.48 149.86)
+		(at 39.37 149.86)
 		(uuid "647b45fe-eb87-4f9c-8d42-63aeb8c777b9")
 	)
 	(no_connect
-		(at 30.48 144.78)
+		(at 39.37 144.78)
 		(uuid "e1216e79-87a3-4799-9a13-f2648acb8812")
 	)
 	(no_connect
-		(at 30.48 139.7)
+		(at 39.37 139.7)
 		(uuid "e612fcab-8776-4cd8-b1ec-1971f3c6c2e0")
 	)
 	(no_connect
-		(at 30.48 147.32)
+		(at 39.37 147.32)
 		(uuid "e72e5098-51bc-495a-9fb2-d8048e9843de")
 	)
 	(no_connect
@@ -6351,6 +6539,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 127) (xy 38.1 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10a1f866-5841-4987-8cda-6d527d65b8cc")
+	)
+	(wire
+		(pts
 			(xy 279.4 90.17) (xy 300.99 90.17)
 		)
 		(stroke
@@ -6401,6 +6599,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 124.46) (xy 29.21 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f5690e0-5917-48d3-af0d-843af597755f")
+	)
+	(wire
+		(pts
 			(xy 76.2 165.1) (xy 62.23 165.1)
 		)
 		(stroke
@@ -6418,6 +6626,26 @@
 			(type default)
 		)
 		(uuid "25c00677-4439-42ce-8204-ec39ad505a18")
+	)
+	(wire
+		(pts
+			(xy 116.84 153.67) (xy 111.76 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26f23c91-ba8f-4b3c-97f9-6271e4b03954")
+	)
+	(wire
+		(pts
+			(xy 116.84 124.46) (xy 116.84 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "275b71d6-0f0d-420a-aa1b-6e8e4342c29b")
 	)
 	(wire
 		(pts
@@ -6461,6 +6689,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 133.35) (xy 33.02 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bcb5791-1de3-42b7-81d0-5afeddaac55f")
+	)
+	(wire
+		(pts
 			(xy 26.67 72.39) (xy 40.64 72.39)
 		)
 		(stroke
@@ -6501,6 +6739,26 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 140.97) (xy 33.02 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47d2e135-d331-43fb-9091-9462c0387f3a")
+	)
+	(wire
+		(pts
+			(xy 38.1 124.46) (xy 39.37 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a080b51-d5f5-448e-9be0-9d34bafa0ddd")
+	)
+	(wire
+		(pts
 			(xy 90.17 82.55) (xy 90.17 87.63)
 		)
 		(stroke
@@ -6531,13 +6789,23 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 129.54) (xy 91.44 129.54)
+			(xy 111.76 129.54) (xy 100.33 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "574ac7c3-473c-4078-8fdb-ee02b22224f8")
+	)
+	(wire
+		(pts
+			(xy 88.9 153.67) (xy 88.9 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57ff81e9-dab6-4738-9cf1-02c5634621dd")
 	)
 	(wire
 		(pts
@@ -6581,7 +6849,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 147.32) (xy 95.25 149.86)
+			(xy 104.14 147.32) (xy 104.14 149.86)
 		)
 		(stroke
 			(width 0)
@@ -6711,7 +6979,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 142.24) (xy 102.87 142.24)
+			(xy 100.33 142.24) (xy 111.76 142.24)
 		)
 		(stroke
 			(width 0)
@@ -6721,13 +6989,33 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 149.86) (xy 102.87 149.86)
+			(xy 104.14 153.67) (xy 111.76 153.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "71c6d771-1741-4195-b214-24a9dd164ab2")
+	)
+	(wire
+		(pts
+			(xy 33.02 153.67) (xy 36.83 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "731b23bb-0ff9-4f9e-9d4f-419f5009b2e2")
+	)
+	(wire
+		(pts
+			(xy 38.1 127) (xy 38.1 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73aad21c-ab82-428c-a082-2487e51c1131")
 	)
 	(wire
 		(pts
@@ -6741,6 +7029,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 124.46) (xy 124.46 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76642f63-fb8a-4e85-8c9c-da861486b215")
+	)
+	(wire
+		(pts
 			(xy 54.61 165.1) (xy 54.61 170.18)
 		)
 		(stroke
@@ -6748,6 +7046,16 @@
 			(type default)
 		)
 		(uuid "76d76cac-280f-4b21-a3c8-f9dffd128069")
+	)
+	(wire
+		(pts
+			(xy 50.8 180.34) (xy 54.61 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77c0f944-5dea-4266-b481-44ea5007a782")
 	)
 	(wire
 		(pts
@@ -6768,6 +7076,16 @@
 			(type default)
 		)
 		(uuid "790cc9ef-1060-4eaf-adcd-09fa1440d8a7")
+	)
+	(wire
+		(pts
+			(xy 36.83 129.54) (xy 36.83 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7936953a-75ff-4a82-ad73-04a56919cbc4")
 	)
 	(wire
 		(pts
@@ -6821,6 +7139,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 124.46) (xy 38.1 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cc4086c-9ab1-42fd-a2ec-5028ba3aafdb")
+	)
+	(wire
+		(pts
 			(xy 90.17 82.55) (xy 88.9 82.55)
 		)
 		(stroke
@@ -6851,7 +7179,17 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 124.46) (xy 96.52 129.54)
+			(xy 111.76 124.46) (xy 116.84 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90b187ea-4426-4c70-877f-83a21ecc1106")
+	)
+	(wire
+		(pts
+			(xy 111.76 124.46) (xy 111.76 129.54)
 		)
 		(stroke
 			(width 0)
@@ -6871,16 +7209,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 124.46) (xy 115.57 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98fa254d-fa61-4ea9-84a9-c415c47ae238")
-	)
-	(wire
-		(pts
 			(xy 158.75 364.49) (xy 158.75 361.95)
 		)
 		(stroke
@@ -6891,7 +7219,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 147.32) (xy 95.25 147.32)
+			(xy 100.33 147.32) (xy 104.14 147.32)
 		)
 		(stroke
 			(width 0)
@@ -6921,7 +7249,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 41.91) (xy 78.74 41.91)
+			(xy 83.82 41.91) (xy 78.74 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6931,7 +7259,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 124.46) (xy 96.52 124.46)
+			(xy 100.33 124.46) (xy 111.76 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6971,6 +7299,26 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 129.54) (xy 36.83 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae063e7c-17c2-42e3-bcff-a8aa6582b628")
+	)
+	(wire
+		(pts
+			(xy 62.23 180.34) (xy 66.04 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd5a0586-f331-4c1e-9f35-8e1ef37c1a52")
+	)
+	(wire
+		(pts
 			(xy 30.48 40.64) (xy 36.83 40.64)
 		)
 		(stroke
@@ -7001,6 +7349,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 153.67) (xy 111.76 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c72ad7e9-1798-4ed3-bea7-b60deb85b01a")
+	)
+	(wire
+		(pts
 			(xy 275.59 46.99) (xy 275.59 49.53)
 		)
 		(stroke
@@ -7008,6 +7366,16 @@
 			(type default)
 		)
 		(uuid "c762f2ee-0246-41b9-820b-70d0fc8a244c")
+	)
+	(wire
+		(pts
+			(xy 36.83 153.67) (xy 88.9 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cadda97d-5ab4-4a0a-b3a4-b45e4f40925f")
 	)
 	(wire
 		(pts
@@ -7021,7 +7389,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 149.86) (xy 95.25 151.13)
+			(xy 104.14 149.86) (xy 104.14 153.67)
 		)
 		(stroke
 			(width 0)
@@ -7041,7 +7409,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 149.86) (xy 95.25 149.86)
+			(xy 100.33 149.86) (xy 104.14 149.86)
 		)
 		(stroke
 			(width 0)
@@ -7058,6 +7426,26 @@
 			(type default)
 		)
 		(uuid "d799925d-b741-4260-8963-9688a3191642")
+	)
+	(wire
+		(pts
+			(xy 116.84 140.97) (xy 116.84 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d84b4d44-95e8-4069-8a09-54935b671d82")
+	)
+	(wire
+		(pts
+			(xy 88.9 153.67) (xy 104.14 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9ea347a-f6af-42f8-80d1-286c559849ba")
 	)
 	(wire
 		(pts
@@ -8071,7 +8459,7 @@
 	)
 	(global_label "12V_ROC"
 		(shape input)
-		(at 50.8 180.34 0)
+		(at 66.04 180.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8081,7 +8469,7 @@
 		)
 		(uuid "382147ea-9555-42ac-b670-56864c0b787f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.1309 180.34 0)
+			(at 77.3709 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,7 +8963,7 @@
 	)
 	(global_label "5V"
 		(shape input)
-		(at 101.6 41.91 0)
+		(at 83.82 41.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8585,7 +8973,7 @@
 		)
 		(uuid "67632089-3c8a-43d0-9544-d93f70a995f3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.8833 41.91 0)
+			(at 89.1033 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8815,7 +9203,7 @@
 	)
 	(global_label "+5V"
 		(shape input)
-		(at 96.52 124.46 90)
+		(at 116.84 124.46 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8825,7 +9213,7 @@
 		)
 		(uuid "7a69c682-3e67-4af8-b933-f041df70ce0b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.52 117.6043 90)
+			(at 116.84 117.6043 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8863,7 +9251,7 @@
 	)
 	(global_label "12V_ROC"
 		(shape input)
-		(at 30.48 124.46 180)
+		(at 27.94 124.46 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8873,7 +9261,7 @@
 		)
 		(uuid "7ff1c107-e76b-4269-822d-491b61d6aea8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.1491 124.46 0)
+			(at 16.6091 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9210,30 +9598,6 @@
 		(uuid "b0bb8631-d836-481a-8087-f1304cb373df")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 151.8943 356.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "Main GND"
-		(shape input)
-		(at 30.48 129.54 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b1ba146a-4e93-4bf1-86a3-5125f95784c4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.3025 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12104,6 +12468,86 @@
 			(project "FOCB"
 				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83"
 					(reference "J28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 58.42 180.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cd449fe-3d10-4900-8ca4-95edc06e10d8")
+		(property "Reference" "F2"
+			(at 58.42 173.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at 58.42 176.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0805_2012Metric"
+			(at 58.42 182.118 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 58.42 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f96d45d4-31e6-47d7-a5a4-661943f8d1d8")
+		)
+		(pin "2"
+			(uuid "0f98eb22-6b10-4cf6-a289-7ad576276c85")
+		)
+		(instances
+			(project "FOCB"
+				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83"
+					(reference "F2")
 					(unit 1)
 				)
 			)
@@ -28592,7 +29036,7 @@
 	)
 	(symbol
 		(lib_id "Anteater Parts:OKL2-T-6-W12N-C")
-		(at 33.02 116.84 0)
+		(at 41.91 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28603,7 +29047,7 @@
 		(fields_autoplaced yes)
 		(uuid "a8a95e8c-4b5c-4e97-a660-fe3bbf3e52dc")
 		(property "Reference" "U5"
-			(at 60.96 119.38 0)
+			(at 69.85 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28613,7 +29057,7 @@
 			)
 		)
 		(property "Value" "12-5V"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28625,7 +29069,7 @@
 			)
 		)
 		(property "Footprint" "Anteater - DC-DC Converter:OKL2-T-6-W12N-C"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28637,7 +29081,7 @@
 			)
 		)
 		(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/OKL-T6-W12_PDF_NONISOLATEDDCDCCONVERTER?lastModifiedDatetime=20251007185551"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28649,7 +29093,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28661,7 +29105,7 @@
 			)
 		)
 		(property "AUTOMOTIVE" "No"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28673,7 +29117,7 @@
 			)
 		)
 		(property "CENTROID_NOT_SPECIFIED" "No"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28685,7 +29129,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/OKL2-T/6-W12N-C_Murata_Power_Solutions_Inc.pdf"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28697,7 +29141,7 @@
 			)
 		)
 		(property "DEVICE_CLASS_L1" "Integrated Circuits (ICs)"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28709,7 +29153,7 @@
 			)
 		)
 		(property "DEVICE_CLASS_L2" "Power Management ICs"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28721,7 +29165,7 @@
 			)
 		)
 		(property "DEVICE_CLASS_L3" "Voltage Regulators - Switching"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28733,7 +29177,7 @@
 			)
 		)
 		(property "DIGIKEY_DESCRIPTION" "DC DC CONVERTER 0.591-5.5V"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28745,7 +29189,7 @@
 			)
 		)
 		(property "DIGIKEY_PART_NUMBER" "811-3134-1-ND"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28757,7 +29201,7 @@
 			)
 		)
 		(property "FOOTPRINT_VARIANT_NAME_0" "Recommended_Land_Pattern"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28769,7 +29213,7 @@
 			)
 		)
 		(property "Height" "7.2mm"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28781,7 +29225,7 @@
 			)
 		)
 		(property "LEAD_FREE" "Yes"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28793,7 +29237,7 @@
 			)
 		)
 		(property "MAX_SUPPLY_VOLTAGE" "14V"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28805,7 +29249,7 @@
 			)
 		)
 		(property "MFG_PACKAGE_IDENT" "OKL-T/6-W12"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28817,7 +29261,7 @@
 			)
 		)
 		(property "MFG_PACKAGE_IDENT_COMPONENT_ID" "4873da16363307f0"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28829,7 +29273,7 @@
 			)
 		)
 		(property "MFG_PACKAGE_IDENT_DATE" "0"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28841,7 +29285,7 @@
 			)
 		)
 		(property "MFG_PACKAGE_IDENT_REV" "0"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28853,7 +29297,7 @@
 			)
 		)
 		(property "MIN_SUPPLY_VOLTAGE" "4.5V"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28865,7 +29309,7 @@
 			)
 		)
 		(property "MOUSER_DESCRIPTION" "Non-Isolated DC/DC Converters 12Vin .59-5.5Vout 6A Sequence NegPolarity"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28877,7 +29321,7 @@
 			)
 		)
 		(property "MOUSER_PART_NUMBER" "580-OKL2-T/6-W12N-C"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28889,7 +29333,7 @@
 			)
 		)
 		(property "NOMINAL_SUPPLY_CURRENT" "20mA"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28901,7 +29345,7 @@
 			)
 		)
 		(property "NUMBER_OF_OUTPUTS" "1"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28913,7 +29357,7 @@
 			)
 		)
 		(property "OUTPUT_CURRENT" "6A"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28925,7 +29369,7 @@
 			)
 		)
 		(property "OUTPUT_TYPE" "AdjustableProgrammable"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28937,7 +29381,7 @@
 			)
 		)
 		(property "OUTPUT_VOLTAGE" "0.591-5.5V"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28949,7 +29393,7 @@
 			)
 		)
 		(property "PREFIX" "MD"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28961,7 +29405,7 @@
 			)
 		)
 		(property "ROHS" "Yes"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28973,7 +29417,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/OKL2-T/6-W12N-C/Murata+Power+Solutions+Inc/view-part/"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28985,7 +29429,7 @@
 			)
 		)
 		(property "SWITCHING_FREQUENCY" "600kHz"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28997,7 +29441,7 @@
 			)
 		)
 		(property "SWITCHING_TOPOLOGY" "Buck"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29009,7 +29453,7 @@
 			)
 		)
 		(property "TEMPERATURE_RANGE_HIGH" "+85°C"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29021,7 +29465,7 @@
 			)
 		)
 		(property "TEMPERATURE_RANGE_LOW" "-40°C"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29033,7 +29477,7 @@
 			)
 		)
 		(property "VERIFICATION_VERSION" "0.0.0.3"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29045,7 +29489,7 @@
 			)
 		)
 		(property "LibraryID" "8960b80c-0994-46e9-89d6-a2b7e069ec47"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29056,7 +29500,7 @@
 			)
 		)
 		(property "PartID" "OKL2-T-6-W12N-C"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29067,7 +29511,7 @@
 			)
 		)
 		(property "MPN" "OKL2-T/6-W12N-C"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29079,7 +29523,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Power Solutions Inc."
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29090,7 +29534,7 @@
 			)
 		)
 		(property "SearchPath" "Anteater Parts/components/DC-DC Converter/OKL2-T/6-W12N-C"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29101,7 +29545,7 @@
 			)
 		)
 		(property "Package" "12-SMD Module"
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29112,7 +29556,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29123,7 +29567,7 @@
 			)
 		)
 		(property "Voltage_VDC" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29134,7 +29578,7 @@
 			)
 		)
 		(property "Current_A" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29145,7 +29589,7 @@
 			)
 		)
 		(property "Voltage_V" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29156,7 +29600,7 @@
 			)
 		)
 		(property "Power_W" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29167,7 +29611,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29178,7 +29622,7 @@
 			)
 		)
 		(property "A_MAX" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29189,7 +29633,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29200,7 +29644,7 @@
 			)
 		)
 		(property "BALL_COLUMNS" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29211,7 +29655,7 @@
 			)
 		)
 		(property "BALL_ROWS" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29222,7 +29666,7 @@
 			)
 		)
 		(property "BODY_DIAMETER" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29233,7 +29677,7 @@
 			)
 		)
 		(property "B_MAX" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29244,7 +29688,7 @@
 			)
 		)
 		(property "B_MIN" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29255,7 +29699,7 @@
 			)
 		)
 		(property "B_NOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29266,7 +29710,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29277,7 +29721,7 @@
 			)
 		)
 		(property "D1_MAX" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29288,7 +29732,7 @@
 			)
 		)
 		(property "D1_MIN" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29299,7 +29743,7 @@
 			)
 		)
 		(property "D1_NOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29310,7 +29754,7 @@
 			)
 		)
 		(property "D2_NOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29321,7 +29765,7 @@
 			)
 		)
 		(property "DMAX" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29332,7 +29776,7 @@
 			)
 		)
 		(property "DMIN" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29343,7 +29787,7 @@
 			)
 		)
 		(property "DNOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29354,7 +29798,7 @@
 			)
 		)
 		(property "D_MAX" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29365,7 +29809,7 @@
 			)
 		)
 		(property "D_MIN" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29376,7 +29820,7 @@
 			)
 		)
 		(property "D_NOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29387,7 +29831,7 @@
 			)
 		)
 		(property "E2_NOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29398,7 +29842,7 @@
 			)
 		)
 		(property "EMAX" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29409,7 +29853,7 @@
 			)
 		)
 		(property "EMIN" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29420,7 +29864,7 @@
 			)
 		)
 		(property "ENOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29431,7 +29875,7 @@
 			)
 		)
 		(property "E_MAX" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29442,7 +29886,7 @@
 			)
 		)
 		(property "E_MIN" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29453,7 +29897,7 @@
 			)
 		)
 		(property "E_NOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29464,7 +29908,7 @@
 			)
 		)
 		(property "IPC" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29475,7 +29919,7 @@
 			)
 		)
 		(property "JEDEC" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29486,7 +29930,7 @@
 			)
 		)
 		(property "L1_MAX" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29497,7 +29941,7 @@
 			)
 		)
 		(property "L1_MIN" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29508,7 +29952,7 @@
 			)
 		)
 		(property "L1_NOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29519,7 +29963,7 @@
 			)
 		)
 		(property "L_MAX" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29530,7 +29974,7 @@
 			)
 		)
 		(property "L_MIN" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29541,7 +29985,7 @@
 			)
 		)
 		(property "L_NOM" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29552,7 +29996,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29563,7 +30007,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29574,7 +30018,7 @@
 			)
 		)
 		(property "PACKAGE_TYPE" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29585,7 +30029,7 @@
 			)
 		)
 		(property "PINS" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29596,7 +30040,7 @@
 			)
 		)
 		(property "PIN_COLUMNS" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29607,7 +30051,7 @@
 			)
 		)
 		(property "PIN_COUNT" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29618,7 +30062,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29629,7 +30073,7 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29640,7 +30084,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29651,7 +30095,7 @@
 			)
 		)
 		(property "THERMAL_PAD" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29662,7 +30106,7 @@
 			)
 		)
 		(property "VACANCIES" ""
-			(at 33.02 116.84 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31117,7 +31561,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 95.25 151.13 0)
+		(at 88.9 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31128,7 +31572,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa86d0b2-4f6c-414f-8035-28e13fa29f0d")
 		(property "Reference" "#PWR040"
-			(at 95.25 157.48 0)
+			(at 88.9 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31139,7 +31583,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 95.25 156.21 0)
+			(at 88.9 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31149,7 +31593,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 151.13 0)
+			(at 88.9 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31160,7 +31604,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 151.13 0)
+			(at 88.9 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31171,7 +31615,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 95.25 151.13 0)
+			(at 88.9 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32597,6 +33041,86 @@
 			(project "FOCB"
 				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 33.02 124.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bdcda5be-39ed-46e7-915e-8b61754a663e")
+		(property "Reference" "F1"
+			(at 33.02 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at 33.02 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 126.238 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 33.02 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed515f25-3061-49bb-bb58-5a031e1fb209")
+		)
+		(pin "2"
+			(uuid "5f673905-e082-45f8-903a-d879f5d4062f")
+		)
+		(instances
+			(project "FOCB"
+				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83"
+					(reference "F1")
 					(unit 1)
 				)
 			)
@@ -37281,8 +37805,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 102.87 146.05 0)
+		(lib_id "Device:C")
+		(at 33.02 137.16 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37290,32 +37814,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "de04ced0-ca8a-4f57-85a3-a1ce39522a43")
-		(property "Reference" "R44"
-			(at 105.41 144.7799 0)
+		(uuid "dc951845-4488-4aa7-98b8-084b1f42a3b4")
+		(property "Reference" "C12"
+			(at 24.892 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "1.34k"
-			(at 105.41 147.3199 0)
+		(property "Value" "22uF"
+			(at 24.892 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 101.092 146.05 90)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 32.0548 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37326,7 +37849,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37336,8 +37859,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 102.87 146.05 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37348,7 +37871,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37359,7 +37882,7 @@
 			)
 		)
 		(property "A_MAX" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37370,7 +37893,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37381,7 +37904,7 @@
 			)
 		)
 		(property "BALL_COLUMNS" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37392,7 +37915,7 @@
 			)
 		)
 		(property "BALL_ROWS" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37403,7 +37926,7 @@
 			)
 		)
 		(property "BODY_DIAMETER" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37414,7 +37937,7 @@
 			)
 		)
 		(property "B_MAX" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37425,7 +37948,7 @@
 			)
 		)
 		(property "B_MIN" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37436,7 +37959,7 @@
 			)
 		)
 		(property "B_NOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37447,7 +37970,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37458,7 +37981,7 @@
 			)
 		)
 		(property "D1_MAX" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37469,7 +37992,7 @@
 			)
 		)
 		(property "D1_MIN" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37480,7 +38003,7 @@
 			)
 		)
 		(property "D1_NOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37491,7 +38014,7 @@
 			)
 		)
 		(property "D2_NOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37502,7 +38025,7 @@
 			)
 		)
 		(property "DMAX" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37513,7 +38036,7 @@
 			)
 		)
 		(property "DMIN" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37524,7 +38047,7 @@
 			)
 		)
 		(property "DNOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37535,7 +38058,7 @@
 			)
 		)
 		(property "D_MAX" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37546,7 +38069,7 @@
 			)
 		)
 		(property "D_MIN" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37557,7 +38080,7 @@
 			)
 		)
 		(property "D_NOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37568,7 +38091,7 @@
 			)
 		)
 		(property "E2_NOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37579,7 +38102,7 @@
 			)
 		)
 		(property "EMAX" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37590,7 +38113,7 @@
 			)
 		)
 		(property "EMIN" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37601,7 +38124,7 @@
 			)
 		)
 		(property "ENOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37612,7 +38135,7 @@
 			)
 		)
 		(property "E_MAX" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37623,7 +38146,7 @@
 			)
 		)
 		(property "E_MIN" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37634,7 +38157,7 @@
 			)
 		)
 		(property "E_NOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37645,7 +38168,7 @@
 			)
 		)
 		(property "IPC" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37656,7 +38179,7 @@
 			)
 		)
 		(property "JEDEC" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37667,7 +38190,7 @@
 			)
 		)
 		(property "L1_MAX" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37678,7 +38201,7 @@
 			)
 		)
 		(property "L1_MIN" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37689,7 +38212,7 @@
 			)
 		)
 		(property "L1_NOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37700,7 +38223,7 @@
 			)
 		)
 		(property "L_MAX" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37711,7 +38234,7 @@
 			)
 		)
 		(property "L_MIN" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37722,7 +38245,7 @@
 			)
 		)
 		(property "L_NOM" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37733,7 +38256,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37744,7 +38267,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37755,7 +38278,7 @@
 			)
 		)
 		(property "PACKAGE_TYPE" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37766,7 +38289,7 @@
 			)
 		)
 		(property "PINS" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37777,7 +38300,7 @@
 			)
 		)
 		(property "PIN_COLUMNS" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37788,7 +38311,7 @@
 			)
 		)
 		(property "PIN_COUNT" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37799,7 +38322,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37810,7 +38333,7 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37821,7 +38344,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37832,7 +38355,7 @@
 			)
 		)
 		(property "THERMAL_PAD" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37843,7 +38366,594 @@
 			)
 		)
 		(property "VACANCIES" ""
-			(at 102.87 146.05 0)
+			(at 33.02 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53679e58-493e-4fbd-95ad-3d62aaf174cc")
+		)
+		(pin "2"
+			(uuid "1175a842-faaf-4144-8c65-574e3bb797c8")
+		)
+		(instances
+			(project "FOCB"
+				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 111.76 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de04ced0-ca8a-4f57-85a3-a1ce39522a43")
+		(property "Reference" "R44"
+			(at 105.156 145.034 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.34k"
+			(at 105.156 147.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 109.982 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "A_MAX" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BALL_COLUMNS" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BALL_ROWS" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BODY_DIAMETER" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "B_MAX" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "B_MIN" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "B_NOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D1_MAX" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D1_MIN" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D1_NOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D2_NOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DMAX" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DMIN" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D_MAX" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D_MIN" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D_NOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "E2_NOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "EMAX" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "EMIN" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ENOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "E_MAX" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "E_MIN" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "E_NOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPC" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JEDEC" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L1_MAX" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L1_MIN" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L1_NOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L_MAX" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L_MIN" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L_NOM" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PINS" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PIN_COLUMNS" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PIN_COUNT" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "THERMAL_PAD" ""
+			(at 111.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VACANCIES" ""
+			(at 111.76 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37863,6 +38973,593 @@
 			(project "FOCB"
 				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83"
 					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 116.84 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4ea5f87-75b3-439b-913a-a527ac0b6e13")
+		(property "Reference" "C16"
+			(at 124.968 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10uF"
+			(at 124.968 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 117.8052 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "A_MAX" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BALL_COLUMNS" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BALL_ROWS" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BODY_DIAMETER" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "B_MAX" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "B_MIN" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "B_NOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D1_MAX" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D1_MIN" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D1_NOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D2_NOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DMAX" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DMIN" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D_MAX" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D_MIN" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "D_NOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "E2_NOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "EMAX" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "EMIN" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ENOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "E_MAX" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "E_MIN" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "E_NOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPC" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JEDEC" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L1_MAX" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L1_MIN" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L1_NOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L_MAX" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L_MIN" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L_NOM" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PINS" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PIN_COLUMNS" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PIN_COUNT" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "THERMAL_PAD" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VACANCIES" ""
+			(at 116.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d22e454-170a-444e-a271-400c6a7d2e09")
+		)
+		(pin "2"
+			(uuid "4aca86fd-a60c-47c1-9299-805a2b15287a")
+		)
+		(instances
+			(project "FOCB"
+				(path "/b4fe6619-b5b7-4a4a-8013-ac1e600a1b83"
+					(reference "C16")
 					(unit 1)
 				)
 			)
