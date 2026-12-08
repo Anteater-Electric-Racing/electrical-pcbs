@@ -7070,6 +7070,28 @@
 		)
 		(uuid "ef4295a7-7ba3-43e2-a819-3e28dac49689")
 	)
+	(text "Amphenol\nUPCP012ALS2\npack to HVE\nconnector"
+		(exclude_from_sim no)
+		(at 30.2 64.0 0)
+		(effects
+			(font
+				(size 0.85 0.85)
+			)
+			(justify left)
+		)
+		(uuid "4a3f5f1b-c725-4209-bb9c-2bdd0e1de807")
+	)
+	(text "Amphenol\nUPCP012ALS2\npack to HVE\nconnector"
+		(exclude_from_sim no)
+		(at 231.6 71.0 0)
+		(effects
+			(font
+				(size 0.85 0.85)
+			)
+			(justify right)
+		)
+		(uuid "291eb00c-c56a-480b-bfed-a29aa0b2657e")
+	)
 	(text "19mm to first fuse"
 		(exclude_from_sim no)
 		(at 149.098 99.568 0)
@@ -7141,7 +7163,7 @@
 		)
 		(uuid "0c086576-baa7-4e44-a96e-ca8648cde42c")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 73.406 59.563 0)
 		(effects
@@ -7264,7 +7286,7 @@
 		)
 		(uuid "2945a688-158d-4593-928e-2ca2a36fdda2")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 173.736 59.563 0)
 		(effects
@@ -7285,7 +7307,7 @@
 		)
 		(uuid "2aa226eb-06ea-453b-9a7f-7ab6f054367f")
 	)
-	(text "35mm2"
+	(text "21.2mm2"
 		(exclude_from_sim no)
 		(at 238.9663 101.854 0)
 		(effects
@@ -7296,7 +7318,7 @@
 		)
 		(uuid "2c4a0aa2-5a9d-4a66-b33a-bf7212a48e68")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 155.956 39.243 0)
 		(effects
@@ -7316,7 +7338,7 @@
 		)
 		(uuid "33b6f21e-770e-4ce4-8782-6e4a1c864d2f")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 111.506 59.563 0)
 		(effects
@@ -7387,7 +7409,7 @@
 		)
 		(uuid "4d98829e-9acb-452c-bc34-f0abeedfb21f")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 55.626 39.243 0)
 		(effects
@@ -7397,7 +7419,7 @@
 		)
 		(uuid "52956646-1138-4a2e-94cd-c442e74793a7")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 110.236 39.243 0)
 		(effects
@@ -7428,7 +7450,7 @@
 		)
 		(uuid "59415506-dc57-4672-aa38-cd31e3f9c78e")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 175.006 39.243 0)
 		(effects
@@ -7448,7 +7470,7 @@
 		)
 		(uuid "5d0ac05e-2c87-40f2-9fd2-4c17f527cc43")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 210.566 39.243 0)
 		(effects
@@ -7469,7 +7491,7 @@
 		)
 		(uuid "64d82b0b-2733-4493-9dcb-7138e43dd5b4")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 155.956 59.563 0)
 		(effects
@@ -7550,7 +7572,7 @@
 		)
 		(uuid "7dbf8590-751c-46c8-9050-b592820c1b3b")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 94.996 39.243 0)
 		(effects
@@ -7560,7 +7582,7 @@
 		)
 		(uuid "7f8da33c-802d-4594-b556-632e092403c3")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 55.626 59.563 0)
 		(effects
@@ -7600,7 +7622,7 @@
 		)
 		(uuid "88da29b5-9628-4c34-8141-22ce8fcb869b")
 	)
-	(text "in this schematic\nAll orange wires are high current path\n(35mm2/50mm2)"
+	(text "in this schematic\nAll orange wires are high current path\n(21.2mm2/50mm2)"
 		(exclude_from_sim no)
 		(at 79.502 17.145 0)
 		(effects
@@ -7632,7 +7654,7 @@
 		)
 		(uuid "91861ac8-a04f-4fb5-8c97-02a565b577ab")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 194.056 59.563 0)
 		(effects
@@ -7725,7 +7747,7 @@
 		)
 		(uuid "bf19b16c-cb6d-4085-9138-e06708917a36")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 211.836 59.563 0)
 		(effects
@@ -7735,7 +7757,7 @@
 		)
 		(uuid "c071291e-e7f0-4ac5-967d-2b8874f45a93")
 	)
-	(text "35mm2"
+	(text "21.2mm2"
 		(exclude_from_sim no)
 		(at 235.966 61.849 90)
 		(effects
@@ -7827,7 +7849,7 @@
 		)
 		(uuid "d6daa34d-a5cd-45b7-b22b-101871ab500d")
 	)
-	(text "35mm2"
+	(text "21.2mm2"
 		(exclude_from_sim no)
 		(at 60.198 133.35 0)
 		(effects
@@ -7880,7 +7902,7 @@
 		)
 		(uuid "e794ad7e-7d9c-4269-90ff-16206fc7e238")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 74.676 39.243 0)
 		(effects
@@ -7930,7 +7952,7 @@
 		)
 		(uuid "eb2a3217-cfea-49b7-8fce-db11f70b5ec9")
 	)
-	(text "35mm2"
+	(text "21.2mm2"
 		(exclude_from_sim no)
 		(at 31.242 79.883 90)
 		(effects
@@ -7941,7 +7963,7 @@
 		)
 		(uuid "f12e4bc7-af48-4ccc-9541-43c3afcf561d")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 93.726 59.563 0)
 		(effects
@@ -7961,7 +7983,7 @@
 		)
 		(uuid "f5ee59ce-402a-4cfc-afdf-24a5573ac16e")
 	)
-	(text "127A"
+	(text "101A"
 		(exclude_from_sim no)
 		(at 195.326 39.243 0)
 		(effects
@@ -8001,7 +8023,7 @@
 		)
 		(uuid "fedceabf-b4b0-49d6-a7bf-9f083a9ef420")
 	)
-	(text "35mm2"
+	(text "21.2mm2"
 		(exclude_from_sim no)
 		(at 240.284 87.122 0)
 		(effects
