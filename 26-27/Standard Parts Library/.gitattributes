@@ -6,3 +6,14 @@
 *.ps1 text eol=crlf
 *.command text eol=lf
 *.sh text eol=lf
+
+# Parts library: merged by part, not by line, so a GitHub Desktop pull can't drop someone's parts.
+# Drivers are in Library Manager/anteater_merge.py; the launcher registers them on each PC.
+Anteater[[:space:]]Parts/appdata/components.csv merge=anteater-catalog
+Anteater[[:space:]]Parts/appdata/boards.json merge=anteater-boards
+Anteater[[:space:]]Parts/appdata/sym-lib-table merge=anteater-table
+Anteater[[:space:]]Parts/appdata/fp-lib-table merge=anteater-table
+Anteater[[:space:]]Parts/appdata/board-parts.json merge=anteater-derived
+Anteater[[:space:]]Parts/appdata/category-libraries.json merge=anteater-derived
+Anteater[[:space:]]Parts/appdata/parts.kicad_dbl merge=anteater-derived
+Anteater[[:space:]]Parts/appdata/generated/** merge=anteater-derived

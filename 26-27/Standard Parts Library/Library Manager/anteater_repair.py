@@ -85,6 +85,12 @@ def main():
     if "--pull" in sys.argv:
         return safe_pull(lib)
     g = Git(lib)
+    try:  # so a GitHub Desktop pull merges the parts list by part (see anteater_merge.py)
+        from anteater_merge import install
+
+        install(g.top)
+    except Exception as exc:
+        print("Couldn't register the library merge drivers:", exc)
     git_dir = native_path(g.out("rev-parse", "--git-dir"))
     git_dir = git_dir if git_dir.is_absolute() else g.top / git_dir
     merging = (git_dir / "MERGE_HEAD").exists()

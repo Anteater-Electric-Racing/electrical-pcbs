@@ -2436,7 +2436,7 @@
 		)
 		(uuid "dc9cadac-a9c5-4b4f-a842-8e5ed7c7b720")
 	)
-	(text "MZ Charging Shutdown"
+	(text "GZ Charging Shutdown"
 		(exclude_from_sim no)
 		(at 339.09 259.842 0)
 		(effects
@@ -3737,7 +3737,7 @@
 			(uuid "987f4f6e-e11d-46f2-b6b2-8d4f39053ba3")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "CHARGE_CONN_INTERLOCK2")
 					(unit 1)
@@ -3817,7 +3817,7 @@
 			(uuid "6bbab058-1b8f-466f-94fe-c6d73b4cfe36")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "BT1")
 					(unit 1)
@@ -3895,7 +3895,7 @@
 			(uuid "3487b7d5-c665-44f8-9130-ba5068fd9176")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR015")
 					(unit 1)
@@ -3999,7 +3999,7 @@
 			(uuid "94ae57d5-8d7f-4a1b-8b88-c60634059d2e")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "D2")
 					(unit 1)
@@ -4077,7 +4077,7 @@
 			(uuid "9fb95f47-e420-4001-9d37-6d9356e04039")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR014")
 					(unit 1)
@@ -4159,7 +4159,7 @@
 			(uuid "06a3c9fb-7b7a-4663-88dc-3deefbd71b3e")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "L1")
 					(unit 1)
@@ -4252,7 +4252,7 @@
 			(uuid "4ff82975-e24e-4597-8947-7f3762d72d88")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "K3")
 					(unit 1)
@@ -4330,7 +4330,7 @@
 			(uuid "3ac80421-610b-4d2a-9abd-61433e53e865")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR010")
 					(unit 1)
@@ -4408,7 +4408,7 @@
 			(uuid "fc80cb49-9384-412c-9a79-580653310e7c")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR013")
 					(unit 1)
@@ -4501,7 +4501,7 @@
 			(uuid "539b97a0-63ec-4229-9b7e-700ab023c9b4")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "K2")
 					(unit 1)
@@ -4579,7 +4579,7 @@
 			(uuid "3542ba11-32e1-4716-8934-fcc20d4c4f86")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR06")
 					(unit 1)
@@ -4657,7 +4657,7 @@
 			(uuid "16561281-5705-4862-980d-3eb0cdad9376")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR04")
 					(unit 1)
@@ -4739,7 +4739,7 @@
 			(uuid "1c07d526-b2ac-4464-9c7b-274b165187f7")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "RST4")
 					(unit 1)
@@ -4822,7 +4822,7 @@
 			(uuid "aa1dd6de-8b8d-4a58-b5de-bee9b1dda637")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "120Ω11")
 					(unit 1)
@@ -4904,7 +4904,7 @@
 			(uuid "43af23e3-826a-49b0-8e91-6d84da06ada4")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "L2")
 					(unit 1)
@@ -4984,7 +4984,7 @@
 			(uuid "5dcac3f2-2574-4808-afa7-163f63d82e9c")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "RST2")
 					(unit 1)
@@ -5062,7 +5062,7 @@
 			(uuid "286392ae-917f-4ac5-8c3f-4c8432badb26")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR02")
 					(unit 1)
@@ -5144,7 +5144,7 @@
 			(uuid "3b6b3f90-a747-48c9-9716-014f689460f0")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "L3")
 					(unit 1)
@@ -5224,7 +5224,7 @@
 			(uuid "2601df1b-0ddf-4605-8369-d817880f604c")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "RST3")
 					(unit 1)
@@ -5303,7 +5303,7 @@
 			(uuid "bde3f425-167d-4b96-8f75-37b83d7e2d53")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR03")
 					(unit 1)
@@ -5385,7 +5385,7 @@
 			(uuid "c64fabd5-f48c-48e5-a01a-c7d51c9c3444")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "JP4")
 					(unit 1)
@@ -5463,7 +5463,7 @@
 			(uuid "7f7d85cd-7a14-4d8a-a326-a1c552d93023")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR08")
 					(unit 1)
@@ -5567,7 +5567,7 @@
 			(uuid "c7d2e9a5-5509-4545-b03b-30a69a2dc3a3")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "D3")
 					(unit 1)
@@ -5645,7 +5645,7 @@
 			(uuid "126efe27-02e0-423d-82ea-3628aadc0cc3")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR011")
 					(unit 1)
@@ -5723,7 +5723,7 @@
 			(uuid "ea8ad6d6-d3bf-42a8-b1bd-082aad120695")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR07")
 					(unit 1)
@@ -5801,7 +5801,7 @@
 			(uuid "f8ba011b-0dc3-4605-a383-68beb0aed929")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR019")
 					(unit 1)
@@ -5879,7 +5879,7 @@
 			(uuid "ae58ab59-da5c-47b7-9a1c-cd769c9ecb06")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR016")
 					(unit 1)
@@ -5957,7 +5957,7 @@
 			(uuid "9c954f6f-be24-42f4-bc4f-8059de7aef20")
 		)
 		(instances
-			(project "Charging shutdown_MZ_2026"
+			(project "Charging Shutdown_Ckt GZ_26-27"
 				(path "/3ff09eae-d3c8-46ca-b652-20f4f82d766c"
 					(reference "#PWR01")
 					(unit 1)
